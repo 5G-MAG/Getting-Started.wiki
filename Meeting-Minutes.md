@@ -8,7 +8,8 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 
 ## Minutes 29.10.2021
 
-### Participants Jordi J. Gimenez, Daniel Silhavy, Klaus Kuehnhammer, ShuChen-SJTU, Arivazhagan Sankaralingam, Kurt Krauss (Dolby), Romain Bouqueau, Thorsten Lohmar, 治平 夏, Jaime S. Roldán (UPV), Ben Smith (EDT), fgt, Johann Mika, Louay Bassbouss, Frédéric Gabin, Richard Bradbury, Stefan, Thomas Stockhammer, Christoph Tanzer (ORS, Tünde Kaufman, ZHANG Yu@ABS (ZHANG Yu), Gwendal Simon (Synamedia),Vishnu Ram, Frédéric Gabin, Song XU
+### Participants 
+Jordi J. Gimenez, Daniel Silhavy, Klaus Kuehnhammer, ShuChen-SJTU, Arivazhagan Sankaralingam, Kurt Krauss (Dolby), Romain Bouqueau, Thorsten Lohmar, 治平 夏, Jaime S. Roldán (UPV), Ben Smith (EDT), fgt, Johann Mika, Louay Bassbouss, Frédéric Gabin, Richard Bradbury, Stefan, Thomas Stockhammer, Christoph Tanzer (ORS, Tünde Kaufman, ZHANG Yu@ABS (ZHANG Yu), Gwendal Simon (Synamedia),Vishnu Ram, Frédéric Gabin, Song XU
 
 ### Material 
 - Slides: 
