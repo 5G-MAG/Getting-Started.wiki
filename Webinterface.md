@@ -6,32 +6,29 @@
 * <a href="#Run-the-Webinterface"> Run the Webinterface </a>
 
 ## Description
-The *5G-MAG Reference Tools Webinterface* provides an optional graphical webinterface with a control display for each 5G-MAG Reference Tools process (
-MBMS Modem, MBMS Middleware, Application). Its main purpose is to show information of each process. It shows the same information
-as the [GUI](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/GUI), but other than that, the Webinterface
-is accessible via http(s). Thus it works well for remote monitoring any 5G-MAG Reference Tools process.
+
+The *5G-MAG Reference Tools Webinterface* (rt-wui) provides an optional graphical webinterface with a control display for each 5G-MAG Reference Tools process (MBMS Modem, MBMS Middleware, Application). Its main purpose is to collect and display useful information from the *MBMS Modem*, *MBMS Middleware*
+and *Application Process*. It also enables use cases where the 5G-MAG Reference Tools can be used for simple measurements (e.g., mobile
+measurements) or as a standalone device (e.g., set-top box, mobile phone/tablet showcase). The *rt-wui* consists of three
+tabs, one for each process. Data from the processes are collected using their respective RestAPI.
+
+Being accessible over http(s) makes *rt-wui* ideal for remote monitoring any 5G-MAG Reference Tools process.
 
 In case you have any **questions**, need **support** during installation/running the 5G-MAG Reference Tools or simply want to **contribute**
 to the project, please contact **[reference-tools@5g-mag.com](mailto:reference-tools@5g-mag.com)**.
-***
-
-## How it works
-
-The Webinterface displays all relevant information for each process. It consists of three tabs: Receive, Gateway and
-Application. All data is provided by the RestAPIs of the particular processes.
 
 ***
 
 ## Installation
 
-Installation of the *Webinterface* consists of 4 steps:
+Installation of the *rt-wui* consists of 4 steps:
 
 1. Install dependencies
-2. Building the *Webinterface*
+2. Building *rt-wui*
 3. Post installation configuration
-4. Run the *Webinterface*
+4. Run *rt-wui*
 
-Please see [the README file in the Webinterface repository](https://github.com/5G-MAG/rt-wui/blob/main/README.md) for
+Please see [the README file in the rt-wui repository](https://github.com/5G-MAG/rt-wui/blob/main/README.md) for
 the installation guide.
 
 ***
@@ -40,23 +37,19 @@ the installation guide.
 
 ### Manual start/stop
 
-You can start the Webinterface manually in the 5G-MAG Reference Tools Webinterface repository
-after [installing](https://github.com/5G-MAG/rt-wui/blob/main/README.md) it:
-
 ````
 cd ~
 cd rt-wui
 node app.js 
 ````
 
-You can access the Webinterface through the nginx server on port 80 in your browser: `` http://<ip address> ``. If *
-Receive Process* is running, the *5G-MAG Reference Tools Webinterface* gets its information about the *MBMS Modem* through the API.
+You can access the *rt-wui* interface through the nginx server on port 80 in your browser: `` http://<ip address> ``. If *rt-modem* is running.
 Click [here](https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/wiki/Webiface_rp.PNG) for an
 example screenshot.
 
 ### Background process (**recommended**)
 
-The 5G-MAG Reference Tools Webinterface can also be configured to run in background (as a daemon). Therefore the ExecStart path needs to
+The *rt-wui* can also be configured to run in background (as a daemon). Therefore, the ExecStart path needs to
 be adjusted to the right app.js application.
 
 **Step 1:** Get the right path to your app.js file
@@ -72,33 +65,33 @@ pwd
 This will output you the path to your folder. For example:
 
 ````
-/home/rt-wui
+/home/my-user-name/rt-wui
 ````
 
 **Step 2:** Change the ExecStart path
 
-Navigate to the ``obeca-web-interface.service`` file:
+Navigate to the ``rt-wui.service`` file:
 
 ````
 cd ~
 cd rt-wui/supporting_files/
 ````
 
-open the ``obeca-web-interface.service`` file with an editor, it should look like this:
+open the ``rt-wui.service`` file with an editor, it should look like this:
 
 ````
 [Service]
 < ... >
-ExecStart=/usr/bin/node /home/ofr/workspace/rt-wui/app.js
+ExecStart=/usr/bin/node /home/user-name/rt-wui/app.js
 < ... >
 ````
 
-Replace the path to the app.js file with the path from the first step:
+Replace the path to the app.js file with the path from the first step, e.g.:
 
 ````
 [Service]
 < ... >
-ExecStart=/usr/bin/node /home/rt-wui/obeca-web-interface/app.js
+ExecStart=/usr/bin/node /home/my-user-name/rt-wui/app.js
 < ... >
 ````
 
@@ -109,10 +102,10 @@ save and exit.
 Copy the file to the systemd folder:
 
 ````
-sudo cp obeca-web-interface.service /lib/systemd/system/
+sudo cp rt-wui.service /lib/systemd/system/
 ````
 
-**Step 4:** Relead the daemon
+**Step 4:** Reload the daemon
 
 ````
 sudo systemctl daemon-reload
@@ -123,8 +116,8 @@ webinterface:
 
 | Command | Result |
 | ------------- |-------------|
-|  `` systemctl start obeca-web-interface.service `` | Manually start the process in background |
-|  `` systemctl stop obeca-web-interface.service `` | Manually stop the process in background |
-|  `` systemctl status obeca-web-interface.service `` | Show process status |
-|  `` systemctl disable obeca-web-interface.service `` | Disable autostart, Webinterface will no be started after reboot |
-|  `` systemctl enable obeca-web-interface.service `` | Enable autostart, Webinterface will be started automatically after reboot |
+|  `` systemctl start rt-wui.service `` | Manually start the process in background |
+|  `` systemctl stop rt-wui.service `` | Manually stop the process in background |
+|  `` systemctl status rt-wui.service `` | Show process status |
+|  `` systemctl disable rt-wui.service `` | Disable autostart, *rt-wui* will no be started after reboot |
+|  `` systemctl enable rt-wui.service `` | Enable autostart, *rt-wui* will be started automatically after reboot |
