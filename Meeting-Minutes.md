@@ -1,6 +1,6 @@
 
 ## Next meeting
-The next meeting will take place on October 8th 2021
+The next meeting will take place on November 15th 2021
 
 ### Dial-in data
 Join Zoom Meeting
