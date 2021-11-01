@@ -6,6 +6,46 @@ The next meeting will take place on October 8th 2021
 Join Zoom Meeting
 https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 
+## Minutes 29.10.2021
+
+### Participants tbd
+
+### Material 
+- Slides: 
+  - Google Drive: https://docs.google.com/presentation/d/1TlmBkhg6eCXIvBRsCJ5qzgeod1X0nVIW/edit?usp=sharing&ouid=117755619820925603825&rtpof=true&sd=true
+  - Causeway: https://member.5g-mag.com/wg/TF-RT/document/580
+
+### Notes
+* Q = Question
+* C = Comment
+
+* Daniel introduction and latest activities
+* Johann going through the issues of the different projects
+  * Middleware, Modem, WUI
+  * Questions / Comments
+    * Q: Richard: Different types of requests: Feature and use cases?
+      * Add corresponding labels. 
+      * Add project for specific use case
+    * Q: Thomas: Can we do a prioritization of the different use cases?
+      * Prioritize internally then open up for voting and share with community 
+      * C: Jordi: Clarify with the people in the email thread
+* IBC Demo
+  * C: Thorsten: Focus on the broadcast part. Broadcast becomes available over time.
+  * C: Jordi: Prepare material, map to real application. Multiple use cases possible. 
+  * C: Thomas: We are doing too much, lots of different use cases. Focus on the open source part and that we build technical components.
+  * C: Jordi: Main purpose is to promote activities
+  * C: Jordi: Create a dedicated webpage for the IBC
+* Discussion with Jaime Roldan (UPV)
+  * Interested ALFEC implementation
+    * Integrate in FLUTE library
+    * Klaus to explain the relevant places in the code in a separate meeting
+  * More interested in the receiver side, release 16 features
+    * Subcarrier spacing
+    * Johann to check the issue regarding the required frequency
+    * PBCH repetition
+  * Interested in the transmitter side
+    *Jordi & Johann talked to BBC: srsLTE eNodeB. BBC missed last talk but want to contribute. Synergy here, Klaus to introduce code again.
+
 ## Minutes 08.10.2021
 
 ### Participants
