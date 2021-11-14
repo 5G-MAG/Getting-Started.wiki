@@ -27,7 +27,7 @@ In case you have any **questions**, need **support** during installation/running
 4. [Run](mbms-modem#run-the-mbms-modem) the *MBMS Modem* - optional: [*MBMS Middleware*](mbms-middleware#run-the-mbms-middleware), [*GUI*](GUI#run-the-gui), [*Webinterface*](Webinterface#run-the-webinterface)
 
 ## Code flow
-A detailed overview of the general code flow:
-![Code flow](/media/architecture/rt-mbms-data-flow_kuehnhammer_08102021.png)
+A detailed overview of the general code flow is available as a [png](https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/architecture/rt-mbms-data-flow_kuehnhammer_08102021.png) and a [pdf](https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/architecture/rt-mbms-data-flow_kuehnhammer_08102021.pdf).
+
 
 
