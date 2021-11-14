@@ -28,5 +28,6 @@ In case you have any **questions**, need **support** during installation/running
 
 ## Code flow
 A detailed overview of the general code flow:
-<img src="https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/architecture/rt-mbms-data-flow_kuehnhammer_08102021.png">
+![Code flow](/media/architecture/rt-mbms-data-flow_kuehnhammer_08102021.png)
+
 
