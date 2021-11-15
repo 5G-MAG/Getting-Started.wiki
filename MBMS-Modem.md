@@ -17,7 +17,7 @@ The *MBMS Modem* builds the lower part of the 5G-MAG Reference Tools. Its main t
 raw data from the SDR) to Multicast IP packets on the output. The *MBMS Modem* can run as background process or can
 be started/stopped manually. Configuration can be done in the config file or via RestAPI.
 
-![Architecture](https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/architecture/5G-MAG%20RT%20Architecture%20Current%20Architecture%20v8.drawio.png)
+![Architecture](https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/architecture/5G-MAG%20RT%20Architecture%20Current%20Architecture%205G%20Media%20Client%20v8.drawio.png)
 
 In case you have any **questions**, need **support** during installation/running the 5G-MAG Reference Tools or simply want to **contribute**
 to the project, please contact **[reference-tools@5g-mag.com](mailto:reference-tools@5g-mag.com)**.
