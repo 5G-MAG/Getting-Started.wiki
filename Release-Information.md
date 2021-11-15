@@ -1,4 +1,35 @@
-# Release Plan
+## November 15th 2021
+
+### rt-wui v0.0.10
+* Link: https://github.com/5G-MAG/rt-wui/releases/tag/v0.0.10
+
+#### Release notes
+* Refactoring
+  * #2 Naming changes, move code to "rt-wui"
+* Documentation
+  * Update issue templates
+
+### rt-mbms-modem v1.1.1
+* Link: https://github.com/5G-MAG/rt-mbms-modem/releases/tag/v1.1.1
+
+#### Release notes
+* Refactoring
+  * #5 Naming changes from rp to rt-mbms-modem
+* Bugfixes
+  * #4 Fixed decoding of sample files with non-LTE rates (6, 7 and 8 MHz)
+* Documentation
+  * Update issue templates
+  * Fix git url in Readme
+  * Update Readme
+
+### rt-mbms-mw v0.9.1
+* Link: https://github.com/5G-MAG/rt-mbms-mw/releases/tag/v0.9.1
+
+#### Release notes
+* Refactoring
+  * #6 Changes names from OBECA gw to 5gmag-rt-mw
+* Documentation
+  * Update issue templates
 
 ## August 2021
 
