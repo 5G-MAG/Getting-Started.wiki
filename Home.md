@@ -13,7 +13,7 @@ The 5G-MAG reference tools consist of five different repositories:
 * Libflute - [Repository](https://github.com/5G-MAG/rt-libflute)
 * [Application Process](Application-Process)
 
-<img src="https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/wiki/5G-MAG%20RT%20Overview%20v8.png">
+<img src="https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/architecture/5G-MAG%20RT%20Overview%20v8.png">
 
 
 In case you have any **questions**, need **support** during installation/running OBECA or simply want to **contribute** to the project, please contact **[reference-tools@5g-mag.com](mailto:reference-tools@5g-mag.com)**.
