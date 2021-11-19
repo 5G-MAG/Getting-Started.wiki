@@ -9,7 +9,7 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 ## Minutes 19.11.2021
 
 ### Participants
-tbd
+Jordi J. Gimenez (5G-MAG), Klaus Kuehnhammer (Bitstem / ORS) , Arivazhagan Sankaralingam, Daniel Silhavy, Jaime Sánchez Roldán (UPV), Romain Bouqueau, [Eurofins] Ben Smith, [ORS] Johann Mika,Thomas Stockhammer, Stefan Schinkel, [BBC] John Elliott, Alex Buchan (DTG), Lars Oestreicher, Louay Bassbouss (Fraunhofer FOKUS), [NMHH] Tünde Kaufman, Richard Bradbury (BBC), Alvaro (UPV), Stefan, Kurt Krauss [Dolby] (Kurt Krauss (Dolby)), Luis Felipe Ariza Vesga ID:TOLU, [RAI] Alessandro Lucco, Francesc Mas (CCMA S.A.), Federico Maria Pandolfi [Rai], Frédéric Gabi
 
 ### Material
 * Slides
