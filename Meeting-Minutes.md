@@ -6,6 +6,137 @@ The next meeting will take place on November 15th 2021
 Join Zoom Meeting
 https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 
+## Minutes 19.11.2021
+
+### Participants
+
+### Material
+* Slides
+  * Google Drive: https://docs.google.com/presentation/d/1OYjJLp2FoJ416aPNToSOrs5lOqSy9T7Z/edit?usp=sharing&ouid=117755619820925603825&rtpof=true&sd=true
+  * Causeway: https://member.5g-mag.com/wg/TF-RT/document/610 
+
+### Acronyms
+* Q = Question
+* C = Comment
+* A = Answer
+
+### Notes
+
+#### Introduction (Daniel Silhavy)
+* No comments
+
+#### Dynamic Switching (Klaus Kuehnhammer)
+* 5G Broadcast Live stream coming in and being decoded
+* FLUTE files received
+* Modem process killed, switch to CDN
+* Resume modem process, receives files from 5G-BC again
+* ORS Transmitter and ORS CDN
+* Custom header added to the http reply to indicate if 5G-BC or Unicast
+* Q: Thomas Stockhammer - How is this managed in the middleware? Rewriting the manifest?
+  * A: HLS playlist is modified, consolidate the playlists. Stripping last few segments to align BC and UC
+* Q: Thomas Stockhammer - Is the player aware where it comes from?
+  * A: If segment is in Cache from 5G Broadcast. Otherwise requested from CDN and put to the CDN
+* Q: Thomas Stockhammer - Bandwidth measurement
+  * A: Not sure
+* C: Klaus
+  * Ignoring the latest segments because of BC delay
+* C: Richard
+  * Adjust live edge depending on 5G Broadcast latency
+* C: Louay
+  * Minor change to hls.js required. Might use ServiceWorker
+* C: Klaus
+  * Using configurations options of hls.js to adjust segment downloader
+  * Safari Type 1 playback should also work
+* C: Klaus
+  * Code requires some cleanup. How to combine MBMS streaming. How to manifest manipulation? Right now private fork.
+* C: Klaus
+  * Seamless switch between unicast and broadcast
+  * Switch back is also working
+  * Broadcast always preferred. Whenever something is missing then switch to CDN
+* Q: Thomas: When a problem then download whole object, not just byte range
+  * A: Yes, whenever cache missing then whole segment requested. Might be able to use range requests and chunked transfer encoding. 
+* C: Klaus
+  * Demo video already recorded 
+
+#### IBC (Jordi Gimenez)
+* Original plan was to show the demo at IBC
+* IBC has been canceled
+* Do something else
+  * Video?
+  * Webinar?
+
+#### Issue Discussion (all)
+
+##### ROUTE
+* Work sponsored by Qualcomm
+* Use ROUTE stack instead of FLUTE
+* How to ideally do that?
+* C: Klaus
+  * Depending on differences between FLUTE/ROUTE separate library
+* C: Richard
+  * Common software path but different intellectual properties
+* C: Ben
+  * ROUTE in relation to GPAC code. GPAC supports ATSC 3.0 
+* C: Romain
+  * Different ROUTE support DVB, ATSC
+* C: Ben
+  * Willing to contribute to tests for ROUTE
+* Todo Daniel Add project board
+
+##### SDR Initialising
+* Maybe two config files 
+* Todo Daniel: Ask if works now
+
+##### Physical Layer Measurement
+* Contribution planed?
+* Do not measure this at the moment, not as specific as this.
+
+##### PBCH repetition
+* Jaime: Looking at the code, trying to understand
+* Alvaro:
+  * Main idea is to work on the receiver Release 16
+  * Telco with Klaus some weeks ago
+  * First step is the PBCH
+  * Second step: Subcarrier spacing
+  * Working in parallel with the transmitter to have an end to end solution
+
+##### 5GRAN
+
+###### IDTOLU introduction (Luís Felipe Ariza Vesga)
+* Laboratory focused on next generation research
+* FeMBMS Rel 14 under testing in Tolú
+* 5G Broadcast pilot in Colombia
+* Receiver was using Intel architecture
+* Want to move to srsRAN, srsLTE, OAI
+* Receiver should be cheaper for the buyer, change to ARM architecture from Intel architecture
+* OpenAir interface does not SIMD for ARM 
+* Work by Alvaro and Jaime to extend from release 14 to release 16
+* Q: Klaus - Why do you think OAI is faster than srsRAN
+  * A: Luis - OAI does not perform better
+  * A: Alvaro - srsRAN is better in terms of synchronization is better than srsRAN
+  * C: Ben Align srsRAN with our fork. Looking into this a bit as well
+  * C: Klaus: Obeca work was carried out in ARM. That did work, should probably still compile. Modem is very processor intensive. 4 cores at the limit. Moved to Intel because of performance on ARM.
+* C: Jordi 
+  * Some tools are public license. srsLTE/srsRAN still other license.
+  * Any implementation with srsRAN, OAI has to work with other tools that are in place. People who do this have to make sure it runs with the other tools.
+  * Ideal case components can be plugged in. Obviously integration effort required depending on the library.
+* C: Alvaro
+  * Stability and synchronization issues with OAI
+* C: Jordi
+  * IDTOLU and UPV talk to each other what they want to implement
+* C: Alvaro
+  * Release 16 transmitter. Should be outside of srsRAN code Will be tricky
+* C: Ben
+  * Want to help
+* C: Klaus
+  * Can help but limited time for implementation
+* Q: Jaime - Updated compiler, build not working
+  * A - Klaus : Update gcc version
+  * Todo Jaime: Create an issue on Github
+* Q: Jaime - srsLTE. Update to latest srsRAN version
+  * A - Klaus: No plans yet, naming was changed. Automatic merge not possible, manual changes required
+  * See: https://github.com/5G-MAG/srsLTE/issues/1
+
 ## Minutes 29.10.2021
 
 ### Participants 
