@@ -9,6 +9,7 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 ## Minutes 19.11.2021
 
 ### Participants
+tbd
 
 ### Material
 * Slides
