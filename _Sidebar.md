@@ -13,3 +13,5 @@
 * [Sample Files](Sample-Files)
 * [Code Documentation](https://austrian-broadcasting-services.github.io/obeca-receive-process/)
 * [Release Information](Release-Information)
+
+### Use cases
