@@ -6,6 +6,188 @@ The next meeting will take place on November 15th 2021
 Join Zoom Meeting
 https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 
+### Acronyms
+* Q = Question
+* C = Comment
+* A = Answer
+
+## Minutes 10.12.2021
+
+### Participants
+5G-MAG Reference Tools (Jordi Gimenez), [Eurofins] Ben Smith, Jaime Sánchez Roldán (UPV), Daniel Silhavy, john elliott [BBC] (john elliott), Arivazhagan Sankaralingam, [Ateme] Christophe Burdinat, Stefan Schinkel,[ORS] Stefan Babel (Stefan Babel), Kurt Krauss [Dolby], [Bitstem/ORS] Klaus Kuehnhammer (Klaus Kuehnhammer), Tünde Kaufman [NMHH], Romain Bouqueau, [ORS] Fabian Bottesch, Stefan (PXI) (Stefan), Jaime Sánchez Roldán (UPV), Richard Bradbury (BBC), Jaime Sánchez Roldán (UPV), Thorsten Lohmar (Ericsson), Tünde Kaufman [NMHH], alessandro_lucco [RAI] (alessandro_lucco), Richard Bradbury (BBC), Thorsten Lohmar (Ericsson)
+
+### Material
+* Slides
+  * https://member.5g-mag.com/wg/TF-RT/document/627
+  * https://docs.google.com/presentation/d/1LKVnM9vnYyXX1XHA47EQhh5OUxONt1Iu/edit?usp=sharing&ouid=117755619820925603825&rtpof=true&sd=true 
+
+### Notes
+
+#### Agenda
+
+-   Kurt
+
+    -   Porting to Android?
+
+        -   ORS looking into this
+
+    -   Method to introduce new use cases 
+
+        -   Add new issues
+
+        -   Contextualize in terms of use cases
+
+#### Developers update
+
+##### ROUTE support for GPAC (Romain)
+
+-   Implement as an alternative to FLUTE
+
+-   Klaus to rebase onto seamless switching branch
+
+-   Low latency support currently not available. GPAC has support for
+    low latency. Might look into this next.
+
+-   Missing piece: Service Discovery. Possibility to have a local
+    announcement method. With GPAC Route implementation everything can
+    run over IP
+
+-   Q: Richard - When we build the project do we end up with giant
+    binary? Is there some kind of build time configuration to add only
+    ROUTE or FLUTE
+
+    -   We can do this dynamically on runtime we could read from STP 
+
+    -   C: Richard:
+
+        -   Switch on build time turn off/on
+
+        -   To avoid license issues as well
+
+    -   Q: Richard How much GPAC is required for the binary
+
+        -   A: Romain: Dynamic library, minimize size of the build is
+            possible
+
+    -   C: Klaus
+
+        -   CMAKE switch to turn on/off FLUTE support and potentially
+            exclude from build.
+
+##### Support for Android
+
+-   Q: Thorsten : Is the idea that for some demos that the client can
+    work with Rel. 12?
+
+    -   A: Klaus:
+
+        -   Early stage, want to use existing chipsets so probably Rel.
+            12 . 
+
+        -   There is an Android MBMS API to receive files
+
+        -   Not sure which devices can be bought
+
+            -   Thorsten: Check system library and check for Qualcomm
+                library
+
+        -   Goal. Chipset that supports feMBMS
+
+        -   Potentially ask Thomas Stockhammer?
+
+-   C: Jordi: 
+
+    -   Define what you expect from phone, library, application etc
+
+    -   There is a benefit in splitting this
+
+    -   Using srsRAN as it exists to test what is on top
+
+    -   There may be some things that can be tested without having a
+        full 5G system
+
+-   C: Ben Smith
+
+    -   Also very interested in the testing route
+
+    -   srsRAN can be build running tests instead of running a radio
+        interface
+
+-   Q: Kurt : Media playback was outside in the current architecture.  
+
+    -   C: Thorsten:
+
+        -   Using a third party player currently not part of the 3GPP
+            architecture
+
+    -   C: Klaus:
+
+        -   Integrated player is \"just\" a JavaScript library
+
+    -   C: Richard:
+
+        -   Current Architectural diagrams are more a high-level
+            overview
+
+        -   Good to have the discussion on the concrete implementation
+
+#### Issue discussion
+
+##### PBCH repetition
+
+-   Jaime: Ongoing work
+
+-   C: Stefan
+
+    -   Switch CAS from Rel 14 to Rel 16. All Rel. 16 related features
+        are switched on then
+
+-   C: Jordi
+
+    -   Given that srsLTE runs a whole Rel.14 eMBMS
+
+    -   PPCH with aggregation level up to 8 would be there
+
+#### 5GMS over eMBMS
+
+-   Q: Richard on current architecture for seamless switching:
+
+    -   What is the MBMS aware application in the current architecture?
+
+    -   Looks like there is no real MBMS aware application at the moment
+
+    -   Todo: Align the deployment with the architecture
+
+-   C 5GMS over eMBMS
+
+    -   Q: Richard: Excellent work. How are MSH and Media Player
+        realized?
+
+        -   Not discussed in detail
+
+    -   C: Kurt
+
+        -   Reuse existing components for MediaPlayer
+
+    -   C: Klaus:
+
+        -   Everything up for discussion especially in terms of porting
+            the code
+
+    -   C: Jordi:
+
+        -   Align to latest version of SA4
+
+        -   Separate call to discuss this
+
+    -   C: Richard
+
+        -   MediaServer part of the MBMS client is ok
+
+        -   Move MediaServer slightly out of the MBMS Client
+
+
+
 ## Minutes 19.11.2021
 
 ### Participants
