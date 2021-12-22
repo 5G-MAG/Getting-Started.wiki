@@ -3,8 +3,6 @@
 The goal of this documentation is to provide detailed information, the required steps and the resulting opportunities
 offered by the 5G-MAG Reference Tools for HLS playback via eMBMS. The final outcome is showcased in a short demo video:
 
-
-
 The remainder of this documentation is structured as follows: TODO
 
 ## Background
@@ -68,7 +66,7 @@ In order to enable eMBMS based HLS playback with the 5G-MAG Reference Tools, we 
   order to support application developers as well as 5G-MAG contributors for testing their improvements, ORS captured
   sample files ("raw data" = digitized I/Q data at LimeSDR Mini output) directly from a 5G BC transmitter.
 
-## 5G-MAG Reference Tools - Basic workflow
+## Basic workflow
 
 As described in [Requirements](#Requirements) we need the MBMS Modem, the MBMS Middleware and a media player in order to
 enable playback of HLS content in broadcast mode using the 5G-MAG Reference Tools. The basic interaction and output of
@@ -85,17 +83,44 @@ the illustration the media player is depicted as a separate component and not pa
 
 ## Installation
 
+Detailed installation instructions can be found in the respective Wiki documentation of the different projects. In order
+to enable HLS playback via MBMS the following steps are required:
+
+1. [Install the MBMS Modem](https://github.com/5G-MAG/rt-mbms-modem#readme)
+2. [Install the MBMS Middleware](https://github.com/5G-MAG/rt-mbms-mw#readme)
+3. [Install the Webinterface](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Webinterface#installation)
+4. [Download an HLS sample file](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files)
+
 ## Running the components
 
+Once all the required components have been installed, we need to sequentially start all of them. Depending on the
+concrete use case (either a live SDR input or a prerecorded sample file) the concrete calls are slightly different. 
+
 ### Using a prerecorded sample file
+This Section provides information on how to run the 5G-MAG Reference Tools using a prerecorded HLS sample file.
 
-### MBMS Modem
+#### MBMS Modem
+1. Follow the detailed instructions on how to configure multicast routing provided [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#run-the-mbms-modem)
+2. Stop and start the MBMS Modem as a service in order to generate or update the required configurations files. 
+   - `systemctl stop 5g-mag-rt-modem`
+   - `systemctl start 5g-mag-rt-modem`
+3. Since we don't want to run the MBMS Modem as service in the background but instead provide a prerecorded sample file we need to make sure that the service is not running. Calling `systemctl stop 5g-mag-rt-modem` stops the service. 
+4. Start the MBMS Modem with a sample as specified [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#run-a-sample-file). It is important to provide the right bandwidth to the MBMS Modem. Consequently, for a 5 MHz bandwidth sample file the command looks like this: `modem -f "PathToSample/samplefile.raw" -b 5`. 
+5. The final output of the terminal should like similar to the image below:
 
-### MBMS Middleware
 
-### Webinterface
+ 
 
-### Other players
+#### MBMS Middleware
+
+#### Webinterface
+
+### Using an SDR card
+
+Todo
+
+
+### Playback with other players
 
 #### VLC
 
