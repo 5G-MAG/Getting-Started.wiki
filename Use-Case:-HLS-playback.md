@@ -106,7 +106,7 @@ This Section provides information on how to run the 5G-MAG Reference Tools using
    - `systemctl start 5g-mag-rt-modem`
 3. Since we don't want to run the MBMS Modem as a service in the background but instead provide a prerecorded sample file, we need to make sure that the service is not running. Calling `systemctl stop 5g-mag-rt-modem` stops the service. 
 4. Start the MBMS Modem with a sample as specified [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#run-a-sample-file). It is important to provide the right bandwidth to the MBMS Modem. Consequently, for a 5 MHz bandwidth sample file, the command looks like this: `modem -f "PathToSample/samplefile.raw" -b 5`. 
-5. The final output on the terminal now should like similar to the image below:
+5. The final output on the terminal should now look like similar to the image below:
 
 
  
