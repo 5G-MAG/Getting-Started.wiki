@@ -101,11 +101,11 @@ This Section provides information on how to run the 5G-MAG Reference Tools using
 
 #### MBMS Modem
 1. Follow the detailed instructions on how to configure multicast routing provided [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#run-the-mbms-modem).
-2. Stop and start the MBMS Modem as a service in order to generate or update the required configurations files. 
+2. Stop and start the MBMS Modem as a service in order to generate or update the required configurations files. Note that this step might be required after a reboot again. 
    - `systemctl stop 5g-mag-rt-modem`
    - `systemctl start 5g-mag-rt-modem`
 3. Since we don't want to run the MBMS Modem as a service in the background but instead provide a prerecorded sample file, we need to make sure that the service is not running. Calling `systemctl stop 5g-mag-rt-modem` stops the service. 
-4. Start the MBMS Modem with a sample as specified [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#run-a-sample-file). It is important to provide the right bandwidth to the MBMS Modem. Consequently, for a 5 MHz bandwidth sample file, the command looks like this: `modem -f "PathToSample/samplefile.raw" -b 5`. 
+4. Start the MBMS Modem with a sample as specified [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#run-a-sample-file). It is important to provide the right bandwidth to the MBMS Modem. Consequently, for a 5 MHz bandwidth sample file, the command looks like this: `./modem -f "PathToSample/samplefile.raw" -b 5`. 
 
 The final output on the terminal should now look like similar to the output below:
 ````
@@ -132,7 +132,6 @@ modem[7891]:     MTCH 1: LCID 2, TMGI 0x00001009f165, 238.1.1.111:40101
 modem[7891]: -----
 ````
 
-
 #### MBMS Middleware
 Now that the MBMS Modem is running and exposes the FLUTE encoded content via UDP multicast to the MBMS Middleware we can start the latter as well. The MBMS Middleware listens to the local tun interface. Received multicast packets from the Receive Process are FLUTE decoded and the files are stored in the cache.
 
@@ -150,18 +149,46 @@ mw[6611]: 5g-mag-rt mw v0.9.0 starting up
 
 #### Webinterface
 
+For the purpose of this documentation we use the Webinterface to monitor the MBMS Modem and the MBMS Middleware. Moreover, we use the hls.js integration in the Webinterface to playback the final HLS stream. In order run the Webinterface perform the steps describe [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Webinterface#run-the-webinterface). 
+
+The Webinterface can also be started directly from its root folder:
+1. cd `/home/user/rt-wui`
+2. `node app.js` 
+
 ### Using an SDR card
 
 Todo
 
+### Playback
+The final playback is similar for both use cases "Using an SDR card" and "Using a prerecorded sample file".
 
-### Playback with other players
+#### Webinterface
+In order to use the webinterface for playback perform the following steps:
+
+1. Navigate to `http://localhost` in your browser
+2. Click `Middleware v.0.9.1` on the top right corner
+3. Click on the play button below the stream information
+4. An instance of hls.js is initialized playing the HLS stream
+
+The output for step 3 and step 4 should look similar to this:
+
+
 
 #### VLC
 
 #### Safari Type 1
 
 ## Troubleshooting
+
+### I/O errors in the MBMS Modem
+If you encounter I/O errors in the MBMS Modem there are a few things to try:
+
+1. Verify that the correct network interface is used to output the UDP multicast. See https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#multicast-routing
+2. Make sure to start/stop the MBMS Modem as a service before launching it from the `build` folder: 
+   - `systemctl start 5g-mag-rt-modem`
+   - `systemctl stop 5g-mag-rt-modem`
+3. Try starting the MBMS Modem with sudo rights: `sudo ./modem -f "PathToSample/samplefile.raw" -b 5
+
 
 ## References
 
