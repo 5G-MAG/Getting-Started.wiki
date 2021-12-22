@@ -3,7 +3,7 @@
 The goal of this documentation is to provide detailed information, the required steps and the resulting opportunities
 offered by the 5G-MAG Reference Tools for HLS playback via eMBMS. The final outcome is showcased in a short demo video:
 
-The remainder of this documentation is structured as follows: TODO
+
 
 ## Background
 
@@ -172,11 +172,13 @@ In order to use the webinterface for playback perform the following steps:
 
 The output for step 3 and step 4 should look similar to this:
 
+<img src="https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/wiki/rt-wui-mw-tab.jpg" width="800">
+
+<img src="https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/wiki/rt-wui-playback.jpg" width="800">
 
 ### VLC
 It is also possible to use other players like VLC. Simply paste the url to the `index.m3u8` into the VLC player. As an example the URL can look the following: `http://localhost/f/00001009f165/index.m3u8`. Replace the `localhost` part with the IP of the machine that is running the MBMS Middleware in order to access the stream from other machines in the same network.
 
-#### Safari Type 1
 
 ## Troubleshooting
 
