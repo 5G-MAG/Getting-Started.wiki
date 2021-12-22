@@ -1,18 +1,16 @@
 ## Introduction
 
-The goal of this documentation is to provide detailed information, the required steps and the resulting opportunities
-offered by the 5G-MAG Reference Tools for HLS playback via eMBMS. The final outcome is showcased in a short demo video:
-
+The goal of this documentation is to provide detailed information, the required steps and the resulting output by the 5G-MAG Reference Tools for HLS playback via MBMS. The final outcome is also illustrated in a short demo video that can be found [here](https://github.com/5G-MAG/Documentation-and-Architecture#5g-mag-reference-tools---demo-video---overview).
 
 
 ## Background
 
 ### HTTP Live Streaming (HLS)
 
-HTTP Live Streaming (also known as HLS) is an HTTP-based adaptive bitrate streaming communications protocol developed by
-Apple Inc. and released in 2009. [1]
-HLS is based on master and media playlists (m3u8 files). The master playlist links to media playlists while the media
-playlists describe the content. HLS is mainly used on Apple platforms due to native support. HLS typically uses the
+HTTP Live Streaming (HLS) is an HTTP-based adaptive bitrate streaming communications protocol developed by
+Apple Inc. and released in 2009 [1].
+HLS is based on master and media playlists (m3u8 files). The master playlist links to media playlists with the media
+playlists describing the content. HLS is mainly used on Apple platforms due to native support. HLS typically uses the
 Transport Stream (TS) media container, but also offers support for f-mp4/CMAF.
 
 More information can be found in the IETF HLS specification:
@@ -34,8 +32,10 @@ specifications:
 * [29.116 - Representational state transfer over xMB reference point between content provider and BM-SC](https://www.3gpp.org/ftp/Specs/archive/29_series/29.116)
 * [ETSI TS 123 246 - Multimedia Broadcast/Multicast Service (MBMS); Architecture and functional description ](https://www.etsi.org/deliver/etsi_ts/123200_123299/123246/)
 
-More information about the architecture of the 5G-MAG Reference Tools and how the MBMS broadcast mode is implemented can
-be found on the Wiki pages of the involved projects:
+### 5G-MAG Reference Tools 
+
+Detailed information about the architecture of the 5G-MAG Reference Tools and how the MBMS broadcast mode is implemented can
+be found on the Wiki pages of the different projects:
 
 * [MBMS Modem](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Modem)
 * [MBMS Middleware](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Middleware)
