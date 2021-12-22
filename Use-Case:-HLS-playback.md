@@ -1,0 +1,108 @@
+## Introduction
+
+The goal of this documentation is to provide detailed information, the required steps and the resulting opportunities
+offered by the 5G-MAG Reference Tools for HLS playback via eMBMS. The final outcome is showcased in a short demo video:
+
+
+
+The remainder of this documentation is structured as follows: TODO
+
+## Background
+
+### HTTP Live Streaming (HLS)
+
+HTTP Live Streaming (also known as HLS) is an HTTP-based adaptive bitrate streaming communications protocol developed by
+Apple Inc. and released in 2009. [1]
+HLS is based on master and media playlists (m3u8 files). The master playlist links to media playlists while the media
+playlists describe the content. HLS is mainly used on Apple platforms due to native support. HLS typically uses the
+Transport Stream (TS) media container, but also offers support for f-mp4/CMAF.
+
+More information can be found in the IETF HLS specification:
+
+* [RFC 8216 - HTTP Live Streaming](https://datatracker.ietf.org/doc/html/rfc8216)
+
+### Multimedia Broadcast/Multicast Service (MBMS)
+
+MBMS is a point-to-multipoint service in which data is transmitted from a single source entity to multiple recipients.
+The MBMS bearer service offers two modes, namely broadcast mode and multicast mode. In the scope of the 5G-MAG Reference
+Tools we focus on the broadcast mode.
+
+More information about MBMS and the related interfaces and components can be found in the corresponding 3GPP and ETSI
+specifications:
+
+* [23.246 - Multimedia Broadcast/Multicast Service (MBMS); Architecture and functional description(Release 16)](https://www.3gpp.org/ftp/Specs/archive/23_series/23.246/)
+* [26.347 - Multimedia Broadcast/Multicast Service (MBMS); Application Programming Interface and URL (Release 16)](https://www.3gpp.org/ftp/Specs/archive/26_series/26.347/)
+* [26.346 - Multimedia Broadcast/Multicast Service (MBMS); Protocols and codecs(Release 16)](https://www.3gpp.org/ftp/Specs/archive/26_series/26.346)
+* [29.116 - Representational state transfer over xMB reference point between content provider and BM-SC](https://www.3gpp.org/ftp/Specs/archive/29_series/29.116)
+* [ETSI TS 123 246 - Multimedia Broadcast/Multicast Service (MBMS); Architecture and functional description ](https://www.etsi.org/deliver/etsi_ts/123200_123299/123246/)
+
+More information about the architecture of the 5G-MAG Reference Tools and how the MBMS broadcast mode is implemented can
+be found on the Wiki pages of the involved projects:
+
+* [MBMS Modem](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Modem)
+* [MBMS Middleware](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Middleware)
+* [Webinterface](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Webinterface)
+
+## Requirements
+
+In order to enable eMBMS based HLS playback with the 5G-MAG Reference Tools, we need to install and run the following
+5G-MAG Reference Tools components:
+
+* [MBMS Modem](https://github.com/5G-MAG/rt-mbms-modem) (required): The MBMS Modem builds the lower part of the 5G-MAG
+  Reference Tools. Its main task is to convert a 5G BC input signal (received either as live I/Q raw data from the SDR
+  or as prerecorded SDR sample file) to multicast IP packets on the output. The MBMS Modem can run as background process
+  or can be started/stopped manually.
+* [MBMS Middleware](https://github.com/5G-MAG/rt-mbms-mw) (required): The MBMS Middleware presents the heart of the
+  5G-MAG Reference Tools. Its main task is to provide the best available content to the (internal or external)
+  application at any time. If available, it combines content from (mobile) broadband, WiFi with the 5G broadcast content
+  from the MBMS Modem using an advanced decision logic. The content is presented to the applications in the form of an
+  intelligent edge cache ready for pickup via http(s). Internally, the MBMS Middleware uses
+  the [5G-MAG Reference Tools FLUTE library](https://github.com/5G-MAG/rt-libflute) to decode FLUTE encoded manifest
+  files and media segments.
+* [RT Webinterace](https://github.com/5G-MAG/rt-wui) (optional): The 5G-MAG Reference Tools Webinterface (rt-wui)
+  provides an optional graphical webinterface with a control display for each 5G-MAG Reference Tools process (MBMS
+  Modem, MBMS Middleware). Its main purpose is to collect and display useful information from the MBMS Modem and the
+  MBMS Middleware. The webinterface provides basic browser-based HLS playback of the HLS manifest and segments provided
+  by the MBMS Middleare using [hls.js](https://github.com/video-dev/hls.js/).
+* [HLS sample recording](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files#hls-payload): In
+  order to support application developers as well as 5G-MAG contributors for testing their improvements, ORS captured
+  sample files ("raw data" = digitized I/Q data at LimeSDR Mini output) directly from a 5G BC transmitter.
+
+## 5G-MAG Reference Tools - Basic workflow
+
+As described in [Requirements](#Requirements) we need the MBMS Modem, the MBMS Middleware and a media player in order to
+enable playback of HLS content in broadcast mode using the 5G-MAG Reference Tools. The basic interaction and output of
+these components is illustrated in the Figure below:
+
+![Architecture](https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/architecture/5G-MAG%20RT%20Architecture%20simplified.drawio.png)
+
+The output of the SDR or the sample file serves as the input for the MBMS Modem. The MBMS Modem converts the input data
+to a UDP multicast. The UDP multicast serves as the input for the MBMS Middleware. The FLUTE encoded content is decoded
+in the MBMS Middleware using the [5G-MAG Reference Tools FLUTE library](https://github.com/5G-MAG/rt-libflute). Once the
+manifest files and media segments are FLUTE decoded they are cached in the middleware and made available to the media
+player via an Nginx proxy. The media player itself is not aware that the content is provided via broadcast. Note that in
+the illustration the media player is depicted as a separate component and not part of the web interface.
+
+## Installation
+
+## Running the components
+
+### Using a prerecorded sample file
+
+### MBMS Modem
+
+### MBMS Middleware
+
+### Webinterface
+
+### Other players
+
+#### VLC
+
+#### Safari Type 1
+
+## Troubleshooting
+
+## References
+
+[1] [https://en.wikipedia.org/wiki/HTTP_Live_Streaming](https://en.wikipedia.org/wiki/HTTP_Live_Streaming)
