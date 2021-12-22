@@ -15,3 +15,4 @@
 * [Release Information](Release-Information)
 
 ### Use cases
+* [MBMS HLS playback](Use-Case:-HLS-playback)
