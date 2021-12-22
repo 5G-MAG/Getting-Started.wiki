@@ -109,9 +109,20 @@ This Section provides information on how to run the 5G-MAG Reference Tools using
 5. The final output on the terminal should now look like similar to the image below:
 
 
- 
-
 #### MBMS Middleware
+Now that the MBMS Modem is running and exposes the FLUTE encoded content via UDP multicast to the MBMS Middleware we can start the latter as well. The MBMS Middleware listens to the local tun interface. Received multicast packets from the Receive Process are FLUTE decoded and the files are stored in the cache.
+
+In this example, we start the MBMS Middleware right from the build folder. That way potential debug output is directly logged to the terminal. 
+
+1. Navigate to the build folder of the MBMS Middleware, for instance: `cd /home/user/rt-mbms-mw/build`
+2. Start the middleware: `./mw`
+
+The output should look like this:
+
+````
+mw[6611]: 5g-mag-rt mw v0.9.0 starting up
+````
+
 
 #### Webinterface
 
