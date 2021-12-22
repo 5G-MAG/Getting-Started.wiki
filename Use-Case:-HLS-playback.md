@@ -62,7 +62,7 @@ In order to enable eMBMS based HLS playback with the 5G-MAG Reference Tools, we 
   Modem, MBMS Middleware). Its main purpose is to collect and display useful information from the MBMS Modem and the
   MBMS Middleware. The webinterface provides basic browser-based HLS playback of the HLS manifest and segments provided
   by the MBMS Middleare using [hls.js](https://github.com/video-dev/hls.js/).
-* [HLS sample recording](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files#hls-payload): In
+* [HLS sample recording](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files#hls-payload) (optional): In
   order to support application developers as well as 5G-MAG contributors for testing their improvements, ORS captured
   sample files ("raw data" = digitized I/Q data at LimeSDR Mini output) directly from a 5G BC transmitter.
 
