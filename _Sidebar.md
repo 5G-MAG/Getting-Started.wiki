@@ -15,4 +15,4 @@
 * [Release Information](Release-Information)
 
 ### Use cases
-* [MBMS HLS playback](Use-Case:HLS-playback)
+* [MBMS HLS Playback](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback)
