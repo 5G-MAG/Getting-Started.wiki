@@ -6,7 +6,7 @@
 * <a href="#Configuration"> Configuration</a>
 
 ## Description
-The **MBMS Middleware** presents the heart of the 5G-MAG Reference Tools. Its main task is to provide the best available content to the (internal or external) application at any time. If available, it combines content from (mobile) broadband, WiFi with the 5G BC content from the *MBMS Model* using an advanced decision logic. The content is presented to the applications in form of an intelligent edge cache ready for pick up via http(s).
+The **MBMS Middleware** presents the heart of the 5G-MAG Reference Tools. Its main task is to provide the best available content to the (internal or external) application at any time. If available, it combines content from (mobile) broadband, WiFi with the 5G BC content from the *MBMS Modem* using an advanced decision logic. The content is presented to the applications in form of an intelligent edge cache ready for pick up via http(s).
 
 ![Architecture](https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/architecture/5G-MAG%20RT%20Architecture%20Current%20Architecture%205G%20Media%20Client%20v8.drawio.png)
 
