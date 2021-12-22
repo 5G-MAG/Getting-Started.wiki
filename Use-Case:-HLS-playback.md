@@ -43,8 +43,8 @@ be found on the Wiki pages of the different projects:
 
 ## Requirements
 
-In order to enable eMBMS based HLS playback with the 5G-MAG Reference Tools, we need to install and run the following
-5G-MAG Reference Tools components:
+In order to enable eMBMS based HLS playback with the 5G-MAG Reference Tools, we need to install and run the following components of the
+5G-MAG Reference Tools:
 
 * [MBMS Modem](https://github.com/5G-MAG/rt-mbms-modem) (required): The MBMS Modem builds the lower part of the 5G-MAG
   Reference Tools. Its main task is to convert a 5G BC input signal (received either as live I/Q raw data from the SDR
@@ -78,7 +78,9 @@ The output of the SDR or the sample file serves as the input for the MBMS Modem.
 to a UDP multicast. The UDP multicast serves as the input for the MBMS Middleware. The FLUTE encoded content is decoded
 in the MBMS Middleware using the [5G-MAG Reference Tools FLUTE library](https://github.com/5G-MAG/rt-libflute). Once the
 manifest files and media segments are FLUTE decoded they are cached in the middleware and made available to the media
-player via an Nginx proxy. The media player itself is not aware that the content is provided via broadcast. Note that in
+player via an Nginx proxy. The media player itself is not aware that the content is provided via broadcast. 
+
+Note that in
 the illustration the media player is depicted as a separate component and not part of the web interface.
 
 ## Installation
@@ -101,7 +103,7 @@ This Section provides information on how to run the 5G-MAG Reference Tools using
 
 #### MBMS Modem
 1. Follow the detailed instructions on how to configure multicast routing provided [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#run-the-mbms-modem).
-2. Stop and start the MBMS Modem as a service in order to generate or update the required configurations files. Note that this step might be required after a reboot again. 
+2. Stop and start the MBMS Modem as a service in order to generate or update the required configurations files. Note that this step might be required again after a reboot. 
    - `systemctl stop 5g-mag-rt-modem`
    - `systemctl start 5g-mag-rt-modem`
 3. Since we don't want to run the MBMS Modem as a service in the background but instead provide a prerecorded sample file, we need to make sure that the service is not running. Calling `systemctl stop 5g-mag-rt-modem` stops the service. 
@@ -160,7 +162,7 @@ The Webinterface can also be started directly from its root folder:
 Todo
 
 ## Playback
-The final playback is similar for both use cases "Using an SDR card" and "Using a prerecorded sample file".
+The final playback is similar for both use cases _"Using an SDR card"_ and _"Using a prerecorded sample file"_.
 
 ### Webinterface
 In order to use the webinterface for playback perform the following steps:
