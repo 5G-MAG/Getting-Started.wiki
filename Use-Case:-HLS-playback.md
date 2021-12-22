@@ -106,7 +106,31 @@ This Section provides information on how to run the 5G-MAG Reference Tools using
    - `systemctl start 5g-mag-rt-modem`
 3. Since we don't want to run the MBMS Modem as a service in the background but instead provide a prerecorded sample file, we need to make sure that the service is not running. Calling `systemctl stop 5g-mag-rt-modem` stops the service. 
 4. Start the MBMS Modem with a sample as specified [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#run-a-sample-file). It is important to provide the right bandwidth to the MBMS Modem. Consequently, for a 5 MHz bandwidth sample file, the command looks like this: `modem -f "PathToSample/samplefile.raw" -b 5`. 
-5. The final output on the terminal should now look like similar to the image below:
+
+The final output on the terminal should now look like similar to the output below:
+````
+modem[7891]: 5g-mag-rt modem v1.1.1 starting up
+modem[7891]: Initialising SDR
+modem[7891]: Launching phy thread with realtime scheduling priority 10
+modem[7891]: Launching phy thread with realtime scheduling priority 10
+modem[7891]: Launching phy thread with realtime scheduling priority 10
+modem[7891]: Launching phy thread with realtime scheduling priority 10
+modem[7891]: Launching phy thread with realtime scheduling priority 10
+modem[7891]: Raising main thread to realtime scheduling priority 20
+modem[7891]: GPS data stream started
+modem[7891]: TUN file descriptor 6
+modem[7891]: Starting RESTful API handler at http://0.0.0.0:3010/modem-api/
+modem[7891]: Phy: PSS/SSS detected: Mode FDD, PCI 333, CFO 0.18315084 KHz, CP Extended
+modem[7891]: Phy: MIB Decoded. Mode FDD, PCI 333, PRB 25, Ports 1, CFO 0.18315084 KHz, SFN 0
+modem[7891]: Decoded MIB at target sample rate, TTI is 120. Subframe synchronized.
+modem[7891]: CINR 16.13 dB
+modem[7891]: PDSCH: MCS 5, BLER 0.0, BER 0.0
+modem[7891]: MCCH: MCS 2, BLER 0.0, BER 0.0
+modem[7891]: MCH 0: MCS 16, BLER 0.0, BER 0.05661512027491409
+modem[7891]:     MTCH 0: LCID 1, TMGI 0x00000009f165, 238.1.1.95:40085
+modem[7891]:     MTCH 1: LCID 2, TMGI 0x00001009f165, 238.1.1.111:40101
+modem[7891]: -----
+````
 
 
 #### MBMS Middleware
