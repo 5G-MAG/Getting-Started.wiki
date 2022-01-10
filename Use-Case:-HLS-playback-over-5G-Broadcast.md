@@ -1,14 +1,13 @@
 ## Introduction
 
-The goal of this documentation is to provide detailed information, the required steps and the resulting output by the 5G-MAG Reference Tools for HLS playback via MBMS. The final outcome is also illustrated in a short demo video that can be found [here](https://github.com/5G-MAG/Documentation-and-Architecture#5g-mag-reference-tools---demo-video---overview).
-
+The goal of this documentation is to provide a use-case oriented information, i.e., the required steps to setup the 5G-MAG Reference Tools to playback a HLS video which was received via 5G Broadcast [1] can be viewed by using the 5G-MAG Reference Tools. The final outcome is also illustrated in a short demo video that can be found [here](https://github.com/5G-MAG/Documentation-and-Architecture#5g-mag-reference-tools---demo-video---overview).
 
 ## Background
 
 ### HTTP Live Streaming (HLS)
 
 HTTP Live Streaming (HLS) is an HTTP-based adaptive bitrate streaming communications protocol developed by
-Apple Inc. and released in 2009 [1].
+Apple Inc. and released in 2009 [2].
 HLS is based on master and media playlists (m3u8 files). The master playlist links to media playlists with the media
 playlists describing the content. HLS is mainly used on Apple platforms due to native support. HLS typically uses the
 Transport Stream (TS) media container, but also offers support for f-mp4/CMAF.
@@ -20,8 +19,7 @@ More information can be found in the IETF HLS specification:
 ### Multimedia Broadcast/Multicast Service (MBMS)
 
 MBMS is a point-to-multipoint service in which data is transmitted from a single source entity to multiple recipients.
-The MBMS bearer service offers two modes, namely broadcast mode and multicast mode. In the scope of the 5G-MAG Reference
-Tools we focus on the broadcast mode.
+The MBMS bearer service offers two modes, namely broadcast mode and multicast mode. This use-case focus on the broadcast reception mode (5G Broadcast).
 
 More information about MBMS and the related interfaces and components can be found in the corresponding 3GPP and ETSI
 specifications:
@@ -43,8 +41,7 @@ be found on the Wiki pages of the different projects:
 
 ## Requirements
 
-In order to enable eMBMS based HLS playback with the 5G-MAG Reference Tools, we need to install and run the following components of the
-5G-MAG Reference Tools:
+In order to be able to play an HLS video which is received by 5G Broadcast, we need to install and run the following components of the 5G-MAG Reference Tools (make sure you have the suggested [hardware](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Hardware-Requirements#hardware-requirements) and [OS](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Hardware-Requirements#os) ready):
 
 * [MBMS Modem](https://github.com/5G-MAG/rt-mbms-modem) (required): The MBMS Modem builds the lower part of the 5G-MAG
   Reference Tools. Its main task is to convert a 5G BC input signal (received either as live I/Q raw data from the SDR
@@ -57,14 +54,19 @@ In order to enable eMBMS based HLS playback with the 5G-MAG Reference Tools, we 
   intelligent edge cache ready for pickup via http(s). Internally, the MBMS Middleware uses
   the [5G-MAG Reference Tools FLUTE library](https://github.com/5G-MAG/rt-libflute) to decode FLUTE encoded manifest
   files and media segments.
-* [RT Webinterace](https://github.com/5G-MAG/rt-wui) (optional): The 5G-MAG Reference Tools Webinterface (rt-wui)
+* [RT Webinterace](https://github.com/5G-MAG/rt-wui) (optional): The 5G-MAG Reference Tools WebUserInterface (rt-wui)
   provides an optional graphical webinterface with a control display for each 5G-MAG Reference Tools process (MBMS
   Modem, MBMS Middleware). Its main purpose is to collect and display useful information from the MBMS Modem and the
   MBMS Middleware. The webinterface provides basic browser-based HLS playback of the HLS manifest and segments provided
-  by the MBMS Middleare using [hls.js](https://github.com/video-dev/hls.js/).
+  by the MBMS Middlware using [hls.js](https://github.com/video-dev/hls.js/).
+
+
 * [HLS sample recording](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files#hls-payload) (optional): In
   order to support application developers as well as 5G-MAG contributors for testing their improvements, ORS captured
   sample files ("raw data" = digitized I/Q data at LimeSDR Mini output) directly from a 5G BC transmitter.
+
+OR -
+* Software Defined Radio (SDR) (optional): In case you are able to receive 5G Broadcast live signals, you need a Software Defined Radio (SDR) to convert the radio signal to an digitized I/Q data to feed the MBMS modem. A list of working SDRs can be found [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Hardware-Requirements#supported-sdr)
 
 ## Basic workflow
 
@@ -91,7 +93,7 @@ to enable HLS playback via MBMS the following steps are required:
 1. [Install the MBMS Modem](https://github.com/5G-MAG/rt-mbms-modem#readme)
 2. [Install the MBMS Middleware](https://github.com/5G-MAG/rt-mbms-mw#readme)
 3. [Install the Webinterface](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Webinterface#installation)
-4. [Download an HLS sample file](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files)
+4. [Download an HLS sample file](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files) or setup an HLS live stream on your transmitting infrastructure
 
 ## Running the components
 
@@ -196,4 +198,5 @@ If you encounter I/O errors in the MBMS Modem there are a few things to try:
 
 ## References
 
-[1] [https://en.wikipedia.org/wiki/HTTP_Live_Streaming](https://en.wikipedia.org/wiki/HTTP_Live_Streaming)
+[1] [LTE-based 5G Terrestrial Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture#lte-based-5g-terrestrial-broadcast) <br />
+[2] [https://en.wikipedia.org/wiki/HTTP_Live_Streaming](https://en.wikipedia.org/wiki/HTTP_Live_Streaming)
