@@ -15,4 +15,4 @@
 * [Release Information](Release-Information)
 
 ### Use cases
-* [HLS Playback](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
+* [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
