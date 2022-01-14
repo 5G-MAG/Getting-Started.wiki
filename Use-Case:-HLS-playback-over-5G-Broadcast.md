@@ -43,30 +43,15 @@ be found on the Wiki pages of the different projects:
 
 In order to be able to play an HLS video which is received by 5G Broadcast, we need to install and run the following components of the 5G-MAG Reference Tools (make sure you have the suggested [hardware](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Hardware-Requirements#hardware-requirements) and [OS](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Hardware-Requirements#os) ready):
 
-* [MBMS Modem](https://github.com/5G-MAG/rt-mbms-modem) (required): The MBMS Modem builds the lower part of the 5G-MAG
-  Reference Tools. Its main task is to convert a 5G BC input signal (received either as live I/Q raw data from the SDR
-  or as prerecorded SDR sample file) to multicast IP packets on the output. The MBMS Modem can run as background process
-  or can be started/stopped manually.
-* [MBMS Middleware](https://github.com/5G-MAG/rt-mbms-mw) (required): The MBMS Middleware presents the heart of the
-  5G-MAG Reference Tools. Its main task is to provide the best available content to the (internal or external)
-  application at any time. If available, it combines content from (mobile) broadband, WiFi with the 5G broadcast content
-  from the MBMS Modem using an advanced decision logic. The content is presented to the applications in the form of an
-  intelligent edge cache ready for pickup via http(s). Internally, the MBMS Middleware uses
-  the [5G-MAG Reference Tools FLUTE library](https://github.com/5G-MAG/rt-libflute) to decode FLUTE encoded manifest
-  files and media segments.
-* [RT Webinterace](https://github.com/5G-MAG/rt-wui) (optional): The 5G-MAG Reference Tools WebUserInterface (rt-wui)
-  provides an optional graphical webinterface with a control display for each 5G-MAG Reference Tools process (MBMS
-  Modem, MBMS Middleware). Its main purpose is to collect and display useful information from the MBMS Modem and the
-  MBMS Middleware. The webinterface provides basic browser-based HLS playback of the HLS manifest and segments provided
-  by the MBMS Middlware using [hls.js](https://github.com/video-dev/hls.js/).
 
+| Component  | Required/Optional | Min version  | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| [MBMS Modem](https://github.com/5G-MAG/rt-mbms-modem) | Required | v1.1.1  | The MBMS Modem builds the lower part of the 5G-MAG Reference Tools. Its main task is to convert a 5G BC input signal (received either as live I/Q raw data from the SDR or as prerecorded SDR sample file) to multicast IP packets on the output. The MBMS Modem can run as background process or can be started/stopped manually. |
+| [MBMS Middleware](https://github.com/5G-MAG/rt-mbms-mw) | Required | v0.9.1 | The MBMS Middleware presents the heart of the 5G-MAG Reference Tools. Its main task is to provide the best available content to the (internal or external) application at any time. If available, it combines content from (mobile) broadband, WiFi with the 5G broadcast content from the MBMS Modem using an advanced decision logic. The content is presented to the applications in the form of an intelligent edge cache ready for pickup via http(s). Internally, the MBMS Middleware uses the [5G-MAG Reference Tools FLUTE library](https://github.com/5G-MAG/rt-libflute) to decode FLUTE encoded manifest files and media segments. |
+| [RT Webinterace](https://github.com/5G-MAG/rt-wui)| Optional | v0.0.10 | The 5G-MAG Reference Tools WebUserInterface (rt-wui)provides an optional graphical webinterface with a control display for each 5G-MAG Reference Tools process (MBMS Modem, MBMS Middleware). Its main purpose is to collect and display useful information from the MBMS Modem and the MBMS Middleware. The webinterface provides basic browser-based HLS playback of the HLS manifest and segments provided by the MBMS Middlware using [hls.js](https://github.com/video-dev/hls.js/). |
+| [HLS sample recording](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files#hls-payload)  | Optional (setup requires either a sample recoding or a an SDR) | / | In order to support application developers as well as 5G-MAG contributors for testing their improvements, ORS captured sample files ("raw data" = digitized I/Q data at LimeSDR Mini output) directly from a 5G BC transmitter.
+| Software Defined Radio (SDR) | Optional (setup requires either a sample recoding or a an SDR) | / | In case you are able to receive 5G Broadcast live signals, you need a Software Defined Radio (SDR) to convert the radio signal to an digitized I/Q data to feed the MBMS modem. A list of working SDRs can be found [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Hardware-Requirements#supported-sdr)
 
-* [HLS sample recording](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files#hls-payload) (optional): In
-  order to support application developers as well as 5G-MAG contributors for testing their improvements, ORS captured
-  sample files ("raw data" = digitized I/Q data at LimeSDR Mini output) directly from a 5G BC transmitter.
-
-OR -
-* Software Defined Radio (SDR) (optional): In case you are able to receive 5G Broadcast live signals, you need a Software Defined Radio (SDR) to convert the radio signal to an digitized I/Q data to feed the MBMS modem. A list of working SDRs can be found [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Hardware-Requirements#supported-sdr)
 
 ## Basic workflow
 
