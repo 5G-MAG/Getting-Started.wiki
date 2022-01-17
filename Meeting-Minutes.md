@@ -11,6 +11,83 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * C = Comment
 * A = Answer
 
+## Minutes 14.01.2022
+
+### Participants
+
+Klaus Kuehnhammer [Bitstem], Alessandro Lucco-Catello [RAI], Kurt Krauss [Dolby], [ORS] Johann Mika, [ORS] Fabian Bottesch, Jaime Sánchez Roldán (UPV), Romain Bouqueau [Motion Spell], [ORS] Stefan Babel, Aaron Montilla (UPV) (aaron), Federico Maria Pandolfi [Rai], Ali C. Begen# Ozu# TR, Michal Bureš, Jordi J. Gimenez (5G-MAG), John Elliott, Frédéric Gabin, [RTÉ] Jim Higgins, Elfed Howells, Richard Bradbury (BBC), Thomas Stockhammer, Alex Buchan (DTG), Alvaro (UPV), Rashmita Das, David Fernández Piñas, Luis Felipe Ariza Vesga, Daniel Silhavy [Fraunhofer FOKUS]
+
+### Slides
+* https://member.5g-mag.com/wg/TF-RT/document/637
+* https://drive.google.com/file/d/1r6USokUzodEc7HfihRkyeU14ejPdmyTy/view?usp=sharing
+
+### Notes
+
+#### Abbreviations
+* C: Comment
+* Q: Question
+* A: Answer
+* AI: Action Item
+
+#### Recap 2021
+
+No comments
+
+#### Developers update
+* Jaime C: 
+  * PBCH repetition done nearly 90 %, will update the issue as soon as its done.
+  * No pull request so far.
+* @Jordi AI: Action Jordi to contact guys from srsLTE, check how to align/leverage things
+
+#### Hackathon
+Please answer the Doodle poll if you are interested in participating: https://doodle.com/poll/v2trkuxmwqhp8rz3
+
+#### Discuss open issues
+* Michal - C: 
+  *  Feedback: adapt software for HackRF for more precision, problems with HackRF in synchronization (BladeRF: works correctly)
+  * Details: HackRF: 
+    * Have not been able to synchronize the process, starts normally, SDR properties are shown but not able to synchronize. Alessandro Lucco is seeing similar issues, maybe after some tests next week Alessandro Lucco can report on it in the issue. 
+    * Alex Buchan -C : BladeRF and HackRF: did not work similar experience; initially constellation diagram can be seen, lost synchronization; BladeRF will be tested next week in the lab.
+    * Klaus - C:
+      * Maybe hardware issues
+      * Maybe connection loss
+      * Going to put command line arguments to get more log output to see what goes wrong 
+* Michal: C: struggling to synchronize for recordings
+  * Recording using rt-mbms-mode,writing causes struggling
+  * With reception only synchronization is working
+  * AI: @Stefan and @Johann trying to reproduce using BladeRF
+sample files problems (RTP): 5 MHz 1.25 kHZ SCS working; issues with 5 MHz and 7.5 kHz, 6, 7, 8 MHz, video is jerky
+  * AI: @Michal to share problematic files
+  * AI: @Daniel to reproduce
+* Jaime Q: Rel16 Aggregation Level 16; can we change the value to Aggregation Level 8 
+  * Johann - A: Can only switch between Rel 14 and 16 so not that easy to change
+
+#### 5GMS over eMBMS – Next steps
+* Thomas C: (i) Matrix reporting and (ii) 2 cases for hybrid operation (coverage extension and Broadcast on demand)
+  * Thomas to share the latest version, Richard added some details on Github
+  * https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI221283.zip
+* C Richard: MSH do not need to talk to MBMS Client, the M5d in an additional field to ; how many packets are received by MBMS
+  * Media player is (logical) always part of the client but does not necessarily been implemented, depending on the deployment (internal function calls, library, remote procedure call,…)
+* C Daniel: in dash.js you can use the API and register for certain notification
+* C Richard: might be separate process, library etc.
+* Programming language:
+  * C Klaus: open to suggestion for programming language
+  * Q Richard: dash.js separately from MSH or both in one process?
+    * A Klaus: Setup MSH as node.js service in background; easy to refactor along player
+  * Q Richard: communication mechanism between process to talk to dash.js in separate browser?
+    * A Klaus: Client to server can be REST. Server to client Websockets.
+  * C Daniel: Node.js wants to talk to dash.js is more complicated, might use Websockets 
+  * C Klaus: Client could expose websocket that browser sends event, but is basically initial idea
+  * C Richard: not a bad idea to be portable for different OS and environments
+  * C Thomas: if we get it done in JavaScript (APIs, security, communication protocol) than this also might work in lower implementation levels; do we want to run MSH in a browser? 
+  * C Richard: MSH in same process (browser), M6 M7 specified in independent language, separate Node.js process, client-service subcode (?) extra work
+  * C Daniel: libraries that convert Node.js code to Javascript code, Browserify
+  * C Klaus: want to be as flexible as possible
+  * C: Klaus will share insights when he started with implementation in Github
+
+#### Any other item
+
+
 ## Minutes 10.12.2021
 
 ### Participants
