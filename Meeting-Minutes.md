@@ -10,6 +10,7 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * Q = Question
 * C = Comment
 * A = Answer
+* AI = Action Item
 
 ## Minutes 14.01.2022
 
