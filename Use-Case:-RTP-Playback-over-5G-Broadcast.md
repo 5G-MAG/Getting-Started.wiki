@@ -1,6 +1,6 @@
 ## Introduction
 
-The goal of this documentation is to provide a use-case oriented information, i.e., the required steps to setup the 5G-MAG Reference Tools to use an RTP stream which was received via 5G Broadcast [1] , processed by the [MBMS Modem](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Modem) and played in a third-party media player such as ffplay or VLC. 
+The goal of this documentation is to provide a use-case oriented information, i.e., the required steps to setup the 5G-MAG Reference Tools to use an RTP stream which was received via 5G Broadcast [1], processed by the [MBMS Modem](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Modem) and played in a third-party media player such as ffplay or VLC. 
 
 ## Background
 
@@ -40,17 +40,17 @@ In order to be able to play an RTP stream which is received by 5G Broadcast, we 
 
 | Component  | Required/Optional | Min version  | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| [MBMS Modem](https://github.com/5G-MAG/rt-mbms-modem) | Required | v1.1.1  | The MBMS Modem builds the lower part of the 5G-MAG Reference Tools. Its main task is to convert a 5G BC input signal (received either as live I/Q raw data from the SDR or as prerecorded SDR sample file) to multicast IP packets on the output. The MBMS Modem can run as background process or can be started/stopped manually. |
-| [RTP sample recording](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files#rtp-payload)  | Optional (setup requires either a sample recording or a an SDR) | / | In order to support application developers as well as 5G-MAG contributors for testing their improvements, ORS captured sample files ("raw data" = digitized I/Q data at LimeSDR Mini output) directly from a 5G BC transmitter.
-| Software Defined Radio (SDR) | Optional (setup requires either a sample recoding or a an SDR) | / | In case you are able to receive 5G Broadcast live signals, you need a Software Defined Radio (SDR) to convert the radio signal to an digitized I/Q data to feed the MBMS modem. A list of working SDRs can be found [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Hardware-Requirements#supported-sdr)
-| Video Player | Required | / | For playback of the UDP multicast that is exposed by the MBMS modem we need a player that can handle UDP multicast inputs. As part of this tutorial we will demonstrate playback in the [VLC Media Player](https://www.videolan.org/vlc/) and [ffplay](https://ffmpeg.org/download.html)
+| [MBMS Modem](https://github.com/5G-MAG/rt-mbms-modem) | Required | v1.1.1  | The MBMS Modem builds the lower part of the 5G-MAG Reference Tools. Its main task is to convert a 5G BC input signal (received either as live I/Q raw data from the SDR or as prerecorded SDR sample file) to multicast IP packets on the output. The MBMS Modem can run as a background process or can be started/stopped manually. |
+| [RTP sample recording](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files#rtp-payload)  | Optional (setup requires either a sample recording or a SDR) | / | In order to support application developers as well as 5G-MAG contributors for testing their improvements, ORS captured sample files ("raw data" = digitized I/Q data at LimeSDR Mini output) directly from a 5G BC transmitter.
+| Software Defined Radio (SDR) | Optional (setup requires either a sample recoding or a SDR) | / | In case you are able to receive 5G Broadcast live signals, you need a Software Defined Radio (SDR) to convert the radio signal to a digitized I/Q data to feed the MBMS modem. A list of working SDRs can be found [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Hardware-Requirements#supported-sdr)
+| Video Player | Required | / | For playback of the UDP multicast that is exposed by the MBMS modem we need a player that can handle UDP multicast inputs. As part of this tutorial, we will demonstrate playback in the [VLC Media Player](https://www.videolan.org/vlc/) and [ffplay](https://ffmpeg.org/download.html)
 
 
 ## Basic workflow
 
 As described in [Requirements](#Requirements) we need the MBMS Modem, the MBMS Middleware and a media player in order to
 enable playback of HLS content in broadcast mode using the 5G-MAG Reference Tools. The basic interaction and output of
-these components is illustrated in the Figure below:
+these components are illustrated in the Figure below:
 
 ![Architecture](https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/architecture/5G-MAG%20RT%20Architecture%20RTP%20example.drawio.png)
 
@@ -113,7 +113,7 @@ Todo
 The final playback is similar for both use cases _"Using an SDR card"_ and _"Using a prerecorded sample file"_.
 
 ### Playback url
-To identify the correct multicast address for playback, navigate to the terminal in which the modem process is runnin and check the log output. Next to the `TMGI` information the multicast addresses are listed:
+To identify the correct multicast address for playback, navigate to the terminal in which the modem process is running and check the log output. Next to the `TMGI` information, the multicast addresses are listed:
 
 ````
 modem[10498]: CINR 20.38 dB
@@ -124,7 +124,7 @@ modem[10498]:     MTCH 0: LCID 1, TMGI 0x00000309f165, **238.1.1.95:40085**
 modem[10498]:     MTCH 1: LCID 2, TMGI 0x00001009f165, **239.11.4.10:5520**
 modem[10498]: -----
 ````
-In this case we see two addresses, `238.1.1.95:40085` and `239.11.4.10:5520`. 
+In this case, we see two addresses, `238.1.1.95:40085` and `239.11.4.10:5520`. 
 
 ### ffplay
 To play the stream in ffplay run the following steps
@@ -151,7 +151,7 @@ The output should look like this:
 ## Troubleshooting
 
 ### I/O errors in the MBMS Modem
-If you encounter I/O errors in the MBMS Modem there are a few things to try:
+If you encounter I/O errors in the MBMS Modem, there are a few things to try:
 
 1. Verify that the correct network interface is used to output the UDP multicast. See https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#multicast-routing
 2. Make sure to start/stop the MBMS Modem as a service before launching it from the `build` folder: 
