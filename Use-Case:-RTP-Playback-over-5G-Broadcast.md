@@ -1,6 +1,6 @@
 ## Introduction
 
-The goal of this documentation is to provide a use-case oriented information, i.e., the required steps to setup the 5G-MAG Reference Tools to playback an RTP stream which was received via 5G Broadcast [1] and can be viewed by using the 5G-MAG Reference Tools. 
+The goal of this documentation is to provide a use-case oriented information, i.e., the required steps to setup the 5G-MAG Reference Tools to use an RTP stream which was received via 5G Broadcast [1] , processed by the [MBMS Modem](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Modem) and played in a third-party media player such as ffplay or VLC. 
 
 ## Background
 
