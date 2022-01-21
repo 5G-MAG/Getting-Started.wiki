@@ -91,8 +91,8 @@ This Section provides information on how to run the 5G-MAG Reference Tools using
 #### MBMS Modem
 1. Follow the detailed instructions on how to configure multicast routing provided [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#run-the-mbms-modem).
 2. Stop and start the MBMS Modem as a service in order to generate or update the required configurations files. Note that this step might be required again after a reboot. 
-   - `systemctl stop 5g-mag-rt-modem`
-   - `systemctl start 5g-mag-rt-modem`
+   - `systemctl stop 5gmag-rt-modem`
+   - `systemctl start 5gmag-rt-modem`
 3. Since we don't want to run the MBMS Modem as a service in the background but instead provide a prerecorded sample file, we need to make sure that the service is not running. Calling `systemctl stop 5g-mag-rt-modem` stops the service. 
 4. Start the MBMS Modem with a sample as specified [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/mbms-modem#run-a-sample-file). It is important to provide the right bandwidth to the MBMS Modem. Consequently, for a 5 MHz bandwidth sample file, the command looks like this: `./modem -f "PathToSample/samplefile.raw" -b 5`. 
 
