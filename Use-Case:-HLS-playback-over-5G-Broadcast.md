@@ -75,9 +75,9 @@ the illustration the media player is depicted as a separate component and not pa
 Detailed installation instructions can be found in the respective Wiki documentation of the different projects. In order
 to enable HLS playback via MBMS the following steps are required:
 
-1. [Install the MBMS Modem](https://github.com/5G-MAG/rt-mbms-modem#readme)
-2. [Install the MBMS Middleware](https://github.com/5G-MAG/rt-mbms-mw#readme)
-3. [Install the Webinterface](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Webinterface#installation)
+1. [Install the MBMS Modem](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Modem#Installation)
+2. [Install the MBMS Middleware](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Middleware#Installation)
+3. [Install the Webinterface](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Webinterface#Installation)
 4. [Download an HLS sample file](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Sample-Files) or setup an HLS live stream on your transmitting infrastructure
 
 ## Running the components
