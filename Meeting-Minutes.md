@@ -1,6 +1,6 @@
 
 ## Next meeting
-The next meeting will take place on November 15th 2021
+The next meeting will take place on February 25th 2021
 
 ### Dial-in data
 Join Zoom Meeting
@@ -11,6 +11,98 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * C = Comment
 * A = Answer
 * AI = Action Item
+
+## Minutes 04.02.2022
+
+#### Participants
+John Elliott [BBC], Jaime Sánchez Roldán (UPV), Johann Mika, akram, Luis Felipe Ariza Vesga ID:TOLUl, Jordi J. Giménez, Álvaro Ibáñez Latorre (UPV), [RTÉ] Jim Higgins, Klaus Kuehnhammer [Bitstem] , Ben Smith [EDT], Aaron Montilla UPV , Michal Bureš, Tünde Kaufman, Alex Buchan (DTG), Song XU, Romain Bouqueau, Elfed Howells, Christophe Burdinat (Ateme), Juan Carlos Otero Castellar, Juan Caviedes, Kurt Krauss [Dolby], Michal Bureš, Thomas Stockhammer, Umesh Tallam (OptM Media), Subramanian S, Richard Bradbury (BBC), Francesc Mas (CCMA S.A.), alessandro_lucco [RAI], Federico Maria Pandolfi [Rai], Srinivasan, Juan Caviedes, OptM Admin, [ORS] Fabian Bottesch, T. Lohmar, Daniel Silhavy
+
+### Slides
+* https://member.5g-mag.com/wg/TF-RT/document/654
+* https://drive.google.com/file/d/1jc6QDqnBfVxBCJB2qeoO58b8-QsYNzJr/view?usp=sharing
+
+### Notes
+
+#### Organization
+No comments
+
+#### Developers update
+
+##### MW Test tool
+* Ben Smith - C: This is a great contribution Daniel, thank you! I would like to offer my support for this work if possible.
+
+##### Klaus Raptor10
+* Issue a pull request
+* Probably no license issues
+* Aaron can do some checks as well
+
+##### srsRAN/srsLTE Rebasing
+* No new features most of the work on eNB side
+* Merge before workshop
+* Additional testing required
+* Felipe - Q : Do you know if OBECA’s receiver of feMBMs in srsLTE works for 1.4 and 3 MHz of bandwidth?
+  * 3MHz works we got samples for that
+  * 1,4 MHz not tested, Felipe to test
+* In theory: We could provide a PR back to srsRAN
+* Jordi to reached out to srsRAN guys, no feedback yet
+* Ben - C: Klaus, I am willing to support regression testing with srsRAN. I have a working srsrRAN NiB solution so can make comparisons I think.
+
+##### Sample files
+* New recording: 5MHz sample recording ORS, to be shared soon. Additional recordings to be done once possible. 
+* Any other sample recordings are welcome
+
+##### Repetition of PBCH 
+* Jaime - C
+  * Cleaning up the code, speak with Klaus about some issues
+  * Repetition is implemented, as well as aggregation level 16
+  * Would be good to merge against srsRAN changes
+* Felipe - C
+  * Maybe can make trip to Austria
+  * Make some tests with srsRAN to understand the code 
+  * Interested 1,4 MHz and 3MHz
+* Klaus - C
+  * Enabling modem to receive two streams 
+  * @Daniel: Open issue 
+
+#### Hackathon
+* All looking forward to doing Hackathon in the summer
+
+#### 5G-MAG - Internal member synchronization call
+* No comments
+
+#### Discuss open issues, collect feedback and potential contributions
+
+##### rt-mbms-modem with HackRF One SDR 
+* https://github.com/5G-MAG/rt-mbms-modem/issues/20
+* Feedback in the issue, internal oscillator not stable enough
+* Ben - C:
+  * Using special internal device
+  * HackRF is bad with the clock
+  * Good fix is to use the external component linked in the issue
+  * Oscillator can be bought on Amazon
+
+##### Recording using rt-mbms-modem 
+* https://github.com/5G-MAG/rt-mbms-modem/issues/21
+* One issue with the Soapy SDR library, Klaus gonna check in the next days
+
+##### 10MHz issue
+* Alex Buchan (DTG) -Q:
+  * Seems to resolve the problem 
+  * Need a GPS antenna with the system?
+  * Should be able to configure this in the config file
+* Klaus -C:
+  * BER is quite extensive
+  * Un-defining this should save a lot of processor load
+* Alex -C :
+  * CRC errors
+  * Klaus:
+    * If losing too many MBMS frames trying to resync again
+    * Take this offline to discuss details 
+  * Silhavy, Daniel Create issue for bit error rate
+
+#### Any other item
+* Ben 
+  * Share their results and documentation on existing issues
 
 ## Minutes 14.01.2022
 
