@@ -129,6 +129,8 @@ antenna = "RX"
 ```
 
 ##### Using HackRF One with Soapy
+It should be noted that the HackRF One is a half-duplex SDR and has issues synchronising using the internal clock, documented [here](https://hackrf.readthedocs.io/en/latest/clocking.html). Synchronisation can be achieved by providing an external CLKIN signal using e,g, Keysight 33120A configured to output a 10 MHz sine wave with amplitude 1.5 Vpp and offset 0.75 V (as it is an high impedance input). Alternatively, a simpler option is to install [this component](https://www.nooelec.com/store/tiny-tcxo.html) following [these instructions](https://f1atb.fr/index.php/2020/05/26/tcxo-installation-on-hackrf/). You may also want to install some [RF shielding](https://hackaday.io/project/158323/instructions).
+
 For HackRF One , install by running:
 ````
 sudo apt install hackrf soapysdr-module-hackrf
