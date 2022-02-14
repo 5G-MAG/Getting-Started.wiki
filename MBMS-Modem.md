@@ -391,8 +391,7 @@ Process: 10240 ExecStart=/usr/bin/modem (code=dumped, signal=ABRT)
 ````
 
 To solve this issue simply change the user and group in the corresponding systemd service
-file (``sudo vi /lib/systemd/system/modem.service``)
-from ofr
+file (``sudo vi /lib/systemd/system/5gmag-rt-modem.service``)
 
 ````
 < ... >
@@ -403,14 +402,14 @@ Group=fivegmag-rt
 < ... >
 ````
 
-to **your** Ubuntu user (which is fivegmag-rt in this example).
+to **your** Ubuntu user (which is `user` in this example).
 
 ````
 < ... >
 [Service]
 < ... >
-User=fivegmag-rt
-Group=fivegmag-rt
+User=user
+Group=user
 < ... >
 ````
 
