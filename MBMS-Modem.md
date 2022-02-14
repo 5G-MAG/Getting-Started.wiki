@@ -727,3 +727,12 @@ or
 
 `` wget -q --header='Authorization: Bearer 106cd60-76c8-4c37-944c-df21aa690c1e' http://<IP>:<Port>/modem-api/status -O - ``
 
+## Troubleshooting
+
+### Problems with higher bandwidths
+If you encounter segmentation faults in the rt-mbms-modem for higher bandwidths try disabling the BER calculation:
+````
+- edit lib/srslte/lib/src/phy/phch/sch.c
+- change #define CALCULATE_BER in line 34 to #undef CALCULATE_BER
+- rebuild (cd build; ninja)
+````
