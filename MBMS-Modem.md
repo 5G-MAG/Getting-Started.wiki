@@ -40,11 +40,11 @@ parts later:
 
 <img src="https://github.com/5G-MAG/Documentation-and-Architecture/blob/main/media/wiki/modules-rp.png">
 
-### The 5G-MAG Reference Tools use srsLTE as library
+### The 5G-MAG Reference Tools use srsRAN as library
 
 The *MBMS Modem* is implemented as a standalone C++ application which uses some parts of
-the [srsLTE](https://github.com/srsLTE/srsLTE) library. In order to use FeMBMS, functional extensions and adjustments in
-srsLTE are necessary:
+the [srsRAN](https://github.com/srsran/srsRAN library. In order to use FeMBMS, functional extensions and adjustments in
+srsRAN are necessary:
 
 * phy/ch_estimation/: Implementation of channel estimation and reference signal for subcarrier spacings 1.25 and 7.5 kHz
 * phy/dft/: FFT for subcarrier spacings 1.25 and 7.5 kHz
@@ -427,7 +427,7 @@ can be used with the following OPTIONs:
 |  `` -f `` | `` --sample-file=FILE `` | Sample file in 4 byte float interleaved format to read I/Q data from. <br />If present, the data from this file will be decoded instead of live SDR data.<br /> The channel bandwidth must be specified with the --file-bandwidth flag, and<br /> the sample rate of the file must be suitable for this bandwidth. |
 |  ``  -l `` | `` --log-level=LEVEL  `` | Log verbosity: 0 = trace, 1 = debug, 2 = info, 3 = warn, 4 = error, 5 = critical, 6 = none. Default: 2. |
 |  `` -p `` | `` --override_nof_prb `` | Override the number of PRB received in the MIB |
-|  `` -s `` | `` --srslte-log-level=LEVEL `` |  Log verbosity for srslte: 0 = debug, 1 = info, 2 = warn, 3 = error, 4 = none, Default: 4. |
+|  `` -s `` | `` --srsRAN-log-level=LEVEL `` |  Log verbosity for srsRAN: 0 = debug, 1 = info, 2 = warn, 3 = error, 4 = none, Default: 4. |
 |  `` -w `` | `` --write-sample-file=FILE `` | Create a sample file in 4 byte float interleaved format containing the raw received I/Q data.|
 |  `` -? `` | `` --help `` | Give this help list |
 |  `` -V `` | `` --version `` | Print program version |
@@ -731,7 +731,7 @@ or
 ### Problems with higher bandwidths
 If you encounter segmentation faults in the rt-mbms-modem for higher bandwidths try disabling the BER calculation:
 ````
-- edit lib/srslte/lib/src/phy/phch/sch.c
+- edit lib/srsRAN/lib/src/phy/phch/sch.c
 - change #define CALCULATE_BER in line 34 to #undef CALCULATE_BER
 - rebuild (cd build; ninja)
 ````
