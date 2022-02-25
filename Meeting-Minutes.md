@@ -12,6 +12,67 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * A = Answer
 * AI = Action Item
 
+## Minutes 25.02.2022
+
+### Participants
+
+Alvaro (UPV), [5G-MAG] Jordi J. Giménez, asankaralingam, [Bitstem] Klaus Kuehnhammer , [ORS] Johann Mika, Paul Higgs, [ORS] Fabian Bottesch, Federico Maria Pandolfi [Rai], [ORS] Fabian Bottesch, Aaron Montilla UPV, Kurt Krauss [Dolby], Christophe Burdinat (Ateme), john elliott [BBC],Daniel Silhavy
+
+### Slides
+Call: https://docs.google.com/presentation/d/1FFyDXooIgsM2R0tELubIYUFb7kO65ew-/edit?usp=sharing&ouid=117755619820925603825&rtpof=true&sd=true
+Slides UPV: https://drive.google.com/file/d/1WQqTADbXww1vPR_DLoz0nYOav-lm_hnC/view?usp=sharing
+
+### Notes
+
+#### Organization
+
+/
+
+#### Developers update
+
+/
+
+#### Workshop
+* Development of transmitter split into two phases
+  * Goal: PoC transmitter in 5G broadcast
+  * Phase 1: Update the libraries of srsRAN to rel-14 broadcast features
+  * Transmitter around the corner, probably the work can be finished the week
+  * Raptor Q
+    * Integration of RaptorQ AL-FEC in the FLUTE transceiver
+  * Q - Christophe: Integrating RaptorQ is FEC used ATSC, in 3GPP Raptor 10 is used?
+    * Klaus has an implementation of Raptor-10
+      * Did include some library found on Github, did kind of work but not production ready
+      * Fork available on Klaus fork
+    * Upcoming use cases will be on Raptor Q
+    * Working on Klaus fork, separate branch 
+      * MBMSTX branch
+      * Heavily modified implementation of srsRAN
+  * Focus on small groups worked really well this time
+
+#### Discuss open issues, collect feedback and potential contributions
+* HackRF
+  * Klaus
+    * AP Daniel: Documentation: Point out that SDR never has same capabilities as a real phone
+    * For production: Many more optimizations regarding noise-canceling are required
+    * Modem gives you some baseline
+  * Johann
+    * Never meant to be used for production
+* Modem Service
+  * Federico: Did not have time check this
+  * Add to our installation to allow user to access USB
+  * AP: Daniel: Add to installation guide
+* AGC
+  * Add this as a configuration option and add it as a checkbox to the rt-wui
+  * Seem to work a lot better when not using AGC
+  * Simple issue to get into the code
+* RTP payload
+  * Ringbuffer should be gone with modem 1.2.0 
+  * 00000: srsRAN: Buffer overflows on the SDR level, Synchronization loss
+  * Issue shall be created for further discussion
+
+#### Any other item
+* SA - Internal telco required
+
 ## Minutes 04.02.2022
 
 #### Participants
