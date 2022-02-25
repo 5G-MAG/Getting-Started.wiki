@@ -1,6 +1,6 @@
 
 ## Next meeting
-The next meeting will take place on February 25th 2021
+The next meeting will take place on March 18th 2022
 
 ### Dial-in data
 Join Zoom Meeting
