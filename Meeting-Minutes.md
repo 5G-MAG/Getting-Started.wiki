@@ -19,8 +19,8 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 Alvaro (UPV), [5G-MAG] Jordi J. Giménez, asankaralingam, [Bitstem] Klaus Kuehnhammer , [ORS] Johann Mika, Paul Higgs, [ORS] Fabian Bottesch, Federico Maria Pandolfi [Rai], [ORS] Fabian Bottesch, Aaron Montilla UPV, Kurt Krauss [Dolby], Christophe Burdinat (Ateme), john elliott [BBC],Daniel Silhavy
 
 ### Slides
-Call: https://docs.google.com/presentation/d/1FFyDXooIgsM2R0tELubIYUFb7kO65ew-/edit?usp=sharing&ouid=117755619820925603825&rtpof=true&sd=true
-Slides UPV: https://drive.google.com/file/d/1WQqTADbXww1vPR_DLoz0nYOav-lm_hnC/view?usp=sharing
+* Call: https://docs.google.com/presentation/d/1FFyDXooIgsM2R0tELubIYUFb7kO65ew-/edit?usp=sharing&ouid=117755619820925603825&rtpof=true&sd=true
+* Slides UPV: https://drive.google.com/file/d/1WQqTADbXww1vPR_DLoz0nYOav-lm_hnC/view?usp=sharing
 
 ### Notes
 
