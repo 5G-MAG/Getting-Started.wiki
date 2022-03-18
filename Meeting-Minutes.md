@@ -1,6 +1,6 @@
 
 ## Next meeting
-The next meeting will take place on March 18th 2022
+The next meeting will take place on April 8th 2022
 
 ### Dial-in data
 Join Zoom Meeting
@@ -11,6 +11,85 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * C = Comment
 * A = Answer
 * AI = Action Item
+
+## Minutes 18.03.2022
+
+### Participants
+Johann Mika, Jordi J. Gimenez, Romain Bouqueau, Fabian Bottesch, shilding, Ben Smith,Michal Bureš, asankaralingam, Klaus Kuehnhammer, [NMHH] Tünde Kaufman, alessandro_lucco [RAI], Michal Bureš, Kurt Krauss [Dolby], Thomas Stockhammer, Christophe Burdinat (Ateme), Federico Maria Pandolfi [Rai], Daniel Silhavy
+
+### Slides
+* https://member.5g-mag.com/wg/TF-RT/document/683 
+* https://docs.google.com/presentation/d/1ktDI6kEQPIVTT1jF7q6GVbjeFVNuSItp/edit?usp=sharing&ouid=117755619820925603825&rtpof=true&sd=true
+
+### Notes
+
+#### Organization
+* Open Radio Suite - Workshop
+  * Johann talked to srsRAN folks
+  * Jordi talking to UPV for Open Air Interface
+* Paper
+  * Jordi to publish event news on NAB paper
+  * Other paper NAB paper with Ateme 
+    * https://nab22-nab22.cm.mapyourshow.com/1_0/session/view?eventid=147
+    * https://nab22-nab22.cm.mapyourshow.com/1_0/session/view?eventid=146
+#### MWC
+* 5G Broadcast end-to-end demo
+* Thomas -C:
+  * Qualcomm reference device
+  * Around 10 devices, prepared manually
+  * Field trial will be started based on this
+  * Demos coming up in spring: ESC
+  * What is done in the reference tools is complementary
+  * Showing receive from high-power high tower without any SIM cards
+  * See: https://www.rohde-schwarz.com/us/about/news-press/all-news/first-end-to-end-live-5g-broadcast-streaming-to-smartphones-at-mwc-barcelona-2022-with-qualcomm-and-rohde-schwarz-press-release-detailpage_229356-1180480.htm
+* 5G-MAG and Ateme meet in person as well
+
+#### Developers update
+* Example Repository
+  * Ben: Working on multiperiod example 
+  * Decided to name it rt-mbms-examples
+
+#### Issues
+* Recording
+  * https://github.com/5G-MAG/rt-mbms-modem/issues/21
+  * No solution atm 
+* Hack-RF synchronization
+  * https://github.com/5G-MAG/rt-mbms-modem/issues/20
+  * Ben has not achieved a better synchronization than this
+  * Alessandro: Same issues with HackRF, prefer BladeRF
+* Difference results with two BladeRF
+  * Firmware?
+  * Broken device?
+* Rel-16 CAS support on rt-mbms-modem
+  * https://github.com/5G-MAG/rt-mbms-modem/issues/31
+  * Klaus:
+    * Rel-16 not supported at the moment
+    * Jaime has done something for the PBCH repetition
+    * Is in the works by UPV
+  * Daniel: Add hint to the sample files
+* Missing packets on the output of modem
+  * https://github.com/5G-MAG/rt-mbms-modem/issues/32 
+  * Glitches in VLC player
+  * Not tested with LimeSDR
+  * Johann
+    * Might be between core and transmitter
+    * When ORS started, Core was far away, also had some problems there, some packets were lost.
+    * Core next to mux for RTP, no issues then
+    * Michal
+      * Tried something like that, did not help
+      * Recording on the transmitter side has packets that were missing on the first run
+  * Klaus
+    * Michal
+      * Don't see any CRC errors
+    * On file level everything should be ok
+    * Gateway in the Modem that puts packet in the TUN interface
+      * Maybe something going wrong here
+    * One thing to try
+      * Packetdump directly on the TUN interface on the receiving machine
+      * TCP dump can dump packets that are readable via Wireshark
+      * If they're also missing there, then we need to look into modem in RRC
+
+
 
 ## Minutes 25.02.2022
 
