@@ -42,7 +42,7 @@ Johann Mika, Jordi J. Gimenez, Romain Bouqueau, Fabian Bottesch, shilding, Ben S
   * What is done in the reference tools is complementary
   * Showing receive from high-power high tower without any SIM cards
   * See: https://www.rohde-schwarz.com/us/about/news-press/all-news/first-end-to-end-live-5g-broadcast-streaming-to-smartphones-at-mwc-barcelona-2022-with-qualcomm-and-rohde-schwarz-press-release-detailpage_229356-1180480.htm
-* 5G-MAG and Ateme meet in person as well
+* 5G-MAG and Ateme met in person as well
 
 #### Developers update
 * Example Repository
