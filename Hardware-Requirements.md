@@ -30,6 +30,8 @@ Each has to be connected via USB to the computer and to your antenna via SMA con
   160 EUR
 * BladeRF can be ordered e.g. at [nuand](https://www.nuand.com/product/bladeRF-xA4) for around 480 EUR.
 * HackRF One are widely available. Please see [their website](https://greatscottgadgets.com/hackrf/one/) for availability, typically around 250 EUR.
+* Ettus USRP N310
+* Ettus USRP B210
 
 > **Note** If you are using another SDR, please let us know that we can update the list above. Drop us a mail [reference-tools@5g-mag.com](mailto:reference-tools@5g-mag.com).
 
