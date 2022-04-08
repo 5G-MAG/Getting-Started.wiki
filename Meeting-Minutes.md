@@ -1,6 +1,6 @@
 
 ## Next meeting
-The next meeting will take place on April 8th 2022
+The next meeting will take place on April 29th 2022
 
 ### Dial-in data
 Join Zoom Meeting
@@ -11,6 +11,102 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * C = Comment
 * A = Answer
 * AI = Action Item
+
+## Minutes 08.04.2022
+
+### Participants
+Jordi J. Gimenez (5G-MAG), Johann Mika, Klaus Kuehnhammer, Ben Smith [EDT], [ORS] Fabian Bottesch, asankaralingam, Christophe Burdinat (Ateme), john elliott [BBC], Luis Felipe Ariza Vesga, Michal Bureš, Thomas Stockhammer, Romain Bouqueau, [UPV] Jaime Sánchez Roldán, Francesc Mas (CCMA S.A.), ShuChen-SJTU, Kurt Krauss [Dolby], Alessandro Lucco [RAI], Paul Higgs, shilin ding (shilding), Richard Bradbury, Daniel Silhavy
+
+### Notes
+
+#### Slides
+* https://member.5g-mag.com/wg/TF-RT/document/711
+* https://docs.google.com/presentation/d/1LM9VqG45wwGBdfoWxqRrHQHooyH5O3U6/edit?usp=sharing&ouid=117755619820925603825&rtpof=true&sd=true
+
+#### Organization
+No comments
+
+#### UPV Transmitter
+* Jaime doing the presentation
+* Q: Felipe
+  * When will this be released to the reference tools?
+  * A: Release as part of the examples project before official release of rt-mbms-tx
+* Added "nobuffer" flag to the ffplay call to reduce latency/buffer
+* Transmission should also work over a larger distance
+* Q: Christophe: Which northbound APIs are implemented by the transmitter for provision and ingestion? M2, M3, M1?
+  * Johann, Jaime: PoC implementation, add interfaces later on
+    * MBMS GW to eNB, probably M1 but not full interface
+  * Not sure if spec compliant, use existing srsRAN APIs
+  * Klaus: M1u layer might be used, very little control just data layer
+* Q: Which version of the cor?
+  * Using last version of srsRAN
+
+#### Developers Update
+No comments
+
+#### Issues
+* https://github.com/5G-MAG/rt-mbms-modem/issues/20
+  * Michal: BladeRF gives better results
+  * Will be closed
+* https://github.com/5G-MAG/rt-mbms-modem/issues/21
+  * Same observations with HackRF and BladeRF
+  * Standard reception works
+  * Problem occurs once files are recorded 
+  * Would be nice to know if other people encounter similar issues, leave the thread open for now
+* https://github.com/5G-MAG/rt-mbms-modem/issues/31
+  * Jaime: Rel.16 CAS is implemented, some additional changes required. Notify in this ticket once done.
+* https://github.com/5G-MAG/rt-mbms-modem/issues/32 - C: Michal & Klaus
+  * Packet loss is not high
+  * No packets lost in the interface as such
+  * Wrong sequence number is detected by Wireshark, something blocked for a while. 
+  * From a recording different packets are getting lost → transmitter is ok
+  * No systematic problem in the receiver
+  * From 4 services to 1, from HEVC to H.264, problem still remains
+  * Something fills queue up and then empties: https://user-images.githubusercontent.com/1220339/159032980-15e6e5a2-620a-476b-acb8-83c7191b2f03.png
+  * Maybe needs a bigger packet queue without being moved out by the TUN interface. 
+  * Try to increase the transmit queue, Klaus to lookup how to do this
+  * Same behavior on reference hardware
+* https://github.com/5G-MAG/rt-mbms-modem/issues/33 
+  * Currently, developing Rel.14
+  * Ubuntu 20 dropped the packets
+#### What to improve in the specifications to make it more developer friendly?
+* Thomas
+  * Old spec writing: 3GPP for media wrote specs with the idea that there is a full end client available
+  * But nowadays, focusing on the consumption of devices, you have apps that are built on top. Second interop point: Underlying modem layer, IP layer, service layer, app layer
+    * These interface need to be looked at interop 
+    * Implementers of middleware
+    * Implementers of applications
+    * Improve the specifications for these developers
+  * Can not always wait until Android supports a feature → Reference implementation
+  * How can be build the specifications that they are usable for application and middleware developers
+* Use case oriented documentation
+  * Thomas: That should be done, this is sometimes forgotten 
+* Jordi - C:
+  * When looking at DASH, HLS, hybrid, what are the Annexes
+  * You end up trying to find work items and change requests
+  * If work item is large, then you are a bit lost unless there is a technical document
+  * Somehow documenting the differences, pieces that come out of a work item. Have an overview of what is new.
+* Thomas: Do we need API specs. If so how do you want 
+  * Discuss to which degree this is useful
+* Klaus: 
+  * Recommendation for reading. Can be useful but lots of stuff to read.
+  * Looking back the experience from implementing the receiver
+    * zip files of Word documents with separate chapters, can be slow and hard to maintain
+    * central repo that is full text searchable, many things are cross-referenced
+  * Slow Word documents, searching is hard
+  * Richard
+    * Turned Word documents into pdfs
+    * ETSI NWM
+      * Move away from Word
+      * Online platform, presumable search everything on this platform
+  * Klaus
+    * Couple together a platform that has all the files
+    * Frequently looking at something that is from a different release
+* Johann
+  * Interactive specifications would be great: Popups, search
+* Abbreviations are available:
+  * TR 21905
+  * https://webapp.etsi.org/Teddi
 
 ## Minutes 18.03.2022
 
