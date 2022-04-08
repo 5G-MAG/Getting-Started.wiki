@@ -69,6 +69,7 @@ No comments
 * https://github.com/5G-MAG/rt-mbms-modem/issues/33 
   * Currently, developing Rel.14
   * Ubuntu 20 dropped the packets
+  * Solution is documented in the ticket
 #### What to improve in the specifications to make it more developer friendly?
 * Thomas
   * Old spec writing: 3GPP for media wrote specs with the idea that there is a full end client available
