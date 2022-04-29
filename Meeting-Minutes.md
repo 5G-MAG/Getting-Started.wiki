@@ -12,6 +12,59 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * A = Answer
 * AI = Action Item
 
+## Minutes 29.04.2022
+
+### Participants
+Romain Bouqueau, Jordi J. Giménez,Ben Smith [EDT],Luis Felipe Ariza Vesga ID:TOLU,john elliott [BBC],asankaralingam,Francesc Mas (CCMA S.A.),Thomas Stockhammer,Kurt Krauss [Dolby],[UPV] Jaime Sánchez Roldán, Daniel Silhavy
+
+### Notes
+#### Slides
+* https://member.5g-mag.com/wg/TF-RT/document/724
+* https://docs.google.com/presentation/d/13yPizSuGzHusCvmbpJYPm9uTlWRrN6Ew/edit?usp=sharing&ouid=117755619820925603825&rtpof=true&sd=true
+
+#### Organization
+* Thomas
+  * Some things to be done before contributing but major step is done 
+  * You can reach out to Thomas to clarify, legal 
+* NAB 
+  * Thomas
+    * Certain amount of 5G tech presented at the convention
+    * Rel.17 broadcast
+    * Rohde & schwarz: Similar to what was shown on MWC
+    * 5G based workflow, Edge processing
+    * Discussions after presentation, people interested in checking our activities
+
+#### Developers Update
+
+##### UPV Transmitter
+* Reworking general scheme and provide architecture update to the website. Encapsulate rt-tx-poc
+* Jaime
+  * Found error in transmitter, high bitrate works well now with the receiver
+  * Required changes to the modem are added as a separate branch
+  * Investigating problem with Soapy SDR and UHDs
+  * Blog post of the exact features that were implemented in the transmitter
+
+##### rt-mbms-example
+* Francesc: Is CMAF (DASH+HLS) on the roadmap?
+  * Daniel:
+    * Yes should work out of the box, only problem might be DRM
+    * CMAF: Hybrid format for both HLS and DASH
+  * Jordi
+    * Blog post implementing the different options would be good to have
+* Kurt
+  * HLS: Can you check if .ts segments are used or .mp4
+    * Confirmed its .ts
+* Add use case oriented documentation on Github
+
+##### Other items
+* Kurt
+  * Current development is done on Linux, intention to move to Android?
+    * Daniel: Focusing on Linux until more Android devices are available that support the releases we are targeting
+  * Jordi:
+    * Klaus looking into BoD right now, efforts from the community are always welcome
+    * Android support for Rel.16 will take a while
+    * If there are applications, opportunities to develop something on Rel. 12 this could be done earlier
+
 ## Minutes 08.04.2022
 
 ### Participants
