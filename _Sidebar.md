@@ -13,6 +13,7 @@
 * [Sample Files](Sample-Files)
 * [Code Documentation](https://austrian-broadcasting-services.github.io/obeca-receive-process/)
 * [Release Information](Release-Information)
+* [Recommended Reading](Recommended-Reading)
 
 ### Use cases
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
