@@ -12,6 +12,40 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * A = Answer
 * AI = Action Item
 
+## Minutes 10.06.2022
+
+### Participants
+Stefan Schinkel, Johann Mika (ORS), Jaime Sánchez Roldán, [Bitstem] Klaus Kuehnhammer, [Eurofins] Ben Smith, Jordi J. Gimenez (5G-MAG), Luis Felipe Ariza Vesga, asankaralingam, Christophe Burdinat (Ateme), Richard Bradbury, Kurt Krauss [Dolby], aaron
+John Elliott (BBC), [ORS] Fabian Bottesch, Chandu, Daniel Silhavy
+
+### Notes
+#### Slides
+* https://member.5g-mag.com/wg/TF-RT/document/749
+* https://drive.google.com/drive/u/0/folders/1vPLiuMjxS1gFwSLfALb3RLxOogHrdoXM
+
+#### Organization
+* Jordi to add link to repos to website
+
+#### Developers update
+* Jaime shares the slides
+  * FEDER european project
+  * Experiment with different 5G use cases
+  * Objective is to perform real scenario testing for 5G broadcast standard
+  * Jaime to share the slides
+  * Q: Klaus: Measurement receiver. R&S cannot decode PBCH?
+    * Jaime: Yes, dont know why
+  * Receiver performance: Block error rate in MBMS Modem
+  * Jaime: Some delays due to multipath propagation?
+* USD discussion (see slides)
+  * Christophe: Check Annex L 2.5
+  * Christophe: Section 5.5.3 of ETSI TS 103 720: "In order to support 5G Broadcast Service Announcement and User Services for 5G Broadcast, MBMS Profiles for MBMS User Services are defined in Annex L of ETSI TS 126 346 [8]." I would have expect a 'shall' here :)
+  * Talk to Thomas and Thorsten in dedicated session focusing on our scenario
+    * HLS stream, one media playlist available via broadcast, additional media playlists available via unicast
+
+#### Issues
+
+#### Other items
+
 ## Minutes 29.04.2022
 
 ### Participants
