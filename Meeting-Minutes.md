@@ -59,7 +59,7 @@ no comments
     * Kurt: Offering for folks to use mxf format. Just an offer for people to reach out and create content
 * Klaus
   * From a developer's perspective: Very useful
-R* each out to Kurt,Jacob or Benoit to get access to the platform (see slides from Dolby for contact information)
+* Reach out to Kurt,Jacob or Benoit to get access to the platform (see slides from Dolby for contact information)
 
 #### Seamless Switching - Adjusted Service Announcement
 * Richard: Compliance with Annex L. 
