@@ -12,6 +12,81 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * A = Answer
 * AI = Action Item
 
+## Minutes 01.07.2022
+
+### Participants
+
+[5G-MAG] Jordi J. Gimenez, [UPV] Jaime Sánchez Roldán, [ORS] Johann Mika, [Eurofins] Ben Smith, R. MOULIN, Jacob Smith - DOLBY, Lars Oestreicher, Christophe Burdinat (Ateme), Klaus Kuehnhammer (Bitstem), [IDTOLU] Luis Felipe Ariza Vesga (Luis Felipe Ariza Vesga), Benoit Leteneur - Dolby (Benoit LETENEUR), Thomas Stockhammer, Kurt Krauss [Dolby], Michal Bureš (CRa), Francesc Mas (CCMA), aaron, Richard Bradbury, Shilin Ding (shilin ding), FRANCESC MAS (CCMA), Chandu, Romain Bouqueau, Johann Mika, Daniel Silhavy
+
+### Slides
+* https://member.5g-mag.com/wg/TF-RT/document/788
+* Dolby: https://member.5g-mag.com/wg/TF-RT/document/805
+
+### Notes
+
+#### Organization
+* Thomas
+  * Can we provide the name, company as part of publishing the use cases
+  * Would be good to understand where it comes from
+* Jordi to share a folder on Causeway
+* People who attended first call automatically registered for second call
+* EBU 5G-MAG booth
+  * Distribute information, cross promote
+  * Saturday 10th in the morning a meet and greet
+  * Announcement soon 
+* Hackathon
+  * 19.7 - 22.8
+  * Jaime to join in Vienna 
+
+#### Developers Update
+no comments
+
+#### Dolby: Cloud Content Creation Workflow
+* Create configurations that are common in DVB etc
+* Going to be made available to everyone who is a member of the 5G-MAG Ref Tools program
+* Always provide mxf as an input
+* Reach out to colleagues to get access
+* Richard: Output files live in S3 buckets. Can point your tool at my own bucket?
+  * Jacob: Currently coupled to Dolbys S3
+* Thomas: How does it relate to 5G, 5G Media Streaming, Interfaces. Anything in relation to 5G
+  * Kurt
+    * Easy to access content and encode content. Easy to create more content for demonstration purposes.
+    * Can create content compliant to 3GPP spec
+    * Technically, cannot confirm CMAF compliance
+  * Thomas: Promote, how does this relate to 5G streaming workflows. What part of the 3GPP system are we providing?
+    * Kurt: Direct opportunity to create production-ready content
+  * Thomas: No access beyond the GUI?
+    * Kurt: Offering for folks to use mxf format. Just an offer for people to reach out and create content
+* Klaus
+  * From a developer's perspective: Very useful
+R* each out to Kurt,Jacob or Benoit to get access to the platform (see slides from Dolby for contact information)
+
+#### Seamless Switching - Adjusted Service Announcement
+* Richard: Compliance with Annex L. 
+  * Daniel: Probably does not apply here because we want to switch between unicast and broadcast. Annex L forbids usage of <unicastAppService> element
+* Lars
+  * We have different profiles of SA
+  * Customized profile for HLS streams 
+  * Daniel to send SA to Lars for further discussion
+
+#### Other Items
+##### Flute library discussion
+* Klaus: Integrating Raptor10 properly, we could use branch as a foundation
+* Richard: DVB-NIP
+  * IP based distribution map to DVB-S, DVB-C
+  * Working on second version next
+  * Synergy to reference tools?
+  * Want to generate streams and test on the receiver side
+  * Needs to comply with DVB native IP spec, which specifies Raptor10
+* Klaus: Should be good enough for DVB use cases with external Raptor10 library
+* Richard
+  * Hot folder mechanism could be taken from rt-mbms-examples project
+* Check Raptor10 license, MIT?
+  * Compile when want to use it
+  * Klaus: Keep compile time switch off per default 
+* Reach out to DVB to align on next steps
+
+
 ## Minutes 10.06.2022
 
 ### Participants
