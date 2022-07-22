@@ -1,6 +1,6 @@
 
 ## Next meeting
-The next meeting will take place on April 29th 2022
+The next meeting will take place on August 12th 2022
 
 ### Dial-in data
 Join Zoom Meeting
@@ -11,6 +11,78 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * C = Comment
 * A = Answer
 * AI = Action Item
+
+## Minutes 22.07.2022
+
+### Participants
+
+[UPV] Jaime Sánchez Roldán, [5G-MAG] Jordi J. Gimenez, [Bitstem] Klaus Kuehnhammer, [ORS] Johann Mika, [Eurofins] Ben Smith, Christophe Burdinat (Ateme),John Elliott [BBC],[ORS] Fabian Bottesch,Shilin Ding,Kurt Krauss [Dolby],asankaralingam,Richard Bradbury, Daniel Silhavy
+
+### Slides
+
+* https://member.5g-mag.com/wg/TF-RT/document/829
+
+### Notes
+
+#### Organization
+
+##### Target 2023
+
+* Received spreadsheets from Orange, UC 4 and 16
+* ORS: 12,13,14,22
+* Q/A session in today's call
+
+#### Workshops and Promotion
+
+##### IBC Demo
+
+* ORS
+  * Transmitter and mobile 
+  * Nakolos booth at Hall 7.P04
+  * https://www.nakolos.com/
+* 5G-MAG Demo at EBU booth
+* List of 5G-MAG members that are Ref Tools for IBC Demos
+  * Daniel: Reach out to Google Group
+  * Jordi: To ask internally
+
+##### Blog/Tutorials
+* Easy entry point from the website to the Github Wiki
+* Adjust seamless switching use case documentation
+* Point to use case: https://github.com/5G-MAG/Documentation-and-Architecture/wiki
+* Add quick start guide to tutorials section of the website
+
+#### Developers Update
+
+##### Reference Tools on Ubuntu 22
+
+* Ben also checked build issue with the workaround and seems to work fine
+  * SSL issue
+  * Difference in configuration file of 3.0.2
+  * Good idea to use preprocessor
+  * Similar warnings in the modem
+* Daniel: Fix wrong link in rt-libflute
+* Daniel: Fix wrong link in ffmpeg example
+* Daniel: Add clang-tidy config to rt-mbms-modem
+
+##### Hackathon / UPV Transmitter
+
+* Jaime and Klaus working on transmitter
+  * Jaime:
+    * Working on the timing for the information to be transmitted
+    * Physical layer of the transmitter
+  * Klaus
+    * Implement M1, M2 interface that is 3GPP compliant
+    * When Rel.14 features is stable reach out to srsRAN developers again
+      * Workshop together?
+* Schedule
+  * Majority of transmitter should be done until IBC
+  * List of features would be helpful
+    * Acknowledge the work
+
+#### Other Items
+
+* Find a place to expose the Information on the webpage
+* Auxiliary tools on webpage? Supporting tools?
 
 ## Minutes 01.07.2022
 
