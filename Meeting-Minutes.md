@@ -12,6 +12,34 @@ https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
 * A = Answer
 * AI = Action Item
 
+## Minutes 12.08.2022
+
+### Participants
+Frédéric Gabin,[ORS] Gokul Sani,Michal Bureš (CRa), David Waring,[ORS] Fabian Bottesch, Richard Bradbury# BBC, Klaus Kuehnhammer (Bitstem), Dev Audsin, John Elliott [BBC], Ivan Hassan [BBC], [ORS] Fabian Bottesch
+
+### Slides
+* https://member.5g-mag.com/wg/TF-RT/document/839
+
+### Organization
+* No questions
+* Please reach out to us if you are planning a demo around the 5G-MAG Reference Tools @IBC
+  * https://groups.google.com/g/5g-mag-reference-tools/c/PgvBzZ0-tzs
+
+### Developers Update
+* Local Seamless Switching
+  * Working demo for IBC, some items left, see next steps 
+  * Not heard back from Lars yet regarding new format of SA
+* Hackathon
+  * Current detailed state is not known, UPV currently on vacation, nobody available in August
+  * Klaus implemented M2 interface
+  * Jaime to discuss updates once he is back
+* Ubuntu 22 problems
+  * Might be some updates to Ubuntu available by now
+  * Check again after IBC
+
+### Discussion Items
+* Mac support for MW might be possible, Klaus looking into this
+
 ## Minutes 22.07.2022
 
 ### Participants
