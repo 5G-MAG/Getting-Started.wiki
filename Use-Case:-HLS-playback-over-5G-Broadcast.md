@@ -126,6 +126,8 @@ Now that the MBMS Modem is running and exposes the FLUTE encoded content via UDP
 
 In this example, we start the MBMS Middleware right from the build folder. That way potential debug output is directly logged to the terminal. 
 
+Note: Depending on the format of the Service Announcement file you need to adjust the configuration in `/etc/5gmag-rt.conf`. Detailed information can be found [here](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Service-Announcement-Files).
+
 1. Navigate to the build folder of the MBMS Middleware, for instance: `cd /home/user/rt-mbms-mw/build`
 2. Start the middleware: `./mw`
 
