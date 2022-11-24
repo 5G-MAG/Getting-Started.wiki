@@ -11,7 +11,7 @@
 * [Meeting minutes](Meeting-Minutes)
 * [Hardware, OS & SDR](Hardware-Requirements)
 * [Sample Files](Sample-Files)
-* [Service Annoucement Formats](MBMS-Service Announcement-Files)
+* [Service Annoucement Formats](MBMS-Service-Announcement-Files)
 * [Code Documentation](https://austrian-broadcasting-services.github.io/obeca-receive-process/)
 * [Release Information](Release-Information)
 * [Recommended Reading](Recommended-Reading)
