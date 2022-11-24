@@ -110,11 +110,11 @@ The config file for *MBMS Middleware* is located in ``/etc/5gmag-rt.conf)``. The
 * HTTP-Server
 
 ````
-mw: 
-{
+mw: {
   cache: { 
-    max_file_age: 30;    /* seconds */
-    max_total_size: 512; /* megabyte */
+    max_segments_per_stream: 30;
+    max_file_age: 120;    /* seconds */
+    max_total_size: 128; /* megabyte */
   }
   http_server: {
     uri: "http://0.0.0.0:3020/";
@@ -126,6 +126,23 @@ mw:
       enabled: false;
       key: "106cd60-76c8-4c37-944c-df21aa690c1e";
     }
+  }
+  control_system: {
+    enabled: false;
+    interval: 20; //seconds
+    endpoint: "https://5gbc.ors-aws.cloud/obeca-api";
+  }
+  seamless_switching: {
+    enabled: false;
+    truncate_cdn_playlist_segments: 3
+  }
+  bootstrap_format: "";
+  local_service: {
+    enabled: false;
+    bootstrap_file: "";
+    mcast_address: "238.1.1.95:40085";
+    lcid: 1;
+    tmgi: "00000009f165";
   }
 }
 
