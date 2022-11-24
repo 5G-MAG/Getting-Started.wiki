@@ -466,6 +466,8 @@ Run the command ``modem -w "PathToSample/samplefile.raw"`` to capture the raw I/
 
 **Important**: For correct pre-configuring of the MBMS Modem at system startup, it has to be run through systemd once, see https://github.com/5G-MAG/rt-mbms-modem#step-4-post-installation-configuration
 
+Based on the structure of the Service Announcement file the configuration file in `/etc/5gmag-rt.conf` needs to be adjusted. For details refer to the corresponding [documentation](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/5G-Broadcast---MBMS-Service-Announcement-Files). 
+
 If you like to start *MBMS Modem* with a downloaded sample file (see [sample files](sample-files)), you can run the
 following command:
 
