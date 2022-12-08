@@ -155,6 +155,9 @@ general : {
 
 ## FLUTE ffmpeg with local SA
 
+In this example we dont need the http server that signals the `mch_info.json`. Instead we start the MBMS Middleware directly with a local service announcement file
+
+### 
 
 
 
