@@ -6,6 +6,8 @@ After each reboot of your machine run:
 
 Make sure that you have the latest nginx config enabled in `/etc/nginx/sites-enabled/5gmag-rt-wui`. Compare it to the config that is provided here: https://github.com/5G-MAG/rt-common-shared/blob/feature/mbms/mbms/common-config/5gmag-rt-wui
 
+## Different SA formats
+The 5G-MAG Reference Tools support three different service announcement formats. In the examples below we either use the `5gmag_legacy` format for the recordings or the `default` format for seamless switching. To use the seamless switching format that was agreed in 5G-MAG you have to use `5gmag_bc_uc`. The corresponding service announcement example file is labeled `bootstrap.multipart.seamlessswitching.hls.5gmag`. More details can be found here: https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Service-Announcement-Files
 
 ## Playback of legacy recordings
 
@@ -115,6 +117,44 @@ general : {
 
 ### HLS BC
 
+Disable seamless switching and set the right SA format in the `etc/5gmag-rt-conf` file:
+
+```` 
+  seamless_switching: {
+    enabled: false;
+    truncate_cdn_playlist_segments: 3
+  },
+bootstrap_format: "5gmag_legacy";
+
+````
+
+Adjust the config for flute-ffmpeg:
+
+```` 
+general : {
+          multicast_ip = "238.1.1.111";
+          multicast_port = 40101;
+          mtu = 1500;
+          rate_limit = 1200000;
+          watchfolder_path = "/home/dsi/5G-MAG/simple-express-server/public/watchfolder/hls";
+          path_to_transmit = "watchfolder/hls/"
+          stream_type = "hls";
+          transmit_service_announcement = true;
+          dash: {
+              number_of_init_segments = 3;
+              resend_init_in_sec = 30;
+              service_announcement = "../supporting_files/mbms/bootstrap_examples/bootstrap.multipart.legacy.dash";
+          };
+          hls: {
+              service_announcement = "../supporting_files/mbms/bootstrap_examples/bootstrap.multipart.legacy.hls";
+              media_playlists_to_ignore_in_multicast = []
+          }
+          webserver_port: 3010;
+}
+```` 
+
 ## FLUTE ffmpeg with local SA
+
+
 
 
