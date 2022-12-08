@@ -155,9 +155,49 @@ general : {
 
 ## FLUTE ffmpeg with local SA
 
-In this example we dont need the http server that signals the `mch_info.json`. Instead we start the MBMS Middleware directly with a local service announcement file
+In this example we dont need the http server that signals the `mch_info.json`. Instead, we start the MBMS Middleware directly with a local service announcement file
 
-### 
+### General
+Enable the local service in the `etc/5gmag-rt-conf` file:
+````
+  local_service: {
+    enabled: true;
+  }
+```` 
 
+### HLS seamless switching
 
+Point to a local service announcement file with seamless switching support e.g.:
+````
+  local_service: {
+    bootstrap_file: "";
+  }
+````
 
+### HLS BC
+
+Point to a local service announcement e.g.:
+````
+  local_service: {
+    bootstrap_file: "/home/dsi/5G-MAG/rt-common-shared/mbms/bootstrap_examples/bootstrap.multipart.legacy.hls";
+  }
+````
+
+Disable seamless switching and set the right SA format in the `etc/5gmag-rt-conf` file:
+
+```` 
+  seamless_switching: {
+    enabled: false;
+    truncate_cdn_playlist_segments: 3
+  },
+bootstrap_format: "5gmag_legacy";
+
+````
+
+Disable `transmit_service_announcement` in the flute-ffmpeg `default.cfg` file:
+
+```` 
+transmit_service_announcement = false;
+```` 
+
+### DASH BC
