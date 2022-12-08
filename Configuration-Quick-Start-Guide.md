@@ -9,6 +9,21 @@ Make sure that you have the latest nginx config enabled in `/etc/nginx/sites-ena
 ## Different SA formats
 The 5G-MAG Reference Tools support three different service announcement formats. In the examples below we either use the `5gmag_legacy` format for the recordings or the `default` format for seamless switching. To use the seamless switching format that was agreed in 5G-MAG you have to use `5gmag_bc_uc`. The corresponding service announcement example file is labeled `bootstrap.multipart.seamlessswitching.hls.5gmag`. More details can be found here: https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Service-Announcement-Files
 
+## Playback of 5GBC together with the MBMS Modem
+
+Set the target configuration in `etc/5gmag-rt-conf`:
+
+```` 
+  seamless_switching: {
+    enabled: <TRUE OR FALSE>;
+    truncate_cdn_playlist_segments: 3
+  }
+  bootstrap_format: <TARGET FORMAT>;
+  local_service: {
+    enabled: false
+  }
+````
+
 ## Playback of legacy recordings
 
 Set the configuration in `etc/5gmag-rt-conf` to use the legacy format:
