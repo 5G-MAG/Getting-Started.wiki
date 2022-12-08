@@ -47,25 +47,73 @@ general : {
           multicast_port = 40101;
           mtu = 1500;
           rate_limit = 1200000;
-          watchfolder_path = <PATH_TO_YOUR_FFMPEG_OUTPUT>;
-          path_to_transmit = ""
+          watchfolder_path = "<PATH TO YOUR WEBSERVER WHERE HLS SEGMENTS ARE WRITTEN TO>";
+          path_to_transmit = "<RELATIVE PATH FROM THE ROOT OF YOUR WEBSERVER>"
           stream_type = "hls";
           transmit_service_announcement = true;
           dash: {
               number_of_init_segments = 3;
               resend_init_in_sec = 30;
-              service_announcement = "../files/bootstrap.multipart.dash";
+              service_announcement = "../supporting_files/mbms/bootstrap_examples/bootstrap.multipart.legacy.dash";
           };
           hls: {
-              service_announcement = "../files/bootstrap.multipart.hls";
+              service_announcement = "../supporting_files/mbms/bootstrap_examples/bootstrap.multipart.seamlessswitching.hls";
               media_playlists_to_ignore_in_multicast = []
           }
           webserver_port: 3010;
 }
 ```` 
 
-For seamless switching to work the `watchfolder_path` needs to point to a webserver that hosts the segments.
+Note: For seamless switching to work the `watchfolder_path` needs to point to a webserver that hosts the segments.
 
+Enable seamless switching in the `etc/5gmag-rt-conf` file:
+
+```` 
+  seamless_switching: {
+    enabled: true;
+    truncate_cdn_playlist_segments: 3
+  }
+```` 
+
+### DASH BC
+
+Disable seamless switching and set the right SA format in the `etc/5gmag-rt-conf` file:
+
+```` 
+  seamless_switching: {
+    enabled: false;
+    truncate_cdn_playlist_segments: 3
+  },
+bootstrap_format: "5gmag_legacy";
+
+````
+
+Adjust the config for flute-ffmpeg:
+
+```` 
+general : {
+          multicast_ip = "238.1.1.111";
+          multicast_port = 40101;
+          mtu = 1500;
+          rate_limit = 1200000;
+          watchfolder_path = "/home/dsi/5G-MAG/simple-express-server/public/watchfolder/dash";
+          path_to_transmit = ""
+          stream_type = "dash";
+          transmit_service_announcement = true;
+          dash: {
+              number_of_init_segments = 3;
+              resend_init_in_sec = 30;
+              service_announcement = "../supporting_files/mbms/bootstrap_examples/bootstrap.multipart.legacy.dash";
+          };
+          hls: {
+              service_announcement = "../supporting_files/mbms/bootstrap_examples/bootstrap.multipart.seamlessswitching.hls";
+              media_playlists_to_ignore_in_multicast = []
+          }
+          webserver_port: 3010;
+}
+````  
+
+### HLS BC
 
 ## FLUTE ffmpeg with local SA
 
