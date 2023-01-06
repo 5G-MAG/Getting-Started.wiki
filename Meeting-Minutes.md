@@ -4,7 +4,7 @@ The next meeting will take place on August 12th 2022
 
 ### Dial-in data
 Join Zoom Meeting
-https://us06web.zoom.us/j/81143890686?pwd=VzRxTkpxMHlWRVJrYXUxblV6c1BlQT09
+https://us06web.zoom.us/j/84503381433?pwd=RVViUGhDOXZyMlAyVHZXT0gycHp2QT09
 
 ### Acronyms
 * Q = Question
