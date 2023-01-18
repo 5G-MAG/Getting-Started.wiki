@@ -44,6 +44,11 @@ git checkout main
 git checkout -b hotfix/newhotfix
 ````
 
+#### Cloning a repository with a specific branch
+It is also possible to clone a repository and specify the target branch directly:
+
+`git clone -b <branchname> <remote-repo-url>`
+
 ## Forking the project
 To work on a new feature or a bugfix you first need to fork the repository that you want to work on. A detailed guide how to fork a repository can be found [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo).
 
