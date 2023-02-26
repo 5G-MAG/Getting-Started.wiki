@@ -8,7 +8,6 @@
 * [Webinterface](Webinterface)
 
 ### General information
-* [Meeting minutes](Meeting-Minutes)
 * [Hardware, OS & SDR](Hardware-Requirements)
 * [Sample Files](Sample-Files)
 * [Service Announcement Formats](MBMS-Service-Announcement-Files)
