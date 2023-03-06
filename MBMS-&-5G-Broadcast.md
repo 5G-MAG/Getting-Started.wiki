@@ -5,6 +5,8 @@ The 5G-MAG Reference Tools related to MBMS / 5G Broadcast are able to:
 * Develop interactive applications and proof-of-concepts for hybrid distribution for broadcaster
 * Dynamically and seamlessly switch between broadcast and broadband content
 
+## [Relevant Specifications](https://github.com/5G-MAG/Standards/wiki/Specifications-relevant-to-MBMS-&-LTE-based-5G-Broadcast)
+
 ## Related Repositories
 The 5G-MAG reference tools consist of four different repositories:
 * MBMS Modem: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem) - [Documentation](https://github.com/5G-MAG/rt-mbms-modem#readme)
