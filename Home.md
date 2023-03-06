@@ -1,4 +1,4 @@
-# Welcome to the 5G-MAG Reference Tools Wiki
+# Welcome to the 5G-MAG Reference Tools Repositories
 
 This repository is meant as an entry point to all the repositories related to the 5G-MAG Reference Tools.
 
