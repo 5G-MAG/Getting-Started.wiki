@@ -2,7 +2,7 @@
 The 5G-MAG Reference Tools related to 5G Media Streaming are able to:
 ...
 
-## [Relevant Specifications](https://github.com/5G-MAG/Standards/wiki/Specifications-relevant-to-5G-Media-Streaming-Architecture-(5GMS))
+## [Relevant Specifications](https://github.com/5G-MAG/Standards/wiki/5G-Media-Streaming-Architecture-(5GMS):-Relevant-Specifications)
 
 ## Related Repositories
 The 5G-MAG reference tools consist of four different repositories:
