@@ -22,6 +22,7 @@
 ...
 
 ## [MBMS & 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-&-5G-Broadcast)
+* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/Specifications-relevant-to-MBMS-&-LTE-based-5G-Broadcast)
 ### Setup Resources
 * [Hardware, OS & SDR Requirements](Hardware-Requirements)
 * [Sample Files](Sample-Files)
