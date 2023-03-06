@@ -1,19 +1,16 @@
-### Home
-* [Home & Quickstart](Home)
+## Home
+* [Introduction](Home)
 
-### Information for Contributors
+## Information for Contributors
 * [How to contribute](How-To-Contribute)
-
-### Projects
-* [Application Process](Application-Process)
-
-### General information
-* [Hardware, OS & SDR](Hardware-Requirements)
-* [Sample Files](Sample-Files)
-* [Service Announcement Formats](MBMS-Service-Announcement-Files)
-* [Configuration Quick Start Guide](Configuration-Quick-Start-Guide)
-* [Code Documentation](https://austrian-broadcasting-services.github.io/obeca-receive-process/)
 * [Release Information](Release-Information)
+
+## Projects
+### Playing with MBMS / 5G Broadcast
+* [Hardware, OS & SDR Requirements](Hardware-Requirements)
+* [Sample Files](Sample-Files)
+* [Configuration Recommendations](Configuration-Quick-Start-Guide)
+* [Service Announcement Formats](MBMS-Service-Announcement-Files)
 
 ### Use cases, Services and Applications
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
