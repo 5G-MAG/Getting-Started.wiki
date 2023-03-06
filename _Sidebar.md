@@ -5,8 +5,8 @@
 * [How to contribute](How-To-Contribute)
 * [Release Information](Release-Information)
 
-## Projects
-### Playing with MBMS / 5G Broadcast
+## Projects: Playing with MBMS / 5G Broadcast
+### Setup Resources
 * [Hardware, OS & SDR Requirements](Hardware-Requirements)
 * [Sample Files](Sample-Files)
 * [Configuration Recommendations](Configuration-Quick-Start-Guide)
