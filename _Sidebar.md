@@ -8,9 +8,11 @@
 ## [5G Media Streaming](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/5G-Media-Streaming)
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/Specifications-relevant-to-5G-Media-Streaming-Architecture-(5GMS))
 
+### [5GMS Application Server Repo](https://github.com/5G-MAG/rt-5gms-application-server)
 ### [5GMS Application Server Wiki](https://github.com/5G-MAG/rt-5gms-application-server/wiki)
 * [Development and Testing](https://github.com/5G-MAG/rt-5gms-application-server/wiki/Development-and-Testing)
 
+### [5GMS Application Function Repo](https://github.com/5G-MAG/rt-5gms-application-function)
 ### [5GMS Application Function Wiki](https://github.com/5G-MAG/rt-5gms-application-function/wiki)
 * [Licensing](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Licensing)
 * [Introduction to the 5GMS Application Function](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Introduction-to-the-5GMS-Application-Function)
@@ -25,6 +27,12 @@
 
 ## [MBMS & 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-&-5G-Broadcast)
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/Specifications-relevant-to-MBMS-&-LTE-based-5G-Broadcast)
+
+### [MBMS Modem Repo](https://github.com/5G-MAG/rt-mbms-modem)
+### [MBMS Middleware Repo](https://github.com/5G-MAG/rt-mbms-mw)
+### [Webinterface](https://github.com/5G-MAG/rt-wui)
+### [Libflute](https://github.com/5G-MAG/rt-libflute)
+
 ### Setup Resources
 * [Hardware, OS & SDR Requirements](Hardware-Requirements)
 * [Sample Files](Sample-Files)
