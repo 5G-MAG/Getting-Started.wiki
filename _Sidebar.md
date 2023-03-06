@@ -1,6 +1,9 @@
 ### Home
 * [Home & Quickstart](Home)
 
+### Information for Contributors
+* [How to contribute](How-To-Contribute)
+
 ### Projects
 * [Application Process](Application-Process)
 
@@ -12,7 +15,7 @@
 * [Code Documentation](https://austrian-broadcasting-services.github.io/obeca-receive-process/)
 * [Release Information](Release-Information)
 * [Recommended Reading](Recommended-Reading)
-* [How to contribute](How-To-Contribute)
+
 
 ### Use cases
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
