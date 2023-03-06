@@ -20,4 +20,4 @@
 ### Use cases, Services and Applications
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
 * [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
-* [Seamless switching between unicast and 5G Broadcast] (https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-Seamless-switching)
+* [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-Seamless-switching)
