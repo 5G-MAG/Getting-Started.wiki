@@ -6,7 +6,7 @@
 * [Release Information](Release-Information)
 
 ## [5G Media Streaming](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/5G-Media-Streaming)
-* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/Specifications-relevant-to-5G-Media-Streaming-Architecture-(5GMS))
+* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/5G-Media-Streaming-Architecture-(5GMS):-Relevant-Specifications)
 
 ### [5GMS Application Server Repo](https://github.com/5G-MAG/rt-5gms-application-server)
 #### [5GMS Application Server Wiki](https://github.com/5G-MAG/rt-5gms-application-server/wiki)
@@ -26,7 +26,7 @@
 ...
 
 ## [MBMS & 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-&-5G-Broadcast)
-* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/Specifications-relevant-to-MBMS-&-LTE-based-5G-Broadcast)
+* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
 
 #### [MBMS Modem Repo](https://github.com/5G-MAG/rt-mbms-modem)
 #### [MBMS Middleware Repo](https://github.com/5G-MAG/rt-mbms-mw)
