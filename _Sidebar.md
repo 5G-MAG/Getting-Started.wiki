@@ -16,3 +16,19 @@
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
 * [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
 * [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-Seamless-switching)
+
+## [5G Media Streaming](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/5G-Media-Streaming)
+### [5GMS Application Server Wiki](https://github.com/5G-MAG/rt-5gms-application-server/wiki)
+* [Development and Testing](https://github.com/5G-MAG/rt-5gms-application-server/wiki/Development-and-Testing)
+
+### [5GMS Application Function Wiki](https://github.com/5G-MAG/rt-5gms-application-function/wiki)
+* [Licensing](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Licensing)
+* [Introduction to the 5GMS Application Function](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Introduction-to-the-5GMS-Application-Function)
+* [Installation Guides](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Installation-Guides)
+* [Installing as a system service](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Installing-as-a-system-service)
+* [Installing for development and testing](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Installing-for-development-and-testing)
+* [Compatibility information](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Compatibility-information)
+* [Developing and Contributing](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Developing-and-Contributing)
+
+### Use cases, Services and Applications
+...
