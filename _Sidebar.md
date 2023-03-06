@@ -1,4 +1,4 @@
-## Home
+## Contents
 * [Introduction](Home)
 
 ## Information for Contributors
