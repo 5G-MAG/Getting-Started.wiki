@@ -6,6 +6,8 @@
 * [Release Information](Release-Information)
 
 ## [5G Media Streaming](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/5G-Media-Streaming)
+* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/Specifications-relevant-to-5G-Media-Streaming)
+
 ### [5GMS Application Server Wiki](https://github.com/5G-MAG/rt-5gms-application-server/wiki)
 * [Development and Testing](https://github.com/5G-MAG/rt-5gms-application-server/wiki/Development-and-Testing)
 
