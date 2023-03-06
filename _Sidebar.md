@@ -5,7 +5,7 @@
 * [How to contribute](How-To-Contribute)
 * [Release Information](Release-Information)
 
-## [MBMS / 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS---5G-Broadcast)
+## [MBMS & 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-&-5G-Broadcast)
 ### Setup Resources
 * [Hardware, OS & SDR Requirements](Hardware-Requirements)
 * [Sample Files](Sample-Files)
