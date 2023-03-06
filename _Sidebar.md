@@ -30,8 +30,8 @@
 
 #### [MBMS Modem Repo](https://github.com/5G-MAG/rt-mbms-modem)
 #### [MBMS Middleware Repo](https://github.com/5G-MAG/rt-mbms-mw)
-#### [Webinterface](https://github.com/5G-MAG/rt-wui)
-#### [Libflute](https://github.com/5G-MAG/rt-libflute)
+#### [Webinterface Repo](https://github.com/5G-MAG/rt-wui)
+#### [Libflute Repo](https://github.com/5G-MAG/rt-libflute)
 
 ### Setup Resources
 * [Hardware, OS & SDR Requirements](Hardware-Requirements)
