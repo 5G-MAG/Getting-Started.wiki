@@ -2,10 +2,7 @@
 * [Home & Quickstart](Home)
 
 ### Projects
-* [MBMS Modem](MBMS-Modem)
-* [MBMS Middleware](MBMS-Middleware)
 * [Application Process](Application-Process)
-* [Webinterface](Webinterface)
 
 ### General information
 * [Hardware, OS & SDR](Hardware-Requirements)
