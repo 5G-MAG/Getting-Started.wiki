@@ -7,10 +7,10 @@ The 5G-MAG Reference Tools related to MBMS / 5G Broadcast are able to:
 
 ## Related Repositories
 The 5G-MAG reference tools consist of four different repositories:
-*MBMS Modem: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem) - [Documentation](https://github.com/5G-MAG/rt-mbms-modem#readme)
-*MBMS Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw) - [Documentation](https://github.com/5G-MAG/rt-mbms-mw#readme)
-*Webinterface: [rt-wui](https://github.com/5G-MAG/rt-wui) - [Documentation](https://github.com/5G-MAG/rt-wui#readme)
-*FLUTE protocol: [rt-libflute](https://github.com/5G-MAG/rt-libflute) - [Documentation](https://github.com/5G-MAG/rt-libflute#readme)
+* MBMS Modem: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem) - [Documentation](https://github.com/5G-MAG/rt-mbms-modem#readme)
+* MBMS Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw) - [Documentation](https://github.com/5G-MAG/rt-mbms-mw#readme)
+* Webinterface: [rt-wui](https://github.com/5G-MAG/rt-wui) - [Documentation](https://github.com/5G-MAG/rt-wui#readme)
+* FLUTE protocol: [rt-libflute](https://github.com/5G-MAG/rt-libflute) - [Documentation](https://github.com/5G-MAG/rt-libflute#readme)
 
 ![image](https://user-images.githubusercontent.com/87380947/223183410-ded77402-33e9-4ea6-9215-da3080644692.png)
 
