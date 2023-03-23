@@ -31,7 +31,7 @@
 #### [MBMS Modem Repo](https://github.com/5G-MAG/rt-mbms-modem)
 #### [MBMS Middleware Repo](https://github.com/5G-MAG/rt-mbms-mw)
 #### [Webinterface Repo](https://github.com/5G-MAG/rt-wui)
-#### [MBMS Docker Setup](https://github.com/5G-MAG/)
+#### [MBMS Docker Setup](https://github.com/5G-MAG/rt-mbms-docker)
 #### [Libflute Repo](https://github.com/5G-MAG/rt-libflute)
 
 ### Setup Resources
