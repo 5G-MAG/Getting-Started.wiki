@@ -1,6 +1,6 @@
 ## Introduction
 
-The repository contains the implementation of Obeca- 5G broadcast receiver in docker containers. The [documentation](https://github.com/5G-MAG/Documentation-and-Architecture/wiki) is followed to create the containers. Modem, mbms-mw, wui and nginx are run in individual containers which interact each other using the native docker network. 
+The repository contains the implementation of rt-mbms processes - 5G broadcast receiver in docker containers. The [documentation](https://github.com/5G-MAG/Documentation-and-Architecture/wiki) is followed to create the containers. Modem, mbms-mw, wui and nginx are run in individual containers which interact each other using the native docker network. 
 
 ## Pre-requisites
 
@@ -15,7 +15,7 @@ The repository contains the implementation of Obeca- 5G broadcast receiver in do
 It is hard to define system requirements because these depend e.g. on bandwidth (e.g., 5, 8, 10 MHz), modulation coding scheme and other parameters. Generally, a CPU with 4 cores and 8 threads, 16 GB RAM and - in case a SDR and not just sample files are used - an USB 3.0 port is necessary. Furthermore, HDMI, Wifi, LAN and sufficient SSD space (for sample files,...) is recommended.
 
 ### Supported SDR
-To use the OBECA in a live setup a SDR (software defined radio) is required.
+To use the rt-mbms processes in a live setup a SDR (software defined radio) is required.
 [MBMS Modem](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-Modem) supports [SoapyAPI](https://github.com/pothosware/SoapySDR/wiki), thus any supported SDR should work with the 5G-MAG Reference Tools (please keep in mind that not every SDR hardware is sufficient for receiving an 5G Broadcast signal (e.g. bandwidth, sample rate...)).
 
 We recommend using a LimeSDR or USRP n210 as in the current reference.
@@ -51,7 +51,7 @@ The 5G-MAG Reference Tools system was tested live, with sample files, with bandw
 
 [Dockerhub](https://docs.docker.com/engine/install/ubuntu/) hosts the docker engine repos which can be easiy installed locally to start working with docker.    
 
-**Alternatively**, easy to use shell script can be found [here](https://github.com/5G-MAG/rt-mbms-docker/blob/main/dockerPrereq.sh)!    
+**Alternatively**, easy to use shell script can be found [here](https://github.com/5G-MAG/rt-mbms-modem/blob/development/dockerPrereq.sh)!    
 
 ### Build Images
 
@@ -59,7 +59,7 @@ The Dockerfile helps to create a docker image, which can be used to run the cont
 The command `docker build` uses by default the Dockerfile to create the image. For custom docker files go with    
 `docker build -f /path/to/Dockerfile -t target_image_name /location/of/Dockerfile`    
 There is a build.sh script on each folder for easy access.    
-**PS:** Please edit the appropriate path to the sample files in the last line of [startup](https://github.com/5G-MAG/rt-mbms-docker/blob/main/modem/scripts/startup.sh) script for modem process before building the container.    
+**PS:** Please edit the appropriate path to the sample files in the last line of [startup](https://github.com/5G-MAG/rt-mbms-modem/tree/development/modem/scripts) script for modem process before building the container.    
 
 ### Running the containers
 
