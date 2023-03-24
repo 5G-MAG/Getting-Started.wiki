@@ -42,5 +42,5 @@
 ### Use cases, Services and Applications
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
 * [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
-* [Contanerised rt-mbms setup](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/5G-MAG-Reference-Tools:-Docker-Implementation-of-MBMS-processes)
+* [Contanerised rt-mbms setup](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/5G-MAG-Reference-Tools:-Docker-Implementation-of-RT-MBMS-processes)
 * [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-Seamless-switching)
