@@ -31,7 +31,6 @@
 #### [MBMS Modem Repo](https://github.com/5G-MAG/rt-mbms-modem)
 #### [MBMS Middleware Repo](https://github.com/5G-MAG/rt-mbms-mw)
 #### [Webinterface Repo](https://github.com/5G-MAG/rt-wui)
-#### [MBMS Docker Setup Repo](https://github.com/5G-MAG/rt-mbms-docker)
 #### [Libflute Repo](https://github.com/5G-MAG/rt-libflute)
 
 ### Setup Resources
@@ -43,4 +42,5 @@
 ### Use cases, Services and Applications
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
 * [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
+* [Contanerised rt-mbms setup](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Containerise-rt-mbms-processes)
 * [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-Seamless-switching)
