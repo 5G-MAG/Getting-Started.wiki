@@ -54,6 +54,7 @@ The 5G-MAG Reference Tools system was tested live, with sample files, with bandw
 **Alternatively**, easy to use shell script can be found [here](https://github.com/5G-MAG/rt-mbms-modem/blob/development/dockerPrereq.sh)!    
 
 ### Build Images
+The files for docker implementation are contained in [modem](https://github.com/5G-MAG/rt-mbms-modem/tree/development/modem), [middleware](https://github.com/5G-MAG/rt-mbms-mw/tree/development/middleware), [wui](https://github.com/5G-MAG/rt-wui/tree/development/wui) and [nginx](https://github.com/5G-MAG/rt-wui/tree/development/nginx).
 
 The Dockerfile helps to create a docker image, which can be used to run the containers.    
 The command `docker build` uses by default the Dockerfile to create the image. For custom docker files go with    
