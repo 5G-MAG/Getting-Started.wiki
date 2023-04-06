@@ -28,7 +28,12 @@ For additional options, refer to the [Wiki documentation](https://github.com/5G-
 ### 3. Configuration of the Application Function
 Now that we installed the AF and the AS we can configure the AF. A detailed configuration guide is available in the [Wiki documentation](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Configuring-the-Application-Function) of the AF. 
 
-There is also a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). Essentially, we are following the [Testing Guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface) to create a provisioning session via M1.
+As we installed the AF as a local user we start it with the following command:
+````
+~/rt-5gms-application-function/install/bin/open5gs-msafd
+````
+
+There is also a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). We are following the [Testing Guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface) to create a provisioning session via M1.
 
 
 
