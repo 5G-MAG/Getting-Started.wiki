@@ -98,7 +98,7 @@ In our client-side application we need some data to be provided via the `M8` int
 
 We need to specify the `m5BaseUrl` and a list of services that corresponds to Service Access Information. Note: We could also omit the `locator` field as the URL to the `.mpd` file is also part of our ServiceAccessInformation and can be uniquely identified by its `provisioningSessionId`. However, in practice it is possible that the same `provisioningSessionId` maps to different `entryPoints` and also different `locator` attribute. 
 
-In our case the M8 information looks the following. Make sure to edit the content below and replace `m5BaseUrl` and `provisioningSessionId` as well as the `locator` attribute with the values from your ServiceAccessInformation.
+In our case the M8 information looks the following. Make sure to edit the content below and replace `m5BaseUrl` and `provisioningSessionId` as well as the `locator` attribute with the values from your ServiceAccessInformation. Then save the file as we will need it later when configuring the application on the client side.
 
 ````
 {
