@@ -69,7 +69,9 @@ The complete documentation on how to test the M5 interface for AF versions 1.2.0
 What we will need on the client side later is the ServiceAccessInformation. This will be requested via M5 by our MediaSessionHandler. Since retrieving this information is done via a simple HTTP GET request we can access the information directly in the browser. For that reason call the following URL and replace `{provisioningSessionId}` with the corresponding value. For instance
 
 * `http://${msaf.m5.addr}:${msaf.m5.port}/3gpp-m5/v2/service-access-information/${provisioningSessionId}` 
+
 becomes
+
 * `http://127.0.0.24:7777/3gpp-m5/v2/service-access-information/b23d49e0-d472-41ed-a5fb-693850ce0bb3`
 
 The output should look like the following:
@@ -85,6 +87,37 @@ The output should look like the following:
 ````
 
 ### 4. Creating the required M8 information
+In our client-side application we need some data to be provided via the `M8` interface. The concrete structure of this data is up to the application provider, in 5G-MAG we agreed on the following basic format:
+
+````
+{
+  "m5BaseUrl": "http://someurl/3gpp-m5/v2/",
+  "serviceList": []
+}
+```` 
+
+We need to specify the `m5BaseUrl` and a list of services that corresponds to Service Access Information. Note: We could also omit the `locator` field as the URL to the `.mpd` file is also part of our ServiceAccessInformation and can be uniquely identified by its `provisioningSessionId`. However, in practice it is possible that the same `provisioningSessionId` maps to different `entryPoints` and also different `locator` attribute. 
+
+In our case the M8 information looks the following. Make sure to edit the content below and replace `m5BaseUrl` and `provisioningSessionId` as well as the `locator` attribute with the values from your ServiceAccessInformation.
+
+{
+  "m5BaseUrl": "http://127.0.0.24:7777/3gpp-m5/v2/",
+  "serviceList": [
+    {
+      "provisioningSessionId": "d14ef50c-d474-41ed-b20a-8d56dfbfa5dc",
+      "name": "BBC",
+      "entryPoints": [
+        {
+          "locator": "https://rdmedia.bbc.co.uk/testcard/vod/manifests/avc-full.mpd",
+          "contentType": "application/dash+xml",
+          "profiles": [
+            "urn:mpeg:dash:profile:isoff-live:2011"
+          ]
+        }
+      ]
+    }
+  ]
+}
 
 ## Option 2: Development server-side setup
 tbd
