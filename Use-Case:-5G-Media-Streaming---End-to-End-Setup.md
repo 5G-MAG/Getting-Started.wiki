@@ -33,7 +33,29 @@ As we installed the AF as a local user we start it with the following command:
 ~/rt-5gms-application-function/install/bin/open5gs-msafd
 ````
 
-There is also a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). We are following the [Testing Guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface) to create a provisioning session via M1.
+There is also a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). We are following the [Testing Guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface) to [create a provisioning session via M1](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface#create-provisioning-sessions).
+
+Create a single Provisioning Session with Content Hosting Configuration
+````
+~/rt-5gms-application-function/install/bin/m1-session new-stream -e MyAppId -a MyASPId -n 'Big Buck Bunny' 'https://ftp.itec.aau.at/datasets/DASHDataset2014/BigBuckBunny/4sec/' 'BigBuckBunny_4s_onDemand_2014_05_09.mpd'
+````
+
+When everything worked as expected you should see a similar output when calling `~/rt-5gms-application-function/install/bin/m1-session list -v`:
+
+````
+b23d49e0-d472-41ed-a5fb-693850ce0bb3:
+  Certificates:
+  ContentHostingConfiguration:
+    Name: Big Buck Bunny
+    Entry Point Path: BigBuckBunny_4s_onDemand_2014_05_09.mpd
+    Ingest:
+        Type: urn:3gpp:5gms:content-protocol:http-pull-ingest
+        URL: https://ftp.itec.aau.at/datasets/DASHDataset2014/BigBuckBunny/4sec/
+    Distributions:
+      - URL: http://localhost/m4d/provisioning-session-b23d49e0-d472-41ed-a5fb-693850ce0bb3/
+        Canonical Domain Name: localhost
+
+````
 
 
 
