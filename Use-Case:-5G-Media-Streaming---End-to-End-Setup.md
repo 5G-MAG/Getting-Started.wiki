@@ -25,13 +25,16 @@ sudo 5gms-application-server
 
 For additional options, refer to the [Wiki documentation](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#running-the-example-without-building).
 
-### 3. Configuration of the Application Function
+### 3.  Running the Application Function
 Now that we installed the AF and the AS we can configure the AF. A detailed configuration guide is available in the [Wiki documentation](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Configuring-the-Application-Function) of the AF. 
+
+#### Starting the AF
 
 As we installed the AF as a local user we start it with the following command:
 ````
 ~/rt-5gms-application-function/install/bin/open5gs-msafd
 ````
+#### Creating a content hosting configuration
 
 There is also a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). We are following the [Testing Guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface) to [create a provisioning session via M1](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface#create-provisioning-sessions).
 
@@ -56,7 +59,35 @@ b23d49e0-d472-41ed-a5fb-693850ce0bb3:
         Canonical Domain Name: localhost
 
 ````
+#### Creating a server certificate
 
+Optionally you can now also [create server certificate](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface#server-certificates). For plain `http` based playback we can omit this step.
 
+#### Checking the M5 interface
+The complete documentation on how to test the M5 interface for AF versions 1.2.0 and above can be found [here](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M5-Interface-on-v1.2.0)
+
+What we will need on the client side later is the ServiceAccessInformation. This will be requested via M5 by our MediaSessionHandler. Since retrieving this information is done via a simple HTTP GET request we can access the information directly in the browser. For that reason call the following URL and replace `{provisioningSessionId}` with the corresponding value. For instance
+
+* `http://${msaf.m5.addr}:${msaf.m5.port}/3gpp-m5/v2/service-access-information/${provisioningSessionId}` 
+becomes
+* `http://127.0.0.24:7777/3gpp-m5/v2/service-access-information/b23d49e0-d472-41ed-a5fb-693850ce0bb3`
+
+The output should look like the following:
+
+````
+{
+	"provisioningSessionId":	"d14ef50c-d474-41ed-b20a-8d56dfbfa5dc",
+	"provisioningSessionType":	"DOWNLINK",
+	"streamingAccess":	{
+		"mediaPlayerEntry":	"http://localhost/m4d/provisioning-session-d14ef50c-d474-41ed-b20a-8d56dfbfa5dc/BigBuckBunny_4s_onDemand_2014_05_09.mpd"
+	}
+}
+````
+
+### 4. Creating the required M8 information
 
 ## Option 2: Development server-side setup
+tbd
+
+
+# Client-side setup
