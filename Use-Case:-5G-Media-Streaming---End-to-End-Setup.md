@@ -46,7 +46,7 @@ Create a single Provisioning Session with Content Hosting Configuration
 When everything worked as expected you should see a similar output when calling `~/rt-5gms-application-function/install/bin/m1-session list -v`:
 
 ````
-b23d49e0-d472-41ed-a5fb-693850ce0bb3:
+d14ef50c-d474-41ed-b20a-8d56dfbfa5dc:
   Certificates:
   ContentHostingConfiguration:
     Name: Big Buck Bunny
@@ -100,6 +100,7 @@ We need to specify the `m5BaseUrl` and a list of services that corresponds to Se
 
 In our case the M8 information looks the following. Make sure to edit the content below and replace `m5BaseUrl` and `provisioningSessionId` as well as the `locator` attribute with the values from your ServiceAccessInformation.
 
+````
 {
   "m5BaseUrl": "http://127.0.0.24:7777/3gpp-m5/v2/",
   "serviceList": [
@@ -108,16 +109,15 @@ In our case the M8 information looks the following. Make sure to edit the conten
       "name": "BBC",
       "entryPoints": [
         {
-          "locator": "https://rdmedia.bbc.co.uk/testcard/vod/manifests/avc-full.mpd",
+          "locator": "http://localhost/m4d/provisioning-session-d14ef50c-d474-41ed-b20a-8d56dfbfa5dc/BigBuckBunny_4s_onDemand_2014_05_09.mpd",
           "contentType": "application/dash+xml",
-          "profiles": [
-            "urn:mpeg:dash:profile:isoff-live:2011"
-          ]
+          "profiles": []
         }
       ]
     }
   ]
 }
+````
 
 ## Option 2: Development server-side setup
 tbd
