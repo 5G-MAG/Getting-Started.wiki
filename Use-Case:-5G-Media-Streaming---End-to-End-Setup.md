@@ -31,15 +31,14 @@ Now that we installed the AF and the AS we can configure the AF. A detailed conf
 #### Configuration of the AF
 For this demo, we will run AF and AS on the same machine. As we want to access the `ServiceAccessInformation` via the `M5` interface from our Media Session Handler running on an Android device we need to slightly modify the configuration. The goal is to expose the `M5` interface via the IP address of our machine but have it running on a different port to not interfere with the default port of the AS (`Port 7777`). 
 
-1. Open a terminal and type `ip a`. Find the IP address of your network adapter. As an alternative check your IP via the OS network settings.
-2. Open `~/rt-5gms-application-function/install/etc/open5gs/msaf.yaml`
-3. Find the settings for `msaf:m5`
-4. Replace the `addr` field with the IP of your machine and choose a different `port`. For instance:
+1. Open `~/rt-5gms-application-function/install/etc/open5gs/msaf.yaml`
+2. Find the settings for `msaf:m5`
+3. Replace the `addr` field with the IP of your machine and choose a different `port`. For instance:
 ````
 msaf:
     m5:
-      - addr: 192.168.178.55
-      - port: 33333
+      - addr: 0000
+      - port: 7778
 ```` 
  
 
