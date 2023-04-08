@@ -18,7 +18,10 @@ Next, we need to install the 5GMSd Application Server (AS). The AS provides 5G M
 
 The detailed installation guide for the AS can be found in the corresponding [Github repository](https://github.com/5G-MAG/rt-5gms-application-server).
 
-We can start the AS right away using the default configuration:
+#### Configuration
+
+TODO: Change config IP address, ideally 0.0.0.0 but this wasnt working had to use machine address
+
 ````
 sudo 5gms-application-server
 ````
@@ -49,7 +52,6 @@ msaf:
       - canonicalHostname: 192.168.178.55
 ```` 
 
- 
 
 #### Starting the AF
 
@@ -69,7 +71,7 @@ Create a single Provisioning Session with Content Hosting Configuration
 When everything worked as expected you should see a similar output when calling `~/rt-5gms-application-function/install/bin/m1-session list -v`:
 
 ````
-d14ef50c-d474-41ed-b20a-8d56dfbfa5dc:
+a0b5a258-d5da-41ed-b62f-cdd2806778b0:
   Certificates:
   ContentHostingConfiguration:
     Name: Big Buck Bunny
@@ -78,7 +80,7 @@ d14ef50c-d474-41ed-b20a-8d56dfbfa5dc:
         Type: urn:3gpp:5gms:content-protocol:http-pull-ingest
         URL: https://ftp.itec.aau.at/datasets/DASHDataset2014/BigBuckBunny/4sec/
     Distributions:
-      - URL: http://localhost/m4d/provisioning-session-b23d49e0-d472-41ed-a5fb-693850ce0bb3/
+      - URL: http://localhost/m4d/provisioning-session-a0b5a258-d5da-41ed-b62f-cdd2806778b0/
         Canonical Domain Name: localhost
 
 ````
@@ -95,16 +97,16 @@ What we will need on the client side later is the ServiceAccessInformation. This
 
 becomes
 
-* `http://127.0.0.24:7777/3gpp-m5/v2/service-access-information/b23d49e0-d472-41ed-a5fb-693850ce0bb3`
+* `http://192.168.178.55:7778/3gpp-m5/v2/service-access-information/a0b5a258-d5da-41ed-b62f-cdd2806778b0`
 
 The output should look like the following:
 
 ````
 {
-	"provisioningSessionId":	"d14ef50c-d474-41ed-b20a-8d56dfbfa5dc",
+	"provisioningSessionId":	"a0b5a258-d5da-41ed-b62f-cdd2806778b0",
 	"provisioningSessionType":	"DOWNLINK",
 	"streamingAccess":	{
-		"mediaPlayerEntry":	"http://localhost/m4d/provisioning-session-d14ef50c-d474-41ed-b20a-8d56dfbfa5dc/BigBuckBunny_4s_onDemand_2014_05_09.mpd"
+		"mediaPlayerEntry":	"http://192.168.178.55/m4d/provisioning-session-a0b5a258-d5da-41ed-b62f-cdd2806778b0/BigBuckBunny_4s_onDemand_2014_05_09.mpd"
 	}
 }
 ````
@@ -125,14 +127,14 @@ In our case the M8 information looks the following. Make sure to edit the conten
 
 ````
 {
-  "m5BaseUrl": "http://127.0.0.24:7777/3gpp-m5/v2/",
+  "m5BaseUrl": "http://192.168.178.55:7778/3gpp-m5/v2/",
   "serviceList": [
     {
-      "provisioningSessionId": "d14ef50c-d474-41ed-b20a-8d56dfbfa5dc",
-      "name": "BBC",
+      "provisioningSessionId": "a0b5a258-d5da-41ed-b62f-cdd2806778b0",
+      "name": "Big Buck Bunny",
       "entryPoints": [
         {
-          "locator": "http://localhost/m4d/provisioning-session-d14ef50c-d474-41ed-b20a-8d56dfbfa5dc/BigBuckBunny_4s_onDemand_2014_05_09.mpd",
+          "locator": "http://192.168.178.55/m4d/provisioning-session-a0b5a258-d5da-41ed-b62f-cdd2806778b0/BigBuckBunny_4s_onDemand_2014_05_09.mpd",
           "contentType": "application/dash+xml",
           "profiles": []
         }
