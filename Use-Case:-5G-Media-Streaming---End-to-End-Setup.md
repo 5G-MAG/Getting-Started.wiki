@@ -37,9 +37,18 @@ For this demo, we will run AF and AS on the same machine. As we want to access t
 ````
 msaf:
     m5:
-      - addr: 0000
+      - addr: 0.0.0.0
       - port: 7778
 ```` 
+
+We also need to replace the `canonicalHostname` of the `applicationServers` with the IP address of our machine, e.g.
+
+````
+msaf:
+    applicationServers:
+      - canonicalHostname: 192.168.178.55
+```` 
+
  
 
 #### Starting the AF
