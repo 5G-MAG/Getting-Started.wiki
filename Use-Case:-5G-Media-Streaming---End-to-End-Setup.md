@@ -4,7 +4,7 @@ This guide describes how to setup and configure the 5G-MAG Reference Tools - 5G 
 <img width="934" alt="Bildschirm­foto 2023-04-06 um 09 35 46" src="https://user-images.githubusercontent.com/2427039/230307155-c0f71870-a806-4229-966a-41a8f2f838f8.png">
 
 # Server-side setup
-In some cases, you might want to work with a reduced setup to develop new functionality on the client-side. For that reason, the first part of the server-side setup guide is divided into two sections the _Common server-side setup_ and the _Development server-side setup_.
+In some cases, you might want to work with a reduced setup to develop new functionality on the client-side. For that reason, the server-side setup guide is divided into two sections the _Common server-side setup_ and the _Development server-side setup_.
 
 ## Option 1: Common server-side setup
 
@@ -19,6 +19,7 @@ Next, we need to install the 5GMSd Application Server (AS). The AS provides 5G M
 The detailed installation guide for the AS can be found in the corresponding [Github repository](https://github.com/5G-MAG/rt-5gms-application-server).
 
 ### 3. Running the Application Server
+To access the AS from our Android Application we need to change the default IP address that the AS is listening on. 
 
 #### Configuration
 
