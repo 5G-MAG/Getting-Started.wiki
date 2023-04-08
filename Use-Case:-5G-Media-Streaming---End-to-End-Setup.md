@@ -26,6 +26,27 @@ To access the AS from our Android Application we need to change the default IP a
 TODO: Change config IP address, ideally 0.0.0.0 but this wasnt working had to use machine address
 
 ````
+[DEFAULT]
+log_dir = /tmp/rt-5gms-as/logs
+run_dir = /tmp/rt-5gms-as
+
+### 5GMS Application Server specific configurations
+[5gms_as]
+log_level = info
+cache_dir = /tmp/rt-5gms-as/cache
+certificates_cache = /tmp/rt-5gms-as/certificates
+http_port = 80
+https_port = 443
+m3_listen = 192.168.178.55
+m3_port = 7777
+m4d_path_prefix = /m4d/provisioning-session-{provisioningSessionId}/
+
+### 5GMS Application Server nginx specific configuration
+[5gms_as.nginx]
+root_temp = /tmp/rt-5gms-as
+````
+
+````
 sudo 5gms-application-server
 ````
 
