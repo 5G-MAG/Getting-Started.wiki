@@ -193,9 +193,55 @@ The Media Session Handler communicates with the 5GMS Application Function via in
 
 The installation guide can be found in the [Readme](https://github.com/5G-MAG/rt-5gms-media-session-handler#readme) of the project.
 
-## 4. Installing the 5GMS Aware Application
+## 4. Configuring and installing the 5GMS Aware Application
 The 5GMSd Aware Application is an Android application that serves as a reference implementation for 5GMS downlink media streaming. It uses the [Media Stream Handler](https://github.com/5G-MAG/rt-5gms-media-stream-handle) for playback and communication with the [Media Session Handler](https://github.com/5G-MAG/rt-5gms-media-session-handler).
 
 The 5GMSd Aware Application is an application in the UE, provided by the 5GMS Application Provider, that contains the service logic of the 5GMS application service, and interacts with other 5GMS Client and Network functions via the interfaces and APIs defined in the 5GMS architecture.
 
+### 4.a Configuration 
+The 5GMS Aware Application supports `m8` input via REST endpoints or local files. For that reason, a configuration file located in `app/src/main/assets/config.properties.xml` is used. It contains a list of the possible `m8` endpoints. Per default, a single 5G-MAG hosted endpoint is linked:
+
+````
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <entry key="m85GMAGHost">https://rt.5g-mag.com/</entry>
+</properties>
+```` 
+
+For our local AS and AF setup we first need to add a new local configuration file. In the `app/src/main/assets/m8` folder add a new `.json` file named `config_local_af.json`. Copy/paste the content that we created during the server-side setup into the file:
+
+````
+{
+  "m5BaseUrl": "http://192.168.178.55:7778/3gpp-m5/v2/",
+  "serviceList": [
+    {
+      "provisioningSessionId": "a0b5a258-d5da-41ed-b62f-cdd2806778b0",
+      "name": "Big Buck Bunny",
+      "entryPoints": [
+        {
+          "locator": "http://192.168.178.55/m4d/provisioning-session-a0b5a258-d5da-41ed-b62f-cdd2806778b0/BigBuckBunny_4s_onDemand_2014_05_09.mpd",
+          "contentType": "application/dash+xml",
+          "profiles": []
+        }
+      ]
+    }
+  ]
+}
+````
+
+Finally add a new entry to the `config.properties.xml` file which should look like this afterwards:
+
+````
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <entry key="m8LocalAfAndAs">m8/config_local_af.json</entry>
+    <entry key="m85GMAGHost">https://rt.5g-mag.com/</entry>
+</properties>
+````
+
+### 4.b Installation
 The installation guide can be found in the [Readme](TODO) of the project.
+
+
+## 5. Running the application
+Now that we have performed all the required setup and configuration, we can finally start our client-side applications. Unlock your Android phone and start the `MediaSessionHandler` if it is not already running. Afterwards start the `5GMS Aware Application`.
