@@ -274,7 +274,7 @@ As an alternative, you can also use the `M8` endpoint of the development web ser
 ````
 
 ### 4.b Installation
-The installation guide for the 5GMS Aware Application can be found in the [Readme](TODO) of the project.
+The installation guide for the 5GMS Aware Application can be found in the [Readme](https://github.com/5G-MAG/rt-5gms-application/tree/development/fivegmag_5GMSdAwareApplication) of the project.
 
 
 ## 5. Running the application
