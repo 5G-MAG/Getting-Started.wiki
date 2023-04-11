@@ -173,6 +173,14 @@ In our case the M8 information looks the following. Make sure to edit the conten
 For development purposes, it can be useful to mock the functionality of the AF and the AS. For that reason, 5G-MAG provides a [simple static webserver](https://github.com/5G-MAG/rt-5gms-examples/tree/main/express-mock-af). The server basically contains two endpoints to query `M8` information and the corresponding `ServiceAccessInformation`. The assets that are linked on the webserver are pointing to third-party CDNs. However, it would also be possible to add media content to the webserver in the `public` folder and thereby simulate a local Application Server.
 
 
+### 1. Starting the webserver
+Navigate to the root folder of the server and start it:
+
+````
+cd express-mock-af
+npm start
+```` 
+
 # Client-side setup
 Not that we have the server-side setup in place we can focus on the client side. We need to install four components (two libraries, two Android applications) for the end-to-end setup.
 
@@ -198,7 +206,7 @@ The 5GMSd Aware Application is an Android application that serves as a reference
 
 The 5GMSd Aware Application is an application in the UE, provided by the 5GMS Application Provider, that contains the service logic of the 5GMS application service, and interacts with other 5GMS Client and Network functions via the interfaces and APIs defined in the 5GMS architecture.
 
-### 4.a Configuration 
+### 4.a Common Configuration 
 The 5GMS Aware Application supports `m8` input via REST endpoints or local files. For that reason, a configuration file located in `app/src/main/assets/config.properties.xml` is used. It contains a list of the possible `m8` endpoints. Per default, a single 5G-MAG hosted endpoint is linked:
 
 ````
@@ -208,7 +216,7 @@ The 5GMS Aware Application supports `m8` input via REST endpoints or local files
 </properties>
 ```` 
 
-For our local AS and AF setup we first need to add a new local configuration file. In the `app/src/main/assets/m8` folder add a new `.json` file named `config_local_af.json`. Copy/paste the content that we created during the server-side setup into the file:
+For our local AS and AF setup we first need to add a new local configuration file. In the `app/src/main/assets/m8` folder add a new `.json` file named `config_local_af.json`. Copy/paste the content that we created during the server-side setup into the file. For the common setup the content looked like this:
 
 ````
 {
@@ -229,13 +237,35 @@ For our local AS and AF setup we first need to add a new local configuration fil
 }
 ````
 
-Finally add a new entry to the `config.properties.xml` file which should look like this afterwards:
+Finally add a new entry to the `app/src/main/assets/config.properties.xml` file. For the common server-side setup the file should look like this afterwards:
 
 ````
 <!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
 <properties>
     <entry key="m8LocalAfAndAs">m8/config_local_af.json</entry>
     <entry key="m85GMAGHost">https://rt.5g-mag.com/</entry>
+</properties>
+````
+
+### 4.a Development Configuration 
+If you are using the development web server instead of the common AF and AS installation, simply open `app/src/main/assets/config.properties.xml` and uncomment the following two lines. These two local `.json` files correspond to the default configuration on the static webserver.
+
+````
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <entry key="m8LocalSingleMedia">m8/config_single_media.json</entry>
+    <entry key="m8LocalMultiMedia">m8/config_multi_media.json</entry>
+</properties>
+````
+
+Navigate to `app/src/main/assets/m8` and adjust the IP address of the `m5BaseUrl` in `config_single_media.json` and `config_multi_media.json` to point to your local webserver.
+
+As an alternative, you can also use the `M8` endpoint of the development web server. For that reason, uncomment the following line and replace the IP address with the IP address of your machine.
+
+````
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+   <entry key="m8LocalDummyHost">http://10.147.67.179:3003/m8/</entry>
 </properties>
 ````
 
