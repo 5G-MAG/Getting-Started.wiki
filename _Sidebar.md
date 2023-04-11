@@ -23,7 +23,7 @@
 * [Developing and Contributing](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Developing-and-Contributing)
 
 ### Use cases, Services and Applications
-...
+* [End to End Setup](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
 
 ## [MBMS & 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-&-5G-Broadcast)
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
