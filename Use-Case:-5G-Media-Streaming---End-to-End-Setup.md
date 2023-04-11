@@ -244,4 +244,7 @@ The installation guide can be found in the [Readme](TODO) of the project.
 
 
 ## 5. Running the application
-Now that we have performed all the required setup and configuration, we can finally start our client-side applications. Unlock your Android phone and start the `MediaSessionHandler` if it is not already running. Afterwards start the `5GMS Aware Application`.
+Now that we have performed all the required setup and configuration, we can finally start our client-side applications. Unlock your Android phone and start the `MediaSessionHandler` if it is not already running. Afterwards start the `5GMS Aware Application`. Select an `M8` entry from the dropdown and afterwards select one of the available stream URLs. Next, click on `startPlayback`. The output should look like this:
+
+<img width="671" alt="Bildschirm­foto 2023-04-11 um 15 28 45" src="https://user-images.githubusercontent.com/2427039/231178401-9ae48ebe-114e-45f4-a588-5b0c613ed49f.png">
+
