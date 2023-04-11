@@ -9,12 +9,12 @@ In some cases, you might want to work with a reduced setup to develop new functi
 ## Option 1: Common server-side setup
 
 ### 1. Installing the Application Function
-The first component that we need to install is the 5GMSd Application Function (AF). The AF is a network function that forms part of the 5G Media Streaming framework as defined in TS 26.501. AF is a logical function which embodies control plane aspects such as provisioning, configuration, and reporting, among others. Such functions can be provisioned by the 5GMSd Application Provider using a RESTful HTTP-based API (M1d). Another RESTful HTTP-based configuration and reporting API (M5d) is exposed to 5GMS Clients.
+The first component that we need to install is the **5GMSd Application Function (AF)**. The AF is a network function that forms part of the 5G Media Streaming framework as defined in TS 26.501. AF is a logical function which embodies control plane aspects such as provisioning, configuration, and reporting, among others. Such functions can be provisioned by the 5GMSd Application Provider using a RESTful HTTP-based API (M1d). Another RESTful HTTP-based configuration and reporting API (M5d) is exposed to 5GMS Clients.
 
 The detailed installation guide for the AF can be found in the corresponding [Github repository](https://github.com/5G-MAG/rt-5gms-application-function). Note that for this tutorial we are following the [installation guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-as-a-Local-User#running) to run the AF as a local user. We will use the `m1-session` tool to create a provisioning session.
 
 ### 2. Installing the Application Server
-Next, we need to install the 5GMSd Application Server (AS). The AS provides 5G Media Streaming services to a population of 5GMSd Clients. This logical function embodies the data plane aspects that deal with media content (for instance, a Content Delivery Network). The content is ingested (both HTTP push- or pull-based are supported) from 5GMSd Application Providers at reference point M2d. The content is distributed to 5GMSd Clients at reference point M4d, which supports standard pull-based content retrieval protocols (e.g. DASH).
+Next, we need to install the **5GMSd Application Server (AS)**. The AS provides 5G Media Streaming services to a population of 5GMSd Clients. This logical function embodies the data plane aspects that deal with media content (for instance, a Content Delivery Network). The content is ingested (both HTTP push- or pull-based are supported) from 5GMSd Application Providers at reference point `M2d`. The content is distributed to 5GMSd Clients at reference point `M4d`, which supports standard pull-based content retrieval protocols (e.g. DASH).
 
 The detailed installation guide for the AS can be found in the corresponding [Github repository](https://github.com/5G-MAG/rt-5gms-application-server).
 
@@ -46,7 +46,7 @@ m4d_path_prefix = /m4d/provisioning-session-{provisioningSessionId}/
 root_temp = /tmp/rt-5gms-as
 ````
 
-Not start the AS using the new config
+Now start the AS using the new config
 ````
 sudo 5gms-application-server -c application-server.conf
 ````
@@ -57,11 +57,11 @@ For additional options, refer to the [Wiki documentation](https://github.com/5G-
 Now that we installed the AF and the AS we can configure the AF. A detailed configuration guide is available in the [Wiki documentation](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Configuring-the-Application-Function) of the AF. 
 
 #### Configuration of the AF
-For this demo, we will run AF and AS on the same machine. As we want to access the `ServiceAccessInformation` via the `M5` interface from our Media Session Handler running on an Android device we need to slightly modify the configuration. The goal is to expose the `M5` interface via the IP address of our machine but have it running on a different port to not interfere with the default port of the AS (`Port 7777`). 
+For this demo, we will run AF and AS on the same machine. As we want to access the `ServiceAccessInformation` via the `M5d` interface from our Media Session Handler running on an Android device we need to slightly modify the configuration. The goal is to expose the `M5d` interface via the IP address of our machine but have it running on a different port to not interfere with the default port of the AS (`Port 7777`). 
 
 1. Open `~/rt-5gms-application-function/install/etc/open5gs/msaf.yaml`
 2. Find the settings for `msaf:m5`
-3. Replace the `addr` field with the IP of your machine and choose a different `port`. For instance:
+3. Replace the `addr` field with `0.0.0.0` and choose a different `port`. For instance:
 ````
 msaf:
     m5:
@@ -86,7 +86,7 @@ As we installed the AF as a local user we start it with the following command:
 ````
 #### Creating a content hosting configuration
 
-There is also a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). We are following the [Testing Guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface) to [create a provisioning session via M1](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface#create-provisioning-sessions).
+There is a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). We are following the [Testing Guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface) to [create a provisioning session via M1](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface#create-provisioning-sessions).
 
 Create a single Provisioning Session with Content Hosting Configuration
 ````
@@ -116,7 +116,7 @@ Optionally you can now also [create server certificate](https://github.com/5G-MA
 #### Checking the M5 interface
 The complete documentation on how to test the M5 interface for AF versions 1.2.0 and above can be found [here](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M5-Interface-on-v1.2.0)
 
-What we will need on the client side later is the ServiceAccessInformation. This will be requested via M5 by our MediaSessionHandler. Since retrieving this information is done via a simple HTTP GET request we can access the information directly in the browser. For that reason call the following URL and replace `{provisioningSessionId}` with the corresponding value. For instance
+What we will need on the client side later is the `ServiceAccessInformation`. This will be requested via `M5d` by our MediaSessionHandler. Since retrieving this information is done via a simple HTTP GET request, we can access the information directly in the browser. For that reason, call the following URL and replace `{provisioningSessionId}` with the corresponding value. For instance,
 
 * `http://${msaf.m5.addr}:${msaf.m5.port}/3gpp-m5/v2/service-access-information/${provisioningSessionId}` 
 
@@ -146,9 +146,9 @@ In our client-side application we need some data to be provided via the `M8` int
 }
 ```` 
 
-We need to specify the `m5BaseUrl` and a list of services that corresponds to Service Access Information. Note: We could also omit the `locator` field as the URL to the `.mpd` file is also part of our ServiceAccessInformation and can be uniquely identified by its `provisioningSessionId`. However, in practice it is possible that the same `provisioningSessionId` maps to different `entryPoints` and also different `locator` attribute. 
+We need to specify the `m5BaseUrl` and a list of services that corresponds to Service Access Information. Note: We could also omit the `locator` field as the URL to the `.mpd` file is also part of our `ServiceAccessInformation` and can be uniquely identified by its `provisioningSessionId`. However, in practice it is possible that the same `provisioningSessionId` maps to different `entryPoints` and also different `locator` attribute. 
 
-In our case the M8 information looks the following. Make sure to edit the content below and replace `m5BaseUrl` and `provisioningSessionId` as well as the `locator` attribute with the values from your ServiceAccessInformation. Then save the file as we will need it later when configuring the application on the client side.
+In our case, the M8 information looks the following. Make sure to edit the content below and replace `m5BaseUrl` and `provisioningSessionId` as well as the `locator` attribute with the values from your `ServiceAccessInformation`. Then save the file as we will need it later when configuring the application on the client side.
 
 ````
 {
@@ -274,11 +274,11 @@ As an alternative, you can also use the `M8` endpoint of the development web ser
 ````
 
 ### 4.b Installation
-The installation guide can be found in the [Readme](TODO) of the project.
+The installation guide for the 5GMS Aware Application can be found in the [Readme](TODO) of the project.
 
 
 ## 5. Running the application
-Now that we have performed all the required setup and configuration, we can finally start our client-side applications. Unlock your Android phone and start the `MediaSessionHandler` if it is not already running. Afterwards start the `5GMS Aware Application`. Select an `M8` entry from the dropdown and afterwards select one of the available stream URLs. Next, click on _Start Playback_. The output should look like this:
+Now that we have performed all the required setup and configuration, we can finally start our client-side applications. Unlock your Android phone and start the `MediaSessionHandler` if it is not already running. Afterwards start the `5GMS Aware Application`. Select an `M8` entry from the dropdown and then select one of the available stream URLs. Next, click on _Start Playback_. The output should look like this:
 
 
 <img width="403" alt="Bildschirm­foto 2023-04-11 um 15 28 45" src="https://user-images.githubusercontent.com/2427039/231178662-1ddcb7cb-36df-4b77-ba54-49f41cc869cb.png">
