@@ -172,8 +172,12 @@ In our case the M8 information looks the following. Make sure to edit the conten
 ## Option 2: Server-side development setup
 For development purposes, it can be useful to mock the functionality of the AF and the AS. For that reason, 5G-MAG provides a [simple static webserver](https://github.com/5G-MAG/rt-5gms-examples/tree/main/express-mock-af). The server basically contains two endpoints to query `M8` information and the corresponding `ServiceAccessInformation`. The assets that are linked on the webserver are pointing to third-party CDNs. However, it would also be possible to add media content to the webserver in the `public` folder and thereby simulate a local Application Server.
 
+### 1. Configure the webserver
+Open `/express-mock-af/routes/m8.js` and adjust the `m5BaseUrl` to point to your machine.
 
-### 1. Starting the webserver
+### 2. Starting the webserver
+
+
 Navigate to the root folder of the server and start it:
 
 ````
