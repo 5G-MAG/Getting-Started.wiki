@@ -23,7 +23,7 @@ To access the AS from our Android Application we need to change the default IP a
 
 #### Configuration
 
-TODO: Change config IP address, ideally 0.0.0.0 but this wasnt working had to use machine address
+Change `m3_listen` to the IP address of your machine
 
 ````
 [DEFAULT]
