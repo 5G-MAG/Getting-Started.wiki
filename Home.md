@@ -12,6 +12,7 @@ For active contributions to the Github projects please join our Slack Channel an
 
 ## Information for Contributors
 * [How to contribute](How-To-Contribute)
+* [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
 ## Repositories
 Information about the repositories can be found at: https://www.5g-mag.com/repositories.
