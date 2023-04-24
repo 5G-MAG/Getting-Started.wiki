@@ -2,8 +2,9 @@
 * [Introduction](Home)
 
 ## Information for Contributors
-* [How to contribute](How-To-Contribute)
-* [Release Information](Release-Information)
+* [Participating in the 5G-MAG Reference Tools development](https://www.5g-mag.com/community)
+* [How to contribute code to our GitHub](How-To-Contribute)
+* [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
 ## [5G Media Streaming](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/5G-Media-Streaming)
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/5G-Media-Streaming-Architecture-(5GMS):-Relevant-Specifications)
