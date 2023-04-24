@@ -15,6 +15,16 @@ For active contributions to the Github projects please join our Slack Channel an
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
+## Use Cases, Services and Applications that can be build with the 5G-MAG Reference Tools
+### 5G Media Streaming
+* [End to End Setup with Application Function, Application Server, Media Session Handler, Media Stream Handler and 5GMS Aware Application](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
+
+### MBMS & LTE-based 5G Broadcast
+* [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
+* [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
+* [Contanerised rt-mbms setup](https://github.com/5G-MAG/Getting-Started/wiki/5G-MAG-Reference-Tools:-Docker-Implementation-of-RT-MBMS-processes)
+* [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-Seamless-switching)
+
 ## 5G-MAG Reference Tools Repositories
 The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. Information about the repositories can be found at: https://www.5g-mag.com/repositories.
 
