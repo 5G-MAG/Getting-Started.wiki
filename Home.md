@@ -14,12 +14,12 @@ For active contributions to the Github projects please join our Slack Channel an
 * [How to contribute](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
-## Repositories
+## 5G-MAG Reference Tools Repositories
 The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. Information about the repositories can be found at: https://www.5g-mag.com/repositories.
 
 <img src="https://static.wixstatic.com/media/7898a9_008a3ce910aa4c20b46ee4d76e04a6e4~mv2.png/v1/fill/w_1349,h_713,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/7898a9_008a3ce910aa4c20b46ee4d76e04a6e4~mv2.png" width="900" height="475">
 
-### Repost related to 5G Media Streaming:
+### Repos related to 5G Media Streaming:
 * [rt-5gms-application-function](https://github.com/5G-MAG/rt-5gms-application-function)
 * [rt-5gms-application-server](https://github.com/5G-MAG/rt-5gms-application-server)
 * [rt-5gms-media-session-handler](https://github.com/5G-MAG/rt-5gms-media-session-handler)
