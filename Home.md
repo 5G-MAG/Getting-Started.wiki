@@ -17,7 +17,7 @@ For active contributions to the Github projects please join our Slack Channel an
 
 ## Use Cases, Services and Applications that can be build with the 5G-MAG Reference Tools
 ### 5G Media Streaming
-* [End to End Setup with Application Function, Application Server, Media Session Handler, Media Stream Handler and 5GMS Aware Application](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
+* [End to End Setup for 5G Media Streaming with Android apps](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
 
 ### MBMS & LTE-based 5G Broadcast
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
