@@ -1,5 +1,5 @@
-# Welcome to the 5G MAG Reference Tools Repositories
-This repository is meant as an entry point to all the repositories related to the 5G-MAG Reference Tools. It serves as an umbrella for documentation, practical guidelines and examples of applications that can be built with the software packages and also in combination with other platforms.
+# Getting started with 5G MAG Reference Tools
+This wiki is as an entry point to all the repositories related to the 5G-MAG Reference Tools. It serves as an umbrella for documentation, practical guidelines and examples of applications that can be built with the software packages and also in combination with other platforms.
 
 ## How to participate
 Please find all relevant information on how to contribute on our [website](https://developer.5g-mag.com) and our community [guide](https://www.5g-mag.com/community).
