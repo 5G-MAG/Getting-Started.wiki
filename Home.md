@@ -53,7 +53,6 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 
 #### Auxiliary repos:
 * [rt-wui](https://github.com/5G-MAG/rt-wui)
-* [rt-gui](https://github.com/5G-MAG/rt-gui)
 * [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
 
 ## Repos with dependencies among projects
