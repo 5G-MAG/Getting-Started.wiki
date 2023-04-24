@@ -36,4 +36,4 @@ The 5G-MAG reference tools consist of four different repositories:
 * [Documentation](https://github.com/5G-MAG/rt-5gms-common-android-library#readme)
 
 ### Examples: [rt-5gms-examples](https://github.com/5G-MAG/rt-5gms-examples)
-* [Documentation](https://github.com/5G-MAG/rt-5gms-examples)#readme)
+* [Documentation](https://github.com/5G-MAG/rt-5gms-examples#readme)
