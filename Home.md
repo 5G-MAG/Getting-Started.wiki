@@ -14,7 +14,9 @@ For active contributions to the Github projects please join our Slack Channel an
 * [How to contribute](How-To-Contribute)
 
 ## Repositories
-Information about the repositories can be found at: https://www.5g-mag.com/repositories. The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**, some repos are also allocating dependencies.
+Information about the repositories can be found at: https://www.5g-mag.com/repositories.
+The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**, some repos are also allocating dependencies.
+
 <img src="https://static.wixstatic.com/media/7898a9_225ac8731db44d52951a85f287324e12~mv2.png/v1/fill/w_1267,h_713,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/7898a9_225ac8731db44d52951a85f287324e12~mv2.png" width="710" height="400">
 
 The complete list consist of the following:
