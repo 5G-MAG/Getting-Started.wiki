@@ -1,12 +1,56 @@
 # Welcome to the 5G MAG Reference Tools Repositories
 This repository is meant as an entry point to all the repositories related to the 5G-MAG Reference Tools. It serves as an umbrella for documentation, practical guidelines and examples of applications that can be built with the software packages and also in combination with other platforms.
 
+## How to participate
+Please find all relevant information on how to contribute on our [website](https://developer.5g-mag.com) and our community [guide](https://www.5g-mag.com/community).
+
+For active contributions to the Github projects please join our Slack Channel and the mailing list:
+* [Slack](https://5g-mag.slack.com)
+* [Mailing list](https://groups.google.com/g/5g-mag-reference-tools)
+* If you run into any issues please use the Github issue tracker.
+* If you have any questions that can not be shared publicly you can also reach out to us via email: [reference-tools@5g-mag.com](mailto:reference-tools@5g-mag.com)
+
 ## Information for Contributors
 * [How to contribute](How-To-Contribute)
-* [Release Information](Release-Information)
 
 ## Repositories
+Information about the repositories can be found at: https://www.5g-mag.com/repositories. The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**, some repos are also allocating dependencies.
 <img src="https://static.wixstatic.com/media/7898a9_225ac8731db44d52951a85f287324e12~mv2.png/v1/fill/w_1267,h_713,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/7898a9_225ac8731db44d52951a85f287324e12~mv2.png" width="710" height="400">
+
+The complete list consist of the following:
+### Related to 5G Media Streaming:
+* [rt-5gms-application-function](https://github.com/5G-MAG/rt-5gms-application-function)
+* [rt-5gms-application-server](https://github.com/5G-MAG/rt-5gms-application-server)
+* [rt-5gms-media-session-handler](https://github.com/5G-MAG/rt-5gms-media-session-handler)
+* [rt-5gms-media-stream-handler](https://github.com/5G-MAG/rt-5gms-media-stream-handler)
+* [rt-5gms-application](https://github.com/5G-MAG/rt-5gms-application)
+
+#### Auxiliary:
+* [rt-5gms-common-android-library](https://github.com/5G-MAG/rt-5gms-common-android-library)
+* [rt-5gms-examples](https://github.com/5G-MAG/rt-5gms-examples)
+
+### Related to MBMS / LTE-based 5G Broadcast
+* [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
+* [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
+* [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
+* [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
+
+#### Auxiliary:
+* [rt-wui](https://github.com/5G-MAG/rt-wui)
+* [rt-gui](https://github.com/5G-MAG/rt-gui)
+* [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
+
+### Dependencies among projects
+* [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
+
+### Related to Multicast IP delivery
+* [rt-libflute](https://github.com/5G-MAG/rt-libflute)
+
+### Dependencies related to 5G-NR
+* [rt-srsRAN_Project](https://github.com/5G-MAG/rt-srsRAN_Project)
+
+### Dependencies related to LTE
+* [srsRAN](https://github.com/5G-MAG/srsRAN)
 
 ## Projects:
 * [MBMS & 5G Broadcast](MBMS-&-5G-Broadcast)
