@@ -1,6 +1,6 @@
 # Getting started with 5G MAG Reference Tools
 This wiki is as an entry point to all the repositories related to the 5G-MAG Reference Tools. It serves as an umbrella for documentation, practical guidelines and examples of applications that can be built with the software packages and also in combination with other platforms.
-
+***
 ## How to participate
 Please find all relevant information on how to contribute on our [website](https://developer.5g-mag.com) and our community [guide](https://www.5g-mag.com/community).
 
@@ -14,7 +14,7 @@ For active contributions to the Github projects please join our Slack Channel an
 * [Participate in the 5G-MAG Reference Tools development](https://www.5g-mag.com/community)
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
-
+***
 ## Use Cases, Services and Applications with the 5G-MAG Reference Tools
 ### 5G Media Streaming
 * [End to End Setup for 5G Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
@@ -24,7 +24,7 @@ For active contributions to the Github projects please join our Slack Channel an
 * [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
 * [Contanerised rt-mbms setup](https://github.com/5G-MAG/Getting-Started/wiki/5G-MAG-Reference-Tools:-Docker-Implementation-of-RT-MBMS-processes)
 * [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-Seamless-switching)
-
+***
 ## 5G-MAG Reference Tools Repositories
 The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. Information about the repositories can be found at: https://www.5g-mag.com/repositories.
 
