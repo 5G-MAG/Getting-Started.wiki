@@ -6,7 +6,7 @@
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
-## [5G Media Streaming](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/5G-Media-Streaming)
+## [5G Media Streaming](https://github.com/5G-MAG/Getting-Started/wiki/5G-Media-Streaming)
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/5G-Media-Streaming-Architecture-(5GMS):-Relevant-Specifications)
 
 ### [5GMS Application Server Repo](https://github.com/5G-MAG/rt-5gms-application-server)
@@ -24,9 +24,9 @@
 * [Developing and Contributing](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Developing-and-Contributing)
 
 ### Use cases, Services and Applications
-* [End to End Setup](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
+* [End to End Setup](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
 
-## [MBMS & 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/MBMS-&-5G-Broadcast)
+## [MBMS & 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-5G-Broadcast)
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
 
 #### [MBMS Modem Repo](https://github.com/5G-MAG/rt-mbms-modem)
@@ -41,7 +41,7 @@
 * [Service Announcement Formats](MBMS-Service-Announcement-Files)
 
 ### Use cases, Services and Applications
-* [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
-* [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
-* [Contanerised rt-mbms setup](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/5G-MAG-Reference-Tools:-Docker-Implementation-of-RT-MBMS-processes)
-* [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-Seamless-switching)
+* [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
+* [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
+* [Contanerised rt-mbms setup](https://github.com/5G-MAG/Getting-Started/wiki/5G-MAG-Reference-Tools:-Docker-Implementation-of-RT-MBMS-processes)
+* [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-Seamless-switching)
