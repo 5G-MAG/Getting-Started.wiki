@@ -82,7 +82,7 @@
 * [Sample Files](Sample-Files)
 * [Configuration Recommendations](Configuration-Quick-Start-Guide)
 * [Service Announcement Formats](MBMS-Service-Announcement-Files)
-
+***
 ## Other repos
 ### Repos with dependencies among projects
 * [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
