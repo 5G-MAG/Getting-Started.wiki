@@ -15,7 +15,7 @@ For active contributions to the Github projects please join our Slack Channel an
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
-## Use Cases, Services and Applications that can be build with the 5G-MAG Reference Tools
+## Use Cases, Services and Applications with the 5G-MAG Reference Tools
 ### 5G Media Streaming
 * [End to End Setup for 5G Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
 
