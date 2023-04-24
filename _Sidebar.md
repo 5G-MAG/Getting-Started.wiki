@@ -59,16 +59,36 @@
 ***
 ## [MBMS & LTE-based 5G Broadcast Wiki](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-5G-Broadcast)
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
+### Transmitter
+#### [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
+#### [Documentation](https://github.com/5G-MAG/rt-tx-poc#readme)
+### Transmitter for QRD and CRD
+#### [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
+#### [Documentation](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd#readme)
 ### MBMS Modem
 #### [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
+#### [Documentation](https://github.com/5G-MAG/rt-mbms-modem#readme)
 ### MBMS Middleware
-#### [https://github.com/5G-MAG/rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
+#### [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
+#### [Documentation](https://github.com/5G-MAG/rt-mbms-mw#readme)
 ### Webinterface
 #### [rt-wui](https://github.com/5G-MAG/rt-wui)
-### Libflute
-#### [rt-libflute](https://github.com/5G-MAG/rt-libflute)
+#### [Documentation](https://github.com/5G-MAG/rt-wui#readme)
+### Examples
+#### [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
+#### [Documentation](https://github.com/5G-MAG/rt-mbms-examples#readme)
 ### Setup Resources
 * [Hardware, OS & SDR Requirements](Hardware-Requirements)
 * [Sample Files](Sample-Files)
 * [Configuration Recommendations](Configuration-Quick-Start-Guide)
 * [Service Announcement Formats](MBMS-Service-Announcement-Files)
+
+## Other repos
+### Repos with dependencies among projects
+* [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
+### Repos related to Multicast IP delivery
+* [rt-libflute](https://github.com/5G-MAG/rt-libflute)
+### Repos with dependencies related to 5G-NR
+* [rt-srsRAN_Project](https://github.com/5G-MAG/rt-srsRAN_Project)
+### Repos with dependencies related to LTE
+* [srsRAN](https://github.com/5G-MAG/srsRAN)
