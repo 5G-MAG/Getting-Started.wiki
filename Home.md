@@ -12,7 +12,7 @@ For active contributions to the Github projects please join our Slack Channel an
 
 ## Information for Contributors
 * [Participate in the 5G-MAG Reference Tools development](https://www.5g-mag.com/community)
-* [How to contribute code to our GitHub](https://github.com/5G-MAG/Getting-Started/wiki/How-To-Contribute)](How-To-Contribute)
+* [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
 ## 5G-MAG Reference Tools Repositories
