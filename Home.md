@@ -7,7 +7,7 @@ Please find all relevant information on how to contribute on our [website](https
 For active contributions to the Github projects please join our Slack Channel and the mailing list:
 * [Slack](https://5g-mag.slack.com)
 * [Mailing list](https://groups.google.com/g/5g-mag-reference-tools)
-* If you run into any issues please use the Github issue tracker.
+* If you run into any issues please use the Github issue tracker of the relevant reposotories
 * If you have questions that cannot be shared publicly, reach out to us via email: [reference-tools@5g-mag.com](mailto:reference-tools@5g-mag.com)
 
 ## Information for Contributors
