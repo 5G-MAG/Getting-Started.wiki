@@ -20,7 +20,8 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 
 <img src="https://static.wixstatic.com/media/7898a9_008a3ce910aa4c20b46ee4d76e04a6e4~mv2.png/v1/fill/w_1349,h_713,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/7898a9_008a3ce910aa4c20b46ee4d76e04a6e4~mv2.png" width="900" height="475">
 
-## [5G Media Streaming](5G-Media-Streaming)
+## 3GPP 5G Media Streaming (5GMS)
+### Check the [5G Media Streaming wiki](5G-Media-Streaming) for more information
 ### Repos related to 5G Media Streaming:
 * [rt-5gms-application-function](https://github.com/5G-MAG/rt-5gms-application-function)
 * [rt-5gms-application-server](https://github.com/5G-MAG/rt-5gms-application-server)
@@ -32,7 +33,8 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 * [rt-5gms-common-android-library](https://github.com/5G-MAG/rt-5gms-common-android-library)
 * [rt-5gms-examples](https://github.com/5G-MAG/rt-5gms-examples)
 
-## [MBMS & LTE-based 5G Broadcast](MBMS-&-5G-Broadcast)
+## 3GPP MBMS & LTE-based 5G Broadcast
+### Check the [MBMS & LTE-based 5G Broadcast wiki](MBMS-&-5G-Broadcast) for more information
 ### Repos related to MBMS & LTE-based 5G Broadcast:
 * [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
 * [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
