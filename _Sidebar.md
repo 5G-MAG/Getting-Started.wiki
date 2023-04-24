@@ -2,7 +2,7 @@
 * [Introduction](Home)
 
 ## Information for Contributors
-* [Participating in the 5G-MAG Reference Tools development](https://www.5g-mag.com/community)
+* [Participate in the 5G-MAG Reference Tools development](https://www.5g-mag.com/community)
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
