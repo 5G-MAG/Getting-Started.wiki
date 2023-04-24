@@ -11,7 +11,8 @@ For active contributions to the Github projects please join our Slack Channel an
 * If you have questions that cannot be shared publicly, reach out to us via email: [reference-tools@5g-mag.com](mailto:reference-tools@5g-mag.com)
 
 ## Information for Contributors
-* [How to contribute](How-To-Contribute)
+* [Participate in the 5G-MAG Reference Tools development](https://www.5g-mag.com/community)
+* [How to contribute code to our GitHub](https://github.com/5G-MAG/Getting-Started/wiki/How-To-Contribute)](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
 ## 5G-MAG Reference Tools Repositories
