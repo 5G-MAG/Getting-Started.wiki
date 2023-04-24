@@ -10,7 +10,7 @@
 ***
 ## Use cases, Services and Applications
 ### 5G Media Streaming
-* [End to End Setup](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
+* [End to End Setup for 5G Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
 ### MBMS & LTE-based 5G Broadcast
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
 * [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
