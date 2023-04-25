@@ -19,36 +19,10 @@ Next, we need to install the **5GMSd Application Server (AS)**. The AS provides 
 The detailed installation guide for the AS can be found in the corresponding [Github repository](https://github.com/5G-MAG/rt-5gms-application-server).
 
 ### 3. Running the Application Server
-To access the AS from our Android Application we need to change the default IP address that the AS is listening on. 
 
-#### Configuration
-
-Change `m3_listen` to the IP address of your machine
-
+Now start the AS 
 ````
-[DEFAULT]
-log_dir = /tmp/rt-5gms-as/logs
-run_dir = /tmp/rt-5gms-as
-
-### 5GMS Application Server specific configurations
-[5gms_as]
-log_level = info
-cache_dir = /tmp/rt-5gms-as/cache
-certificates_cache = /tmp/rt-5gms-as/certificates
-http_port = 80
-https_port = 443
-m3_listen = 192.168.178.55
-m3_port = 7777
-m4d_path_prefix = /m4d/provisioning-session-{provisioningSessionId}/
-
-### 5GMS Application Server nginx specific configuration
-[5gms_as.nginx]
-root_temp = /tmp/rt-5gms-as
-````
-
-Now start the AS using the new config
-````
-sudo 5gms-application-server -c application-server.conf
+sudo 5gms-application-server 
 ````
 
 For additional options, refer to the [Wiki documentation](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#running-the-example-without-building).
@@ -69,14 +43,6 @@ msaf:
       - port: 7778
 ```` 
 
-We also need to replace the `canonicalHostname` of the `applicationServers` with the IP address of our machine, e.g.
-
-````
-msaf:
-    applicationServers:
-      - canonicalHostname: 192.168.178.55
-```` 
-
 
 #### Starting the AF
 
@@ -86,29 +52,92 @@ As we installed the AF as a local user we start it with the following command:
 ````
 #### Creating a content hosting configuration
 
-There is a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). We are following the [Testing Guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface) to [create a provisioning session via M1](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface#create-provisioning-sessions).
+There is a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). We are following the [Testing Guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface) to [create a provisioning session via M1](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface-on-v1.3.0).
 
-Create a single Provisioning Session with Content Hosting Configuration
+First we create a new `json` file including our content hosting configuration.
+
+Create a copy of the example file located in `~/rt-5gms-application-function/install/ContentHostingConfiguration_Big-Buck-Bunny_pull-ingest.json` and name it `ContentHostingConfiguration_Big-Buck-Bunny_pull-ingest_custom.json`
+
+Open your copy and add an additional item `domainNameAlias` that points to the IP of your machine running the Application Server. This enables us to access the manifest and the media segments from our Android device later. Your `json` file should look like this:
+
+````json
+{
+	"name": "AMP Demo Stream: Big Buck Bunny",
+	"ingestConfiguration": {
+		"pull": true,
+		"protocol": "urn:3gpp:5gms:content-protocol:http-pull-ingest",
+		"baseURL": "http://amssamples.streaming.mediaservices.windows.net/622b189f-ec39-43f2-93a2-201ac4e31ce1/BigBuckBunny.ism/"
+	},
+	"distributionConfigurations": [
+		{
+			"entryPoint": {
+				"relativePath": "manifest(format=mpd-time-csf)",
+				"contentType": "application/dash+xml",
+				"profiles": ["urn:mpeg:dash:profile:isoff-live:2011"]
+			},
+			"domainNameAlias": "10.147.67.139"
+		},
+		{
+                        "entryPoint": {
+                                "relativePath": "manifest(format=m3u8-aapl-v3)",
+                                "contentType": "application/vnd.apple.mpegurl"
+                        },
+                        "domainNameAlias": "10.147.67.139"
+		}
+	]
+}
 ````
-~/rt-5gms-application-function/install/bin/m1-session new-stream -e MyAppId -a MyASPId -n 'Big Buck Bunny' 'https://ftp.itec.aau.at/datasets/DASHDataset2014/BigBuckBunny/4sec/' 'BigBuckBunny_4s_onDemand_2014_05_09.mpd'
+
+
+
+Create a single Provisioning Session 
+````
+~/rt-5gms-application-function/install/bin/m1-session new-stream -e MyAppId -a MyASPId
 ````
 
 When everything worked as expected you should see a similar output when calling `~/rt-5gms-application-function/install/bin/m1-session list -v`:
 
 ````
-a0b5a258-d5da-41ed-b62f-cdd2806778b0:
+475b5a60-e348-41ed-8eb5-fb69fa129c6e:
   Certificates:
   ContentHostingConfiguration:
-    Name: Big Buck Bunny
-    Entry Point Path: BigBuckBunny_4s_onDemand_2014_05_09.mpd
-    Ingest:
-        Type: urn:3gpp:5gms:content-protocol:http-pull-ingest
-        URL: https://ftp.itec.aau.at/datasets/DASHDataset2014/BigBuckBunny/4sec/
-    Distributions:
-      - URL: http://localhost/m4d/provisioning-session-a0b5a258-d5da-41ed-b62f-cdd2806778b0/
-        Canonical Domain Name: localhost
+    Not defined
+````
+
+Now we add our `ContentHostingConfiguration` JSON file using our `provisioningSessionId`
 
 ````
+~/rt-5gms-application-function/install/bin/m1-session set-stream -p 475b5a60-e348-41ed-8eb5-fb69fa129c6e ~/5gmag/rt-5gms-application-function/examples/ContentHostingConfiguration_Big-Buck-Bunny_pull-ingest_custom.json
+```` 
+
+Calling `~/rt-5gms-application-function/install/bin/m1-session list -v` again the output should look like this:
+
+````json
+475b5a60-e348-41ed-8eb5-fb69fa129c6e:
+  Certificates:
+  ContentHostingConfiguration:
+    Name: AMP Demo Stream: Big Buck Bunny
+    Ingest:
+      Type: urn:3gpp:5gms:content-protocol:http-pull-ingest
+      Pull Ingest?: True
+      URL: http://amssamples.streaming.mediaservices.windows.net/622b189f-ec39-43f2-93a2-201ac4e31ce1/BigBuckBunny.ism/
+    Distributions:
+    - URL: http://10.147.67.139/m4d/provisioning-session-475b5a60-e348-41ed-8eb5-fb69fa129c6e/
+      Canonical Domain Name: localhost
+      Domain Name Alias: 10.147.67.139
+      Entry point:
+        Relative Path: manifest(format=mpd-time-csf)
+        Content Type: application/dash+xml
+        Profiles:
+        - urn:mpeg:dash:profile:isoff-live:2011
+    - URL: http://10.147.67.139/m4d/provisioning-session-475b5a60-e348-41ed-8eb5-fb69fa129c6e/
+      Canonical Domain Name: localhost
+      Domain Name Alias: 10.147.67.139
+      Entry point:
+        Relative Path: manifest(format=m3u8-aapl-v3)
+        Content Type: application/vnd.apple.mpegurl
+````
+
 #### Creating a server certificate
 
 Optionally you can now also [create server certificate](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface#server-certificates). For plain `http` based playback we can omit this step.
