@@ -92,7 +92,7 @@ Open your copy and add an additional item `domainNameAlias` that points to the I
 
 Create a single Provisioning Session 
 ````
-~/rt-5gms-application-function/install/bin/m1-session new-stream -e MyAppId -a MyASPId
+~/rt-5gms-application-function/install/bin/m1-session new-provisioning-session -e MyAppId -a MyASPId
 ````
 
 When everything worked as expected you should see a similar output when calling `~/rt-5gms-application-function/install/bin/m1-session list -v`:
