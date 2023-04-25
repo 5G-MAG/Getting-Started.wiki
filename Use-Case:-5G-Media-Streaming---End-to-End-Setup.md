@@ -112,7 +112,7 @@ Now we add our `ContentHostingConfiguration` JSON file using our `provisioningSe
 
 Calling `~/rt-5gms-application-function/install/bin/m1-session list -v` again the output should look like this:
 
-````json
+````
 475b5a60-e348-41ed-8eb5-fb69fa129c6e:
   Certificates:
   ContentHostingConfiguration:
