@@ -262,6 +262,7 @@ The installation guide for the 5GMS Aware Application can be found in the [Readm
 ## 5. Running the application
 Now that we have performed all the required setup and configuration, we can finally start our client-side applications. Unlock your Android phone and start the `MediaSessionHandler` if it is not already running. Afterwards start the `5GMS Aware Application`. Select an `M8` entry from the dropdown and then select one of the available stream URLs. Next, click on _Start Playback_. The output should look like this:
 
+<img width="757" alt="Bildschirm­foto 2023-04-26 um 09 43 13" src="https://user-images.githubusercontent.com/2427039/234528696-0411099a-2cf1-4397-b1d9-2b84760bdde3.png">
 
-<img width="403" alt="Bildschirm­foto 2023-04-11 um 15 28 45" src="https://user-images.githubusercontent.com/2427039/231178662-1ddcb7cb-36df-4b77-ba54-49f41cc869cb.png">
+
 
