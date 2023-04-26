@@ -196,6 +196,13 @@ For development purposes, it can be useful to mock the functionality of the AF a
 ### 1. Configure the webserver
 Open `/express-mock-af/routes/m8.js` and adjust the `m5BaseUrl` to point to your machine.
 
+Install the dependencies:
+
+````
+cd express-mock-af
+npm install
+````
+
 ### 2. Starting the webserver
 
 Navigate to the root folder of the server and start it:
