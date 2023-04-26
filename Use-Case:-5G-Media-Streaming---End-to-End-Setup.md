@@ -16,9 +16,9 @@ This guide requires the following versions:
 | Common Android Library  | `1.0.0`  |
 
 # Server-side setup
-In some cases, you might want to work with a reduced setup to develop new functionality on the client-side. For that reason, the server-side setup guide is divided into two sections the [Option 1: Common server-side setup](#option-1:-Common-server-side-setup) and the _Development server-side setup_.
+In some cases, you might want to work with a reduced setup to develop new functionality on the client-side. For that reason, the server-side setup guide is divided into two sections the [Option 1: Common server-side setup](#option-1-common-server-side-setup) and [Option 2: Server-side development setup](#option-2-server-side-development-setup).
 
-## Option 1: Common server side setup
+## Option 1: Common server-side setup
 
 ### 1. Installing the Application Function
 The first component that we need to install is the **5GMSd Application Function (AF)**. The AF is a network function that forms part of the 5G Media Streaming framework as defined in TS 26.501. AF is a logical function which embodies control plane aspects such as provisioning, configuration, and reporting, among others. Such functions can be provisioned by the 5GMSd Application Provider using a RESTful HTTP-based API (M1d). Another RESTful HTTP-based configuration and reporting API (M5d) is exposed to 5GMS Clients.
