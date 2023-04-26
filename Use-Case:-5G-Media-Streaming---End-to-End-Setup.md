@@ -3,6 +3,18 @@ This guide describes how to setup and configure the 5G-MAG Reference Tools - 5G 
 
 <img width="934" alt="Bildschirm­foto 2023-04-06 um 09 35 46" src="https://user-images.githubusercontent.com/2427039/230307155-c0f71870-a806-4229-966a-41a8f2f838f8.png">
 
+# Versions
+This guide requires the following versions:
+
+| Component  | Minimum Version |
+| ------------- | ------------- |
+| Application Function | `1.3.0`  |
+| Application Server  | `1.2.0`  |
+| 5GMSd Aware Application  | `1.0.0`  |
+| Media Session Handler  | `1.0.0`  |
+| Media Stream Handler  | `1.0.0`  |
+| Common Android Library  | `1.0.0`  |
+
 # Server-side setup
 In some cases, you might want to work with a reduced setup to develop new functionality on the client-side. For that reason, the server-side setup guide is divided into two sections the _Common server-side setup_ and the _Development server-side setup_.
 
@@ -52,97 +64,83 @@ As we installed the AF as a local user we start it with the following command:
 ````
 #### Creating a content hosting configuration
 
-There is a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). We are following the [Testing Guide](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface) to [create a provisioning session via M1](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface-on-v1.3.0).
+There is a guide on how to test the AS with the AF in the [AS Wiki](https://github.com/5G-MAG/rt-5gms-application-server/blob/main/docs/README.md#testing-with-the-application-function). We are following a slightly different approach as we use the `msaf-configuration` tool that ships with version `1.3.0` of the Application Function. The `msaf-configuration` tool creates a `provisioningSession` and a `contentHostingConfiguration` and from that also the required `M8` information that we need on the client-side.
 
-First we create a new `json` file including our content hosting configuration.
+First we create a configuration file to be used by the `msaf-configuration` tool:
 
-Create a copy of the example file located in `~/rt-5gms-application-function/install/ContentHostingConfiguration_Big-Buck-Bunny_pull-ingest.json` and name it `ContentHostingConfiguration_Big-Buck-Bunny_pull-ingest_custom.json`
+````
+[af-sync]
+m5_authority = <YOUR_MACHINE_IP_HERE>:<M5_PORT_HERE>
+#docroot = /var/cache/rt-5gms/as/docroots
+#default_docroot = /usr/share/nginx/html
+````
 
-Open your copy and add an additional item `domainNameAlias` that points to the IP of your machine running the Application Server. This enables us to access the manifest and the media segments from our Android device later. Your `json` file should look like this:
+Replace `<YOUR_MACHINE_IP_HERE>` with the IP address of your machine and `<M5_PORT_HERE>` with the port that the `M5` interface is running on. For instance:
+
+```` 
+[af-sync]
+m5_authority = 192.168.178.55:7778
+#docroot = /var/cache/rt-5gms/as/docroots
+#default_docroot = /usr/share/nginx/html
+````
+
+Place this file in `/etc/rt-5gms/af-sync.conf`
+
+Now we define a JSON file with the streams:
 
 ````json
 {
-	"name": "AMP Demo Stream: Big Buck Bunny",
-	"ingestConfiguration": {
-		"pull": true,
-		"protocol": "urn:3gpp:5gms:content-protocol:http-pull-ingest",
-		"baseURL": "http://amssamples.streaming.mediaservices.windows.net/622b189f-ec39-43f2-93a2-201ac4e31ce1/BigBuckBunny.ism/"
-	},
-	"distributionConfigurations": [
-		{
-			"entryPoint": {
-				"relativePath": "manifest(format=mpd-time-csf)",
-				"contentType": "application/dash+xml",
-				"profiles": ["urn:mpeg:dash:profile:isoff-live:2011"]
-			},
-			"domainNameAlias": "10.147.67.139"
-		},
-		{
-                        "entryPoint": {
-                                "relativePath": "manifest(format=m3u8-aapl-v3)",
-                                "contentType": "application/vnd.apple.mpegurl"
-                        },
-                        "domainNameAlias": "10.147.67.139"
-		}
-	]
+    "aspId": "5GMAG",
+    "appId": "5G-MAG_Reference_Tools",
+    "streams": {
+        "vod": {
+            "name": "AMP Demo Streams",
+            "ingestURL": "http://amssamples.streaming.mediaservices.windows.net/",
+            "distributionConfigurations": [
+                    {"domainNameAlias": "<YOUR_MACHINE_IP_HERE>"}
+            ]
+        }
+    },
+    "vodMedia": [
+        {
+            "name": "VoD: Llama Drama",
+            "stream": "vod",
+            "entryPoints": [
+                {
+                    "relativePath": "634cd01c-6822-4630-8444-8dd6279f94c6/CaminandesLlamaDrama4K.ism/manifest(format=mpd-time-csf)",
+                    "contentType": "application/dash+xml",
+                    "profiles": ["urn:mpeg:dash:profile:isoff-live:2011"]
+                },
+                {
+                    "relativePath": "634cd01c-6822-4630-8444-8dd6279f94c6/CaminandesLlamaDrama4K.ism/manifest(format=m3u8-aapl-v3)",
+                    "contentType": "application/vnd.apple.mpegurl"
+                }
+            ]
+        }
+    ]
 }
 ````
 
+Again replace `<YOUR_MACHINE_IP_HERE>` with the IP address of your machine.
 
-
-Create a single Provisioning Session 
-````
-~/rt-5gms-application-function/install/bin/m1-session new-provisioning-session -e MyAppId -a MyASPId
-````
-
-When everything worked as expected you should see a similar output when calling `~/rt-5gms-application-function/install/bin/m1-session list -v`:
+Now execute the `msaf-configuration` tool:
 
 ````
-475b5a60-e348-41ed-8eb5-fb69fa129c6e:
-  Certificates:
-  ContentHostingConfiguration:
-    Not defined
+~/rt-5gms-application-function/install/bin/msaf-configuration`
 ````
 
-Now we add our `ContentHostingConfiguration` JSON file using our `provisioningSessionId`
-
+You should see a message like this:
 ````
-~/rt-5gms-application-function/install/bin/m1-session set-stream -p 475b5a60-e348-41ed-8eb5-fb69fa129c6e ~/5gmag/rt-5gms-application-function/examples/ContentHostingConfiguration_Big-Buck-Bunny_pull-ingest_custom.json
-```` 
-
-Calling `~/rt-5gms-application-function/install/bin/m1-session list -v` again the output should look like this:
-
-````
-475b5a60-e348-41ed-8eb5-fb69fa129c6e:
-  Certificates:
-  ContentHostingConfiguration:
-    Name: AMP Demo Stream: Big Buck Bunny
-    Ingest:
-      Type: urn:3gpp:5gms:content-protocol:http-pull-ingest
-      Pull Ingest?: True
-      URL: http://amssamples.streaming.mediaservices.windows.net/622b189f-ec39-43f2-93a2-201ac4e31ce1/BigBuckBunny.ism/
-    Distributions:
-    - URL: http://10.147.67.139/m4d/provisioning-session-475b5a60-e348-41ed-8eb5-fb69fa129c6e/
-      Canonical Domain Name: localhost
-      Domain Name Alias: 10.147.67.139
-      Entry point:
-        Relative Path: manifest(format=mpd-time-csf)
-        Content Type: application/dash+xml
-        Profiles:
-        - urn:mpeg:dash:profile:isoff-live:2011
-    - URL: http://10.147.67.139/m4d/provisioning-session-475b5a60-e348-41ed-8eb5-fb69fa129c6e/
-      Canonical Domain Name: localhost
-      Domain Name Alias: 10.147.67.139
-      Entry point:
-        Relative Path: manifest(format=m3u8-aapl-v3)
-        Content Type: application/vnd.apple.mpegurl
+INFO:__main__:Publishing M8 info to: /usr/share/nginx/html, /var/cache/rt-5gms/as/docroots/192.168.178.55
 ````
 
-#### Creating a server certificate
+You can check the response of the `m8` request by opening `http://localhost/m8.json` in your browser.  In our Android application we will use this endpoint later to derive the required information to populate our stream selection drowdown and to query the Application Function via `M5`. 
+
+#### Optional: Creating a server certificate
 
 Optionally you can now also [create server certificate](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface#server-certificates). For plain `http` based playback we can omit this step.
 
-#### Checking the M5 interface
+#### Optional: Checking the M5 interface
 The complete documentation on how to test the M5 interface for AF versions 1.2.0 and above can be found [here](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M5-Interface-on-v1.2.0)
 
 What we will need on the client side later is the `ServiceAccessInformation`. This will be requested via `M5d` by our MediaSessionHandler. Since retrieving this information is done via a simple HTTP GET request, we can access the information directly in the browser. For that reason, call the following URL and replace `{provisioningSessionId}` with the corresponding value. For instance,
@@ -165,39 +163,6 @@ The output should look like the following:
 }
 ````
 
-### 4. Creating the required M8 information
-In our client-side application we need some data to be provided via the `M8` interface. The concrete structure of this data is up to the application provider, in 5G-MAG we agreed on the following basic format:
-
-````
-{
-  "m5BaseUrl": "http://someurl/3gpp-m5/v2/",
-  "serviceList": []
-}
-```` 
-
-We need to specify the `m5BaseUrl` and a list of services that corresponds to Service Access Information. Note: We could also omit the `locator` field as the URL to the `.mpd` file is also part of our `ServiceAccessInformation` and can be uniquely identified by its `provisioningSessionId`. However, in practice it is possible that the same `provisioningSessionId` maps to different `entryPoints` and also different `locator` attribute. 
-
-In our case, the M8 information looks the following. Make sure to edit the content below and replace `m5BaseUrl` and `provisioningSessionId` as well as the `locator` attribute with the values from your `ServiceAccessInformation`. Then save the file as we will need it later when configuring the application on the client side.
-
-````
-{
-  "m5BaseUrl": "http://192.168.178.55:7778/3gpp-m5/v2/",
-  "serviceList": [
-    {
-      "provisioningSessionId": "a0b5a258-d5da-41ed-b62f-cdd2806778b0",
-      "name": "Big Buck Bunny",
-      "entryPoints": [
-        {
-          "locator": "http://192.168.178.55/m4d/provisioning-session-a0b5a258-d5da-41ed-b62f-cdd2806778b0/BigBuckBunny_4s_onDemand_2014_05_09.mpd",
-          "contentType": "application/dash+xml",
-          "profiles": []
-        }
-      ]
-    }
-  ]
-}
-````
-
 ## Option 2: Server-side development setup
 For development purposes, it can be useful to mock the functionality of the AF and the AS. For that reason, 5G-MAG provides a [simple static webserver](https://github.com/5G-MAG/rt-5gms-examples/tree/main/express-mock-af). The server basically contains two endpoints to query `M8` information and the corresponding `ServiceAccessInformation`. The assets that are linked on the webserver are pointing to third-party CDNs. However, it would also be possible to add media content to the webserver in the `public` folder and thereby simulate a local Application Server.
 
@@ -205,7 +170,6 @@ For development purposes, it can be useful to mock the functionality of the AF a
 Open `/express-mock-af/routes/m8.js` and adjust the `m5BaseUrl` to point to your machine.
 
 ### 2. Starting the webserver
-
 
 Navigate to the root folder of the server and start it:
 
@@ -249,38 +213,27 @@ The 5GMS Aware Application supports `m8` input via REST endpoints or local files
 </properties>
 ```` 
 
-For our local AS and AF setup we first need to add a new local configuration file. In the `app/src/main/assets/m8` folder add a new `.json` file named `config_local_af.json`. Copy/paste the content that we created during the server-side setup into the file. For the common setup the content looked like this:
-
-````
-{
-  "m5BaseUrl": "http://192.168.178.55:7778/3gpp-m5/v2/",
-  "serviceList": [
-    {
-      "provisioningSessionId": "a0b5a258-d5da-41ed-b62f-cdd2806778b0",
-      "name": "Big Buck Bunny",
-      "entryPoints": [
-        {
-          "locator": "http://192.168.178.55/m4d/provisioning-session-a0b5a258-d5da-41ed-b62f-cdd2806778b0/BigBuckBunny_4s_onDemand_2014_05_09.mpd",
-          "contentType": "application/dash+xml",
-          "profiles": []
-        }
-      ]
-    }
-  ]
-}
-````
-
-Finally add a new entry to the `app/src/main/assets/config.properties.xml` file. For the common server-side setup the file should look like this afterwards:
+For our local AS and AF setup we only need to extend this list with the `M8` endpoint we created previously:
 
 ````
 <!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
 <properties>
     <entry key="m8LocalAfAndAs">m8/config_local_af.json</entry>
-    <entry key="m85GMAGHost">https://rt.5g-mag.com/</entry>
+    <entry key="m85LocalHost">http://<YOUR_MACHINE_IP_HERE>/</entry>
 </properties>
 ````
 
-### 4.a Development Configuration 
+Replace `<YOUR_MACHINE_IP_HERE>` with the IP of the machine that is running the AF and the AS, for instance:
+````
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <entry key="m8LocalAfAndAs">m8/config_local_af.json</entry>
+    <entry key="m85LocalHost">http://192.168.178.55/</entry>
+</properties>
+````
+
+
+### 4.a Alternative: Development Configuration 
 If you are using the development web server instead of the common AF and AS installation, simply open `app/src/main/assets/config.properties.xml` and uncomment the following two lines. These two local `.json` files correspond to the default configuration on the static webserver.
 
 ````
@@ -298,7 +251,7 @@ As an alternative, you can also use the `M8` endpoint of the development web ser
 ````
 <!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
 <properties>
-   <entry key="m8LocalDummyHost">http://10.147.67.179:3003/m8/</entry>
+   <entry key="m8LocalDummyHost">http://192.168.178.55:3003/m8/</entry>
 </properties>
 ````
 
