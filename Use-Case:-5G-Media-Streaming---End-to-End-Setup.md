@@ -126,7 +126,7 @@ Again, replace `<YOUR_MACHINE_IP_HERE>` with the IP address of your machine.
 Now execute the `msaf-configuration` tool:
 
 ````
-~/rt-5gms-application-function/install/bin/msaf-configuration`
+~/rt-5gms-application-function/install/bin/msaf-configuration
 ````
 
 You should see a message like this:
@@ -134,11 +134,38 @@ You should see a message like this:
 INFO:__main__:Publishing M8 info to: /usr/share/nginx/html, /var/cache/rt-5gms/as/docroots/192.168.178.55
 ````
 
-You can check the response of the `m8` request by opening `http://localhost/m8.json` in your browser.  In our Android application we will use this endpoint later to derive the required information to populate our stream selection drowdown and to query the Application Function via `M5`. 
+You can check the response of the `m8` request by opening `http://localhost/m8.json` in your browser. It should look like this:
+
+````
+{
+  "m5BaseUrl": "http://192.168.178.55:7778/3gpp-m5/v2/",
+  "serviceList": [
+    {
+      "provisioningSessionId": "872a0eb2-e40a-41ed-bf2a-03b8343221a7",
+      "name": "VoD: Llama Drama",
+      "entryPoints": [
+        {
+          "locator": "http://192.168.178.55/m4d/provisioning-session-872a0eb2-e40a-41ed-bf2a-03b8343221a7/634cd01c-6822-4630-8444-8dd6279f94c6/CaminandesLlamaDrama4K.ism/manifest(format=mpd-time-csf)",
+          "contentType": "application/dash+xml",
+          "profiles": [
+            "urn:mpeg:dash:profile:isoff-live:2011"
+          ]
+        },
+        {
+          "locator": "http://192.168.178.55/m4d/provisioning-session-872a0eb2-e40a-41ed-bf2a-03b8343221a7/634cd01c-6822-4630-8444-8dd6279f94c6/CaminandesLlamaDrama4K.ism/manifest(format=m3u8-aapl-v3)",
+          "contentType": "application/vnd.apple.mpegurl"
+        }
+      ]
+    }
+  ]
+}
+````
+
+In our Android application we will use this endpoint later to derive the required information to populate our stream selection drowdown and to query the Application Function via `M5`. 
 
 #### Optional: Creating a server certificate
 
-Optionally you can now also [create server certificate](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface#server-certificates). For plain `http` based playback we can omit this step.
+Optionally, you can now also [create server certificate](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M1-Interface#server-certificates). For plain `http` based playback we can omit this step.
 
 #### Optional: Checking the M5 interface
 The complete documentation on how to test the M5 interface for AF versions 1.2.0 and above can be found [here](https://github.com/5G-MAG/rt-5gms-application-function/wiki/Testing-the-M5-Interface-on-v1.2.0)
