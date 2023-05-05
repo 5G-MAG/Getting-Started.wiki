@@ -126,7 +126,7 @@ Again, replace `<YOUR_MACHINE_IP_HERE>` with the IP address of your machine.
 Now execute the `msaf-configuration` tool:
 
 ````
-~/rt-5gms-application-function/install/bin/msaf-configuration
+sudo ~/rt-5gms-application-function/install/bin/msaf-configuration
 ````
 
 You should see a message like this:
