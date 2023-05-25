@@ -22,14 +22,15 @@
 * [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-Seamless-switching)
 
 ***
+## Repositories
 
-## 5G Downlink Media Streaming
+### 5G Downlink Media Streaming
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
 * [Wiki](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
 
 ***
 
-## MBMS & LTE-based 5G Broadcast 
+### MBMS & LTE-based 5G Broadcast 
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
 * [Wiki](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
 
@@ -59,7 +60,7 @@
 
 ***
 
-## Other repos
+### Other repositories
 ### Repos with dependencies among projects
 * [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
 ### Repos related to Multicast IP delivery
