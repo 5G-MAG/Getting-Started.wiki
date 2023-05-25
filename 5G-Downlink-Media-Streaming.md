@@ -42,3 +42,6 @@
 ### 5GMSd Examples: [rt-5gms-examples](https://github.com/5G-MAG/rt-5gms-examples)
 * [Documentation](https://github.com/5G-MAG/rt-5gms-examples#readme)
 * [Releases](https://github.com/5G-MAG/rt-5gms-examples/releases)
+
+### Dependencies among projects: [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
+* [Documentation](https://github.com/5G-MAG/rt-common-shared#readme)
