@@ -32,37 +32,37 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 
 ## 3GPP 5G Downlink Media Streaming (5GMSd)
 ### Check the [5G Downlink Media Streaming wiki](5G-Downlink-Media-Streaming) for more information
-### Repos related to 5GMSd:
+### Repositories related to 5GMSd:
 * [rt-5gms-application-function](https://github.com/5G-MAG/rt-5gms-application-function)
 * [rt-5gms-application-server](https://github.com/5G-MAG/rt-5gms-application-server)
 * [rt-5gms-media-session-handler](https://github.com/5G-MAG/rt-5gms-media-session-handler)
 * [rt-5gms-media-stream-handler](https://github.com/5G-MAG/rt-5gms-media-stream-handler)
 * [rt-5gms-application](https://github.com/5G-MAG/rt-5gms-application)
 
-#### Auxiliary repos:
+#### Auxiliary repositories:
 * [rt-5gms-common-android-library](https://github.com/5G-MAG/rt-5gms-common-android-library)
 * [rt-5gms-examples](https://github.com/5G-MAG/rt-5gms-examples)
 
 ## 3GPP MBMS & LTE-based 5G Broadcast
 ### Check the [MBMS & LTE-based 5G Broadcast wiki](MBMS-&-5G-Broadcast) for more information
-### Repos related to MBMS & LTE-based 5G Broadcast:
+### Repositories related to MBMS & LTE-based 5G Broadcast:
 * [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
 * [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
 * [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
 * [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
 
-#### Auxiliary repos:
+#### Auxiliary repositories:
 * [rt-wui](https://github.com/5G-MAG/rt-wui)
 * [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
 
-## Repos with dependencies among projects
+## Repositories with dependencies among projects
 * [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
 
-## Repos related to Multicast IP delivery
+## Repositories related to Multicast IP delivery
 * [rt-libflute](https://github.com/5G-MAG/rt-libflute)
 
-## Repos with dependencies related to 5G-NR
+## Repositories with dependencies related to 5G-NR
 * [rt-srsRAN_Project](https://github.com/5G-MAG/rt-srsRAN_Project)
 
-## Repos with dependencies related to LTE
+## Repositories with dependencies related to LTE
 * [srsRAN](https://github.com/5G-MAG/srsRAN)
