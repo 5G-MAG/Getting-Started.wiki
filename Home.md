@@ -31,19 +31,10 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 <img src="https://static.wixstatic.com/media/7898a9_008a3ce910aa4c20b46ee4d76e04a6e4~mv2.png/v1/fill/w_1349,h_713,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/7898a9_008a3ce910aa4c20b46ee4d76e04a6e4~mv2.png" width="900" height="475">
 
 ## 3GPP 5G Downlink Media Streaming (5GMSd)
-* Check the [5G Downlink Media Streaming wiki](5G-Downlink-Media-Streaming) for more information
+* Check the [5G Downlink Media Streaming wiki](5G-Downlink-Media-Streaming) for more information on the relevant repositories
 
 ## 3GPP MBMS & LTE-based 5G Broadcast
-### Check the [MBMS & LTE-based 5G Broadcast wiki](MBMS-&-5G-Broadcast) for more information
-### Repositories related to MBMS & LTE-based 5G Broadcast:
-* [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
-* [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
-* [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
-* [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
-
-#### Auxiliary repositories:
-* [rt-wui](https://github.com/5G-MAG/rt-wui)
-* [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
+* Check the [MBMS & LTE-based 5G Broadcast wiki](MBMS-&-LTE-based-5G-Broadcast) for more information on the relevant repositories
 
 ## Repositories with dependencies among projects
 * [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
