@@ -1,32 +1,49 @@
 ## Introduction
-The 5G-MAG Reference Tools related to MBMS / 5G Broadcast are able to:
-* Receive 5G broadcast (5G BC) in dedicated mode, i.e. using 100 % downlink capacity (also known as EnTV/FeMBMS in 3GPP Rel.14 and LTE-based 5G Terrestrial Broadcast in 3GPP Rel.16)
-* Combine 5G BC with common (5G) (mobile) broadband, process and cache it for applications
-* Develop interactive applications and proof-of-concepts for hybrid distribution for broadcaster
-* Dynamically and seamlessly switch between broadcast and broadband content
+The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcast) are able to:
+* Receive 5G Broadcast in MBMS-dedicated cells, i.e. with 100 % MBSFN subframe allocation
+* Combine 5G Broadcast alongside unicast broadband connectivity, with local caching to serve applications
+* Implement hybrid unicast/broadcast service applications and proof-of-concepts
+* Dynamically and seamlessly switch between 5G Broadcast and unicast broadband
 
-## [Relevant Specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
+## High-Level Architecture
 
-## Related Repositories
+[FIGURE]
 
-### Repositories related to MBMS & LTE-based 5G Broadcast:
-* [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
-* [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
-* [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
-* [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
+## Relevant Specifications for MBMS & LTE-based 5G Broadcast
+* Check the list of [relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
 
-#### Auxiliary repositories:
-* [rt-wui](https://github.com/5G-MAG/rt-wui)
-* [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
+## Repositories
 
+[FIGURE]
 
-The 5G-MAG reference tools consist of four different repositories:
-* MBMS Modem: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem) - [Documentation](https://github.com/5G-MAG/rt-mbms-modem#readme)
-* MBMS Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw) - [Documentation](https://github.com/5G-MAG/rt-mbms-mw#readme)
-* Webinterface: [rt-wui](https://github.com/5G-MAG/rt-wui) - [Documentation](https://github.com/5G-MAG/rt-wui#readme)
-* FLUTE protocol: [rt-libflute](https://github.com/5G-MAG/rt-libflute) - [Documentation](https://github.com/5G-MAG/rt-libflute#readme)
+### 5G Broadcast Transmitter for MBMS-dedicated cells and basic MBMS gateway: [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
+* [Documentation](https://github.com/5G-MAG/rt-tx-poc#readme)
 
-![image](https://user-images.githubusercontent.com/87380947/223183410-ded77402-33e9-4ea6-9215-da3080644692.png)
+### 5G Broadcast Transmitter for QRD (Qualcomm Reference Design) and CRD: [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
+* [Documentation](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd#readme)
+
+### 5G Broadcast Demodulator: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
+* [Documentation](https://github.com/5G-MAG/rt-mbms-modem#readme)
+
+### 5G Broadcast Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
+* [Documentation](https://github.com/5G-MAG/rt-mbms-mwm#readme)
+
+### Dependencies among projects: [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
+* [Documentation](https://github.com/5G-MAG/rt-common-shared#readme)
+
+## Repositories related to Multicast IP delivery
+### File Delivery over Unidirectional Transport (FLUTE): [rt-libflute](https://github.com/5G-MAG/rt-libflute)
+* [Documentation](https://github.com/5G-MAG/rt-libflute#readme)
+
+## Repositories with dependencies related to LTE
+* [srsRAN](https://github.com/5G-MAG/srsRAN)
+
+## Auxiliary repositories:
+### Web User Interface: [rt-wui](https://github.com/5G-MAG/rt-wui)
+* [Documentation](https://github.com/5G-MAG/rt-wui#readme)
+
+### Examples: [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
+* [Documentation](https://github.com/5G-MAG/rt-mbms-examples#readme)
 
 ## Setup Resources
 * [Hardware, OS & SDR Requirements](Hardware-Requirements)
@@ -34,7 +51,6 @@ The 5G-MAG reference tools consist of four different repositories:
 * [Configuration Recommendations](Configuration-Quick-Start-Guide)
 * [Service Announcement Formats](MBMS-Service-Announcement-Files)
 
-## Use cases, Services and Applications
-* [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
-* [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
-* [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Use-Case:-Seamless-switching)
+## Implementation architecture
+### End to end architecture
+![image](https://user-images.githubusercontent.com/87380947/223183410-ded77402-33e9-4ea6-9215-da3080644692.png)
