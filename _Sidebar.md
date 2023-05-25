@@ -29,8 +29,10 @@
 
 ***
 
-## [MBMS & LTE-based 5G Broadcast Wiki](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-5G-Broadcast)
+## MBMS & LTE-based 5G Broadcast 
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
+* [Wiki](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
+
 ### Transmitter
 * [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
 * [Documentation](https://github.com/5G-MAG/rt-tx-poc#readme)
