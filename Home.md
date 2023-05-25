@@ -17,7 +17,7 @@ For active contributions to the GitHub projects please join our Slack Channel an
 ***
 ## Use Cases, Services and Applications with the 5G-MAG Reference Tools
 ### 5G Downlink Media Streaming (5GMSd)
-* [End to End Setup for 5G Downlink Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
+* [End to End Setup for 5G Downlink Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Downlink-Media-Streaming---End-to-End-Setup)
 
 ### MBMS & LTE-based 5G Broadcast
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
