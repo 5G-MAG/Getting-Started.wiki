@@ -45,7 +45,7 @@ The 5G-MAG Reference Tools related to 5G Downlink Media Streaming (5GMSd) are ab
 * [Releases](https://github.com/5G-MAG/rt-5gms-common-android-library/releases)
 * [Packages](https://github.com/orgs/5G-MAG/packages?repo_name=rt-5gms-common-android-library)
 
-### 5GMSd Examples: [rt-5gms-examples](https://github.com/5G-MAG/rt-5gms-examples)
+### Examples: [rt-5gms-examples](https://github.com/5G-MAG/rt-5gms-examples)
 * [Documentation](https://github.com/5G-MAG/rt-5gms-examples#readme)
 * [Releases](https://github.com/5G-MAG/rt-5gms-examples/releases)
 
