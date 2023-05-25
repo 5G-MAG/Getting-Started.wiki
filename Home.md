@@ -36,14 +36,5 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 ## 3GPP MBMS & LTE-based 5G Broadcast
 * Check the [MBMS & LTE-based 5G Broadcast wiki](MBMS-&-LTE-based-5G-Broadcast) for more information on the relevant repositories
 
-## Repositories with dependencies among projects
-* [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
-
-## Repositories related to Multicast IP delivery
-* [rt-libflute](https://github.com/5G-MAG/rt-libflute)
-
 ## Repositories with dependencies related to 5G-NR
 * [rt-srsRAN_Project](https://github.com/5G-MAG/rt-srsRAN_Project)
-
-## Repositories with dependencies related to LTE
-* [srsRAN](https://github.com/5G-MAG/srsRAN)
