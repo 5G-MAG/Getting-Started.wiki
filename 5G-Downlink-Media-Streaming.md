@@ -1,12 +1,12 @@
 ## Introduction
-The 5G-MAG Reference Tools related to 5G Downlink Media Streaming are able to:
+The 5G-MAG Reference Tools related to 5G Downlink Media Streaming (5GMSd) are able to:
 * TBC
 
 ## High-Level Architecture
 
 [FIGURE]
 
-## Relevant Specifications for 5G Downlink Media Streaming 
+## Relevant Specifications for 5G Downlink Media Streaming (5GMSd)
 * Check the list of [relevant specifications](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
 
 ## Related Repositories
