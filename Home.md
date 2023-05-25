@@ -1,4 +1,4 @@
-# Getting started with 5G MAG Reference Tools
+# Getting started with 5G-MAG Reference Tools
 This wiki is as an entry point to all the repositories related to the 5G-MAG Reference Tools. It serves as an umbrella for documentation, practical guidelines and examples of applications that can be built with the software packages and also in combination with other platforms.
 ***
 ## How to participate
@@ -16,8 +16,8 @@ For active contributions to the Github projects please join our Slack Channel an
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 ***
 ## Use Cases, Services and Applications with the 5G-MAG Reference Tools
-### 5G Media Streaming
-* [End to End Setup for 5G Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
+### 5G Downlink Media Streaming (5GMSd)
+* [End to End Setup for 5G Downlink Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Media-Streaming---End-to-End-Setup)
 
 ### MBMS & LTE-based 5G Broadcast
 * [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
