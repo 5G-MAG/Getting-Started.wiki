@@ -32,16 +32,6 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 
 ## 3GPP 5G Downlink Media Streaming (5GMSd)
 ### Check the [5G Downlink Media Streaming wiki](5G-Downlink-Media-Streaming) for more information
-### Repositories related to 5GMSd:
-* [rt-5gms-application-function](https://github.com/5G-MAG/rt-5gms-application-function)
-* [rt-5gms-application-server](https://github.com/5G-MAG/rt-5gms-application-server)
-* [rt-5gms-media-session-handler](https://github.com/5G-MAG/rt-5gms-media-session-handler)
-* [rt-5gms-media-stream-handler](https://github.com/5G-MAG/rt-5gms-media-stream-handler)
-* [rt-5gms-application](https://github.com/5G-MAG/rt-5gms-application)
-
-#### Auxiliary repositories:
-* [rt-5gms-common-android-library](https://github.com/5G-MAG/rt-5gms-common-android-library)
-* [rt-5gms-examples](https://github.com/5G-MAG/rt-5gms-examples)
 
 ## 3GPP MBMS & LTE-based 5G Broadcast
 ### Check the [MBMS & LTE-based 5G Broadcast wiki](MBMS-&-5G-Broadcast) for more information
