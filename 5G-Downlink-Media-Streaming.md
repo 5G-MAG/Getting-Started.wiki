@@ -1,7 +1,14 @@
+## High-Level Architecture
+
+[FIGURE]
+
 ## Relevant Specifications for 5G Downlink Media Streaming 
 * Check the list of [relevant specifications](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
 
 ## Related Repositories
+
+[FIGURE]
+
 ### 5GMSd Application Function: [rt-5gms-application-function](https://github.com/5G-MAG/rt-5gms-application-function)
 * [Documentation](https://github.com/5G-MAG/rt-5gms-application-function#readme)
 * [Wiki](https://github.com/5G-MAG/rt-5gms-application-function/wiki)
