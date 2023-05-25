@@ -8,6 +8,18 @@ The 5G-MAG Reference Tools related to MBMS / 5G Broadcast are able to:
 ## [Relevant Specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
 
 ## Related Repositories
+
+### Repositories related to MBMS & LTE-based 5G Broadcast:
+* [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
+* [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
+* [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
+* [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
+
+#### Auxiliary repositories:
+* [rt-wui](https://github.com/5G-MAG/rt-wui)
+* [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
+
+
 The 5G-MAG reference tools consist of four different repositories:
 * MBMS Modem: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem) - [Documentation](https://github.com/5G-MAG/rt-mbms-modem#readme)
 * MBMS Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw) - [Documentation](https://github.com/5G-MAG/rt-mbms-mw#readme)
