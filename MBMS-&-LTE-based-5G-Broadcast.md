@@ -19,33 +19,33 @@ The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcas
 [FIGURE]
 
 ### 5G Broadcast Transmitter for MBMS-dedicated cells and basic MBMS gateway: [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
-* [Documentation](https://github.com/5G-MAG/rt-tx-poc#readme)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-tx-poc#readme)
 
 ### 5G Broadcast Transmitter for QRD (Qualcomm Reference Design) and CRD: [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
-* [Documentation](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd#readme)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd#readme)
 
 ### MBMS Modem: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
-* [Documentation](https://github.com/5G-MAG/rt-mbms-modem#readme)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-modem#readme)
 
 ### MBMS Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
-* [Documentation](https://github.com/5G-MAG/rt-mbms-mwm#readme)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-mwm#readme)
 
 ### Tools common to various projects: [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
-* [Documentation](https://github.com/5G-MAG/rt-common-shared#readme)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-common-shared#readme)
 
 ## Repositories related to Multicast IP delivery
 ### File Delivery over Unidirectional Transport (FLUTE): [rt-libflute](https://github.com/5G-MAG/rt-libflute)
-* [Documentation](https://github.com/5G-MAG/rt-libflute#readme)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-libflute#readme)
 
 ## Repositories with dependencies related to LTE
 * [srsRAN](https://github.com/5G-MAG/srsRAN)
 
 ## Auxiliary repositories:
 ### MBMS Web User Interface: [rt-wui](https://github.com/5G-MAG/rt-wui)
-* [Documentation](https://github.com/5G-MAG/rt-wui#readme)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-wui#readme)
 
 ### MBMS Examples: [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
-* [Documentation](https://github.com/5G-MAG/rt-mbms-examples#readme)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-examples#readme)
 
 ## Implementation architecture
 ### End to end architecture
