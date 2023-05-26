@@ -47,12 +47,6 @@ The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcas
 ### MBMS Examples: [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
 * [Documentation](https://github.com/5G-MAG/rt-mbms-examples#readme)
 
-## Setup Resources
-* [Hardware, OS & SDR Requirements](Hardware-Requirements)
-* [Sample Files](Sample-Files)
-* [Configuration Recommendations](Configuration-Quick-Start-Guide)
-* [Service Announcement Formats](https://github.com/5G-MAG/rt-common-shared/wiki/MBMS-Service-Announcement-Files)
-
 ## Implementation architecture
 ### End to end architecture
 ![image](https://user-images.githubusercontent.com/87380947/223183410-ded77402-33e9-4ea6-9215-da3080644692.png)
