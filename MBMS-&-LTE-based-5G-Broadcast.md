@@ -1,4 +1,6 @@
 ## Introduction
+Information about LTE-based 5G Broadcast can be found at www.5g-mag.com/5gbroadcast
+
 The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcast) are able to:
 * Receive 5G Broadcast in MBMS-dedicated cells, i.e. with 100 % MBSFN subframe allocation
 * Combine 5G Broadcast alongside unicast broadband connectivity, with local caching to serve applications
