@@ -26,9 +26,11 @@ The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcas
 
 ### MBMS Modem: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-modem#readme)
+* [Releases](https://github.com/5G-MAG/rt-mbms-modem/releases)
 
 ### MBMS Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-mwm#readme)
+* [Releases](https://github.com/5G-MAG/rt-mbms-mw/releases)
 
 ### Tools common to various projects: [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-common-shared#readme)
@@ -36,6 +38,7 @@ The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcas
 ## Repositories related to Multicast IP delivery
 ### File Delivery over Unidirectional Transport (FLUTE): [rt-libflute](https://github.com/5G-MAG/rt-libflute)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-libflute#readme)
+* [Releases](https://github.com/5G-MAG/rt-libflute/releases)
 
 ## Repositories with dependencies related to LTE
 * [srsRAN](https://github.com/5G-MAG/srsRAN)
@@ -43,9 +46,11 @@ The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcas
 ## Auxiliary repositories:
 ### MBMS Web User Interface: [rt-wui](https://github.com/5G-MAG/rt-wui)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-wui#readme)
+* [Releases](https://github.com/5G-MAG/rt-wui/releases)
 
 ### MBMS Examples: [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-examples#readme)
+* [Releases](https://github.com/5G-MAG/rt-mbms-examples/releases)
 
 ## Implementation architecture
 ### End to end architecture
