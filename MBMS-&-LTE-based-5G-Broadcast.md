@@ -22,10 +22,10 @@ The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcas
 ### 5G Broadcast Transmitter for QRD (Qualcomm Reference Design) and CRD: [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
 * [Documentation](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd#readme)
 
-### 5G Broadcast Demodulator: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
+### MBMS Modem: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
 * [Documentation](https://github.com/5G-MAG/rt-mbms-modem#readme)
 
-### 5G Broadcast Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
+### MBMS Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
 * [Documentation](https://github.com/5G-MAG/rt-mbms-mwm#readme)
 
 ### Dependencies among projects: [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
@@ -42,7 +42,7 @@ The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcas
 ### Web User Interface: [rt-wui](https://github.com/5G-MAG/rt-wui)
 * [Documentation](https://github.com/5G-MAG/rt-wui#readme)
 
-### Examples: [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
+### MBMS Examples: [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
 * [Documentation](https://github.com/5G-MAG/rt-mbms-examples#readme)
 
 ## Setup Resources
