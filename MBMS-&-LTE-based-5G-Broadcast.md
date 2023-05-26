@@ -39,7 +39,7 @@ The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcas
 * [srsRAN](https://github.com/5G-MAG/srsRAN)
 
 ## Auxiliary repositories:
-### Web User Interface: [rt-wui](https://github.com/5G-MAG/rt-wui)
+### MBMS Web User Interface: [rt-wui](https://github.com/5G-MAG/rt-wui)
 * [Documentation](https://github.com/5G-MAG/rt-wui#readme)
 
 ### MBMS Examples: [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
