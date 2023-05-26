@@ -1,4 +1,6 @@
 ## Introduction
+Information about 5G Downlink Media Streaming can be found at www.5g-mag.com/streaming
+
 The 5G-MAG Reference Tools related to 5G Downlink Media Streaming (5GMSd) are able to:
 * TBC
 
