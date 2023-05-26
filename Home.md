@@ -4,18 +4,18 @@ This wiki is as an entry point to all the repositories related to the 5G-MAG Ref
 ## How to participate
 Please find all relevant information on how to contribute on our [Developer Space](https://developer.5g-mag.com) and our community [guide](https://www.5g-mag.com/community).
 
-For active contributions to the GitHub projects please join our Slack Channel and the mailing list:
+For active contributions to the GitHub projects please join our Slack channel and the mailing list:
 * [Slack (Discussion)](https://5g-mag.slack.com/)
 * [Google Group (Mailing list)](https://groups.google.com/g/5g-mag-reference-tools)
 * If you run into any issues please use the GitHub issue tracker of the relevant repositories
 * If you have questions that cannot be shared publicly, reach out to us via email: [reference-tools@5g-mag.com](mailto:reference-tools@5g-mag.com)
 
-## Information for Users and Contributors
+## Information for users and contributors
 * [Participate in the 5G-MAG Reference Tools development](https://www.5g-mag.com/community)
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 ***
-## Use Cases, Services and Applications with the 5G-MAG Reference Tools
+## Use Cases, services and applications with the 5G-MAG Reference Tools
 ### 5G Downlink Media Streaming (5GMSd)
 * [End to End Setup for 5G Downlink Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Downlink-Media-Streaming-End-to-End-Setup)
 
