@@ -51,7 +51,7 @@ The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcas
 * [Hardware, OS & SDR Requirements](Hardware-Requirements)
 * [Sample Files](Sample-Files)
 * [Configuration Recommendations](Configuration-Quick-Start-Guide)
-* [Service Announcement Formats](MBMS-Service-Announcement-Files)
+* [Service Announcement Formats](https://github.com/5G-MAG/rt-common-shared/wiki/MBMS-Service-Announcement-Files)
 
 ## Implementation architecture
 ### End to end architecture
