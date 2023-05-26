@@ -1,5 +1,5 @@
 Preconditions: install, configure and enable ``gpsd`` by
-following [this guide.](https://github.com/5G-MAG/Documentation-and-Architecture/wiki/Receive-Process#measurement-recording-and-gps)
+following [this guide.](https://github.com/5G-MAG/rt-mbms-modem#measurement-recording-and-gps)
 
 #### Install chrony
 
