@@ -30,7 +30,7 @@ The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast (5G Broadcas
 ### MBMS Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
 * [Documentation](https://github.com/5G-MAG/rt-mbms-mwm#readme)
 
-### Dependencies among projects: [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
+### Tools common to various projects: [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
 * [Documentation](https://github.com/5G-MAG/rt-common-shared#readme)
 
 ## Repositories related to Multicast IP delivery
