@@ -51,5 +51,5 @@ The 5G-MAG Reference Tools related to 5G Downlink Media Streaming (5GMSd) are ab
 * [Information](https://github.com/5G-MAG/rt-5gms-examples#readme)
 * [Releases](https://github.com/5G-MAG/rt-5gms-examples/releases)
 
-### Dependencies among projects: [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
+### Tools common to various projects: [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
 * [Information](https://github.com/5G-MAG/rt-common-shared#readme)
