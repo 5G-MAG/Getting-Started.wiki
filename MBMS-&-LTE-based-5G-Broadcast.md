@@ -1,22 +1,12 @@
 ## Introduction
-Information about LTE-based 5G Broadcast can be found at www.5g-mag.com/5gbroadcast
+* Information about LTE-based 5G Broadcast can be found at www.5g-mag.com/5gbroadcast
+* Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
+* High-level architectures can be found [here](https://www.5g-mag.com/repositories#5gbroadcast)
+* Use cases, service and applications can be found [here](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
 
-The 5G-MAG Reference Tools related to MBMS / LTE-based 5G Broadcast are able to:
-* Receive 5G Broadcast in MBMS-dedicated cells, i.e. with 100 % MBSFN subframe allocation
-* Combine 5G Broadcast alongside unicast broadband connectivity, with local caching to serve applications
-* Implement hybrid unicast/broadcast service applications and proof-of-concepts
-* Dynamically and seamlessly switch between 5G Broadcast and unicast broadband
+## Repositories for 5G Broadcast (MBMS & LTE-based 5G Broadcast)
 
-## High-Level Architecture
-
-[FIGURE]
-
-## Relevant Specifications for MBMS & LTE-based 5G Broadcast
-* Check the list of [relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
-
-## Repositories
-
-[FIGURE]
+<img src="https://static.wixstatic.com/media/7898a9_2b1253e69b7640f9b5683d53a71672bb~mv2.png" width="100%" height="100%">
 
 ### 5G Broadcast Transmitter for MBMS-dedicated cells and basic MBMS gateway: [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-tx-poc#readme)
