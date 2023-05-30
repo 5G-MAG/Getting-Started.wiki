@@ -29,11 +29,11 @@ For active contributions to the GitHub projects please join our Slack channel an
 ## 5G-MAG Reference Tools Repositories
 The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. Information about the repositories can be found at: https://www.5g-mag.com/repositories.
 
-## 3GPP 5G Downlink Media Streaming (5GMSd)
+### 3GPP 5G Downlink Media Streaming (5GMSd)
 * Check the [5G Downlink Media Streaming wiki](5G-Downlink-Media-Streaming) for more information on the relevant repositories
 
-## 3GPP MBMS & LTE-based 5G Broadcast
+### 3GPP MBMS & LTE-based 5G Broadcast
 * Check the [MBMS & LTE-based 5G Broadcast wiki](MBMS-&-LTE-based-5G-Broadcast) for more information on the relevant repositories
 
-## Repositories with dependencies related to 5G-NR
+### Repositories with dependencies related to 5G-NR
 * [rt-srsRAN_Project](https://github.com/5G-MAG/rt-srsRAN_Project)
