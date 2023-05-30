@@ -11,7 +11,7 @@
 ### 5G Broadcast Transmitter for MBMS-dedicated cells and basic MBMS gateway: [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-tx-poc#readme)
 
-### 5G Broadcast Transmitter for QRD (Qualcomm Reference Design) and CRD: [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
+### 5G Broadcast Transmitter for QRD (Qualcomm Reference Design) and CRD (Commercial Research Device): [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd#readme)
 
 ### MBMS Modem: [rt-mbms-modem](https://github.com/5G-MAG/rt-mbms-modem)
