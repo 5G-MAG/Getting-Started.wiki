@@ -6,7 +6,7 @@
 
 ## Repositories for 5GMSd
 
-<img src="https://static.wixstatic.com/media/7898a9_2b1253e69b7640f9b5683d53a71672bb~mv2.png" width="70%" height="70%">
+<img src="https://static.wixstatic.com/media/7898a9_2b1253e69b7640f9b5683d53a71672bb~mv2.png" width="90%" height="90%">
 
 ### 5GMSd Application Function: [rt-5gms-application-function](https://github.com/5G-MAG/rt-5gms-application-function)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-5gms-application-function#readme)
