@@ -1,19 +1,12 @@
 ## Introduction
-Information about 5G Downlink Media Streaming can be found at www.5g-mag.com/streaming
+* Information about 5G Downlink Media Streaming can be found at www.5g-mag.com/streaming
+* Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
+* High-level architectures can be found [here](https://www.5g-mag.com/repositories#media-streaming)
+* Use cases, service and applications can be found [here](https://github.com/5G-MAG/Getting-Started/wiki#5g-downlink-media-streaming-5gmsd)
 
-The 5G-MAG Reference Tools related to 5G Downlink Media Streaming (5GMSd) are able to:
-* TBC
+## Repositories for 5GMSd
 
-## High-Level Architecture
-
-[FIGURE]
-
-## Relevant Specifications for 5G Downlink Media Streaming (5GMSd)
-* Check the list of [relevant specifications](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
-
-## Related Repositories
-
-[FIGURE]
+<img src="https://static.wixstatic.com/media/7898a9_2b1253e69b7640f9b5683d53a71672bb~mv2.png" width="70%" height="70%">
 
 ### 5GMSd Application Function: [rt-5gms-application-function](https://github.com/5G-MAG/rt-5gms-application-function)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-5gms-application-function#readme)
