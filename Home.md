@@ -32,7 +32,7 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 
 ### 3GPP 5G Downlink Media Streaming (5GMSd)
 * Check the [5G Downlink Media Streaming wiki](5G-Downlink-Media-Streaming) for more information on the relevant repositories
-<img src="https://static.wixstatic.com/media/7898a9_2b1253e69b7640f9b5683d53a71672bb~mv2.png" width="100%" height="100%">
+<img src="https://static.wixstatic.com/media/7898a9_2b1253e69b7640f9b5683d53a71672bb~mv2.png/v1/fit/w_996,h_734,q_90/7898a9_2b1253e69b7640f9b5683d53a71672bb~mv2.webp" width="100%" height="100%">
 
 
 ### 3GPP MBMS & LTE-based 5G Broadcast
