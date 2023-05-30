@@ -4,7 +4,7 @@
 * High-level architectures can be found [here](https://www.5g-mag.com/repositories#media-streaming)
 * Use cases, service and applications can be found [here](https://github.com/5G-MAG/Getting-Started/wiki#5g-downlink-media-streaming-5gmsd)
 
-## Repositories for 5GMSd
+## Repositories for 5G Downlink Media Streaming (5GMSd)
 
 <img src="https://static.wixstatic.com/media/7898a9_2b1253e69b7640f9b5683d53a71672bb~mv2.png" width="100%" height="100%">
 
