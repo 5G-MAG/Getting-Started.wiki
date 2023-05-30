@@ -6,7 +6,7 @@
 
 ## Repositories for 5G Broadcast (MBMS & LTE-based 5G Broadcast)
 
-<img src="https://static.wixstatic.com/media/7898a9_2b1253e69b7640f9b5683d53a71672bb~mv2.png" width="100%" height="100%">
+<img src="https://static.wixstatic.com/media/7898a9_f1cb6144635e4c20bcf1b45ec80e9fe4~mv2.png" width="100%" height="100%">
 
 ### 5G Broadcast Transmitter for MBMS-dedicated cells and basic MBMS gateway: [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-tx-poc#readme)
