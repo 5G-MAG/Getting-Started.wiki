@@ -1,7 +1,7 @@
 # Getting started with 5G-MAG Reference Tools
 This wiki is as an entry point to all the repositories related to the 5G-MAG Reference Tools. It serves as an umbrella for documentation, practical guidelines and examples of applications that can be built with the software packages and also in combination with other platforms.
 ***
-## How to participate and contribute
+## How to participate
 * [Participate in the 5G-MAG Reference Tools development](https://www.5g-mag.com/community)
 
 For active contributions to the GitHub projects please join our Slack channel and the mailing list:
@@ -10,7 +10,7 @@ For active contributions to the GitHub projects please join our Slack channel an
 * If you run into any issues please use the GitHub issue tracker of the relevant repositories
 * If you have questions that cannot be shared publicly, reach out to us via email: [reference-tools@5g-mag.com](mailto:reference-tools@5g-mag.com)
 
-### Contribute
+### How to Contribute
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 ***
