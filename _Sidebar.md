@@ -14,7 +14,7 @@
 
 ***
 
-## Use cases, Services and Applications
+## Use the tools
 ### 5G Downlink Media Streaming
 * [End to End Setup for 5G Downlink Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Downlink-Media-Streaming-End-to-End-Setup)
 ### MBMS & LTE-based 5G Broadcast
