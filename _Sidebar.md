@@ -3,7 +3,7 @@
 
 ***
 
-## Information for users and contributors
+## How to participate and contribute
 * [Slack (Discussion)](https://5g-mag.slack.com/)
 * [Google Group (Mailing list)](https://groups.google.com/g/5g-mag-reference-tools)
 * [Participate in the 5G-MAG Reference Tools development](https://www.5g-mag.com/community)
