@@ -8,7 +8,7 @@
 * [Slack (Discussion)](https://5g-mag.slack.com/)
 * [Google Group (Mailing list)](https://groups.google.com/g/5g-mag-reference-tools)
 
-## How to Contribute
+## How to contribute
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
