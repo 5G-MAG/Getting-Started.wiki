@@ -10,7 +10,7 @@ For active contributions to the GitHub projects please join our Slack channel an
 * If you run into any issues please use the GitHub issue tracker of the relevant repositories
 * If you have questions that cannot be shared publicly, reach out to us via email: [reference-tools@5g-mag.com](mailto:reference-tools@5g-mag.com)
 
-## How to Contribute
+## How to contribute
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 ***
