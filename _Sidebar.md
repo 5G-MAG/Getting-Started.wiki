@@ -3,10 +3,12 @@
 
 ***
 
-## How to participate and contribute
+## How to participate
+* [Participation](https://www.5g-mag.com/community)
 * [Slack (Discussion)](https://5g-mag.slack.com/)
 * [Google Group (Mailing list)](https://groups.google.com/g/5g-mag-reference-tools)
-* [Participate in the 5G-MAG Reference Tools development](https://www.5g-mag.com/community)
+
+## How to Contribute
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
