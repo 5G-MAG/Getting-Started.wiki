@@ -23,8 +23,12 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 
 ***
 
-# Technology under development
+# Under development
 ## 5G Downlink Media Streaming (5GMSd)
+* Information about 5G Downlink Media Streaming can be found at www.5g-mag.com/streaming
+* Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
+* High-level architectures can be found [here](https://www.5g-mag.com/repositories#media-streaming)
+
 ### ⭐ Related repositories
 * Check the [Repositories](5G-Downlink-Media-Streaming) relevant to 5GMSd
 ### 🚧 On-going projects
