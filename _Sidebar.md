@@ -2,35 +2,20 @@
 * [Introduction](Home)
 
 ***
-
-## How to participate
-* [Participation](https://www.5g-mag.com/community)
-* [Slack (Discussion)](https://5g-mag.slack.com/)
-* [Google Group (Mailing list)](https://groups.google.com/g/5g-mag-reference-tools)
-
-## How to contribute
-* [How to contribute code to our GitHub](How-To-Contribute)
-* [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
+* [How to participate](https://github.com/5G-MAG/Getting-Started/wiki#how-to-participate)
+* [How to contribute](https://github.com/5G-MAG/Getting-Started/wiki#how-to-contribute)
+* [How to use](https://github.com/5G-MAG/Getting-Started/wiki#how-to-use-the-5g-mag-reference-tools)
 
 ***
-
-## Use the 5G-MAG Reference Tools
-#### 5G Downlink Media Streaming
-* [End to End Setup for 5G Downlink Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Downlink-Media-Streaming-End-to-End-Setup)
-#### MBMS & LTE-based 5G Broadcast
-* [Quick Start Guide](https://github.com/5G-MAG/Getting-Started/wiki/Configuration-Quick-Start-Guide)
-* [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
-* [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
-* [Containerised rt-mbms setup](https://github.com/5G-MAG/Getting-Started/wiki/5G-MAG-Reference-Tools:-Docker-Implementation-of-RT-MBMS-processes)
-* [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-Seamless-switching)
-
-***
-## Repositories
-
-#### 5G Downlink Media Streaming
+# 5G Downlink Media Streaming
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
-* [Wiki](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
+* [Repositories](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
+* [Projects](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming-Projects)
+* [Use the tools](https://github.com/5G-MAG/Getting-Started/5G-Downlink-Media-Streaming-Use)
 
-#### MBMS & LTE-based 5G Broadcast 
+***
+# MBMS & LTE-based 5G Broadcast 
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
-* [Wiki](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
+* [Repositories](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
+* [Projects](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Projects)
+* [Use the tools](https://github.com/5G-MAG/Getting-Started/MBMS-&-LTE-based-5G-Broadcast-Use)
