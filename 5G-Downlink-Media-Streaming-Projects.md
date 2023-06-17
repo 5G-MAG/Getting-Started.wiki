@@ -77,7 +77,7 @@ resides:
   - Consumption Report Events
   - Media Streaming Access Report Events
 
-# Supported Features in Releases
+# Supported Features in the Software Releases
 
 ## 5GMSd Application Function
 
