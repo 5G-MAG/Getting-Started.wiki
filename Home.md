@@ -19,7 +19,7 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
 ## How to use the 5G-MAG Reference Tools
-* Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) for more information
+* Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and check the "Using the tools" below for more information
 
 ***
 
