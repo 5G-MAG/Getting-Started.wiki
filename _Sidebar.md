@@ -1,7 +1,5 @@
 # Contents
 * [Introduction](Home)
-
-***
 * [How to participate](https://github.com/5G-MAG/Getting-Started/wiki#how-to-participate)
 * [How to contribute](https://github.com/5G-MAG/Getting-Started/wiki#how-to-contribute)
 
