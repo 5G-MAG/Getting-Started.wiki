@@ -1,14 +1,24 @@
 This wiki contains the on-going projects and supported features for 5G Downlink Media Streaming.
 
+# High-level architecture
+<img src="https://static.wixstatic.com/media/7898a9_0eb5a85151fd40649fe11cdb9c18c49e~mv2.png/v1/fit/w_1478,h_1290,q_90/7898a9_0eb5a85151fd40649fe11cdb9c18c49e~mv2.webp" width="80%" height="80%">
+
 # On-going Projects
 ## 5GMS: Network Assistance and Dynamic Policies features
+ddition of Network Assistance and Dynamic Policies features to the 5GMS components, including integration with the BSF and PCF via new, reusable service consumer libraries.
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/11)
+
 ## 5GMSd: QoE metrics collection and reporting feature
+Everything required for the provisioning of QoE metrics collection and reporting in the 5GMS AF as well as the collection of QoE by the 5GMS Client and the reporting of QoE metrics by the Media Session Handler to the 5GMS AF.
+
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/12)
 ## 5GMS: M3 Link
+Configuration of the 5GMS Application Server by the 5GMS Application Function via an RESTful OpenAPI interface.
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/6)
+
 ## 5GMS: M1 Provisioning
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/8)
+
 ## 5GMS: MVP#2
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/4)
 
