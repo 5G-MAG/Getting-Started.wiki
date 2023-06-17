@@ -31,7 +31,7 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 ### 🚧 On-going projects
 * Check the [Projects](5G-Downlink-Media-Streaming-Projects) under development for 5GMSd
 ### ▶️ Using the tools
-* Learn how to use the tools [here]()
+* Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming-Use)
 
 ## MBMS & LTE-based 5G Broadcast
 * Information about LTE-based 5G Broadcast can be found at www.5g-mag.com/5gbroadcast
@@ -43,8 +43,4 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 ### 🚧 On-going projects
 * Check the [Projects](MBMS-&-LTE-based-5G-Broadcast-Projects) under development for MBMS & LTE-based 5G Broadcast
 ### ▶️ Using the tools
-* [Quick Start Guide](https://github.com/5G-MAG/Getting-Started/wiki/Configuration-Quick-Start-Guide)
-* [HLS playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-HLS-playback-over-5G-Broadcast)
-* [RTP playback over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-RTP-Playback-over-5G-Broadcast)
-* [Contanerised rt-mbms setup](https://github.com/5G-MAG/Getting-Started/wiki/5G-MAG-Reference-Tools:-Docker-Implementation-of-RT-MBMS-processes)
-* [Seamless switching between unicast and 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-Seamless-switching)
+* Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Use)
