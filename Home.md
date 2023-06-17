@@ -27,7 +27,7 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 ## 5G Downlink Media Streaming (5GMSd)
 ### ⭐ Related repositories
 * Check the [Repositories](5G-Downlink-Media-Streaming) relevant to 5GMSd
-### 🚧 Under development
+### 🚧 On-going projects
 * Check the [Projects](5G-Downlink-Media-Streaming-Projects) under development for 5GMSd
 ### ▶️ Using the tools
 * [End to End Setup for 5G Downlink Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Downlink-Media-Streaming-End-to-End-Setup)
@@ -35,7 +35,7 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 ## MBMS & LTE-based 5G Broadcast
 ### ⭐ Related repositories
 * Check the [Repositories](MBMS-&-LTE-based-5G-Broadcast) relevant to MBMS & LTE-based 5G Broadcast
-### 🚧 Under development
+### 🚧 On-going projects
 * Check the [Projects](MBMS-&-LTE-based-5G-Broadcast-Projects) under development for MBMS & LTE-based 5G Broadcast
 ### ▶️ Using the tools
 * [Quick Start Guide](https://github.com/5G-MAG/Getting-Started/wiki/Configuration-Quick-Start-Guide)
