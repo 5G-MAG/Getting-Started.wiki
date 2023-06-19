@@ -49,8 +49,8 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/Multimedia-content-delivery:-Relevant-Specifications)
 
 ### ⭐ Related repositories
-* Check the [Repositories](Multimedia-content-delivery) relevant to MBMS & LTE-based 5G Broadcast
+* Check the [Repositories](Multimedia-content-delivery) relevant to Multimedia content delivery
 ### 🚧 On-going projects
-* Check the [Projects](Multimedia-content-delivery-Projects) under development for MBMS & LTE-based 5G Broadcast
+* Check the [Projects](Multimedia-content-delivery-Projects) under development for Multimedia content delivery
 ### ▶️ Using the tools
 * Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery-Use)
