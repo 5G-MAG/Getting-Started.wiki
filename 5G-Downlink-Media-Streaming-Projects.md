@@ -5,7 +5,7 @@ This wiki contains the on-going projects and supported features for 5G Downlink 
 
 # On-going Projects
 ## 5GMS: Network Assistance and Dynamic Policies features
-ddition of Network Assistance and Dynamic Policies features to the 5GMS components, including integration with the BSF and PCF via new, reusable service consumer libraries.
+Addition of Network Assistance and Dynamic Policies features to the 5GMS components, including integration with the BSF and PCF via new, reusable service consumer libraries.
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/11)
 
 ## 5GMSd: QoE metrics collection and reporting feature
