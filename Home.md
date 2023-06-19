@@ -23,9 +23,10 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 # Under development
 ## 5G Downlink Media Streaming (5GMSd)
 * Information about 5G Downlink Media Streaming can be found at www.5g-mag.com/streaming
+
+### 📑 Specifications and architecture
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
 * High-level architectures can be found [here](https://www.5g-mag.com/repositories#media-streaming)
-
 ### ⭐ Related repositories
 * Check the [Repositories](5G-Downlink-Media-Streaming) relevant to 5GMSd
 ### 🚧 On-going projects
@@ -35,9 +36,10 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 
 ## MBMS & LTE-based 5G Broadcast
 * Information about LTE-based 5G Broadcast can be found at www.5g-mag.com/5gbroadcast
+
+### 📑 Specifications and architecture
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
 * High-level architectures can be found [here](https://www.5g-mag.com/repositories#5gbroadcast)
-
 ### ⭐ Related repositories
 * Check the [Repositories](MBMS-&-LTE-based-5G-Broadcast) relevant to MBMS & LTE-based 5G Broadcast
 ### 🚧 On-going projects
@@ -46,8 +48,9 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 * Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Use)
 
 ## Multimedia content delivery
-* Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/Multimedia-content-delivery:-Relevant-Specifications)
 
+### 📑 Specifications and architecture
+* Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/Multimedia-content-delivery:-Relevant-Specifications)
 ### ⭐ Related repositories
 * Check the [Repositories](Multimedia-content-delivery) relevant to Multimedia content delivery
 ### 🚧 On-going projects
