@@ -2,8 +2,9 @@
 
 <img src="https://static.wixstatic.com/media/7898a9_f1cb6144635e4c20bcf1b45ec80e9fe4~mv2.png/v1/fit/w_996,h_734,q_90/7898a9_f1cb6144635e4c20bcf1b45ec80e9fe4~mv2.webp" width="100%" height="100%">
 
-## 5G Broadcast Transmitter for MBMS-dedicated cells and basic MBMS gateway: [rt-mbms-tx](https://github.com/5G-MAG/rt-tx-poc)
-* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-tx-poc#readme)
+## 5G Broadcast Transmitter for MBMS-dedicated cells and basic MBMS gateway: [rt-mbms-tx](https://github.com/5G-MAG/rt-mbms-tx)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-tx#readme)
+* [Releases](https://github.com/5G-MAG/rt-mbms-tx/releases)
 
 ## 5G Broadcast Transmitter for QRD (Qualcomm Reference Design) and CRD (Commercial Research Device): [rt-mbms-tx-for-qrd-and-crd](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd#readme)
