@@ -47,6 +47,19 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 ### ▶️ Using the tools
 * Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Use)
 
+## 5G Multicast-Broadcast Services (MBS)
+* Information about 5G Multicast-Broadcast Services can be found at www.5g-mag.com/multicast-broadcast
+
+### 📑 Specifications and architecture
+* Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-Relevant-Specifications)
+* High-level architectures can be found [here](https://www.5g-mag.com/repositories#multicast-broadcast)
+### ⭐ Related repositories
+* Check the [Repositories](5G-Multicast-Broadcast-Services) relevant to MBS (Coming soon)
+### 🚧 On-going projects
+* Check the [Projects](5G-Multicast-Broadcast-Services-Projects) under development for MBS (Coming soon)
+### ▶️ Using the tools
+* Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services-Use) (Coming soon)
+
 ## Multimedia content delivery
 
 ### 📑 Specifications and architecture
