@@ -1,3 +1,53 @@
+Getting MongoDB
+
+Import the public key used by the package management system.
+
+$ sudo apt update
+$ sudo apt install gnupg
+$ curl -fsSL https://pgp.mongodb.com/server-6.0.asc | sudo gpg -o /usr/share/keyrings/mongodb-server-6.0.gpg --dearmor
+
+Create the list file /etc/apt/sources.list.d/mongodb-org-6.0.list for your version of Ubuntu.
+
+On ubuntu 22.04 (Jammy)
+
+$ echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-6.0.gpg] https://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/6.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-6.0.list
+
+Install the MongoDB packages.
+
+$ sudo apt update
+$ sudo apt install -y mongodb-org
+$ sudo systemctl start mongod (if '/usr/bin/mongod' is not running)
+$ sudo systemctl enable mongod (ensure to automatically start it on system boot)
+
+Tip: MongoDB is used as database for NRF/PCF/UDR and PCRF/HSS.
+
+
+
+
+
+
+
+Setting up TUN device (not persistent after rebooting)
+
+Create the TUN device with the interface name ogstun.
+
+$ sudo ip tuntap add name ogstun mode tun
+$ sudo ip addr add 10.45.0.1/16 dev ogstun
+$ sudo ip addr add 2001:db8:cafe::1/48 dev ogstun
+$ sudo ip link set ogstun up
+
+Tip: The script provided in [$GIT_REPO/misc/netconf.sh](https://github.com/open5gs/open5gs/blob/main/misc/netconf.sh) makes it easy to configure the TUN device as follows: $ sudo ./misc/netconf.sh
+
+
+
+
+
+
+
+
+
+
+
 Install Open5GS on Ubuntu 22.04 LTS:
 ```
 sudo add-apt-repository ppa:open5gs/latest
