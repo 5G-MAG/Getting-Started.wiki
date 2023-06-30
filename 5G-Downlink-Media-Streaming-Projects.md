@@ -17,9 +17,11 @@ Configuration of the 5GMS Application Server by the 5GMS Application Function vi
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/6)
 
 ## 5GMS: M1 Provisioning
+Implementation of 5GMSd Provisioning (M1) APIs
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/8)
 
 ## 5GMS: 5GMSd Media Session Handler
+The 5GMSd Media Session Handler retrieves Service Access Information from a 5GMSd Application Function (5GMSd AF) via reference point M5d.
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/4)
 
 # List of 5G Downlink Media Streaming Features
