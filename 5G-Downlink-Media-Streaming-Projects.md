@@ -4,25 +4,40 @@ This wiki contains the on-going projects and supported features for 5G Downlink 
 <img src="https://static.wixstatic.com/media/7898a9_0eb5a85151fd40649fe11cdb9c18c49e~mv2.png/v1/fit/w_1478,h_1290,q_90/7898a9_0eb5a85151fd40649fe11cdb9c18c49e~mv2.webp" width="90%" height="90%">
 
 # On-going Projects
+
+## 5GMS: TS 26.512 V17.4.0 uplift
+* [Kanban board](https://github.com/orgs/5G-MAG/projects/9)
+
+## 5GMS: TS 26.512 V17.6.0 uplift
+* [Kanban board](https://github.com/orgs/5G-MAG/projects/18)
+
 ## 5GMS: Network Assistance and Dynamic Policies features
 Addition of Network Assistance and Dynamic Policies features to the 5GMS components, including integration with the BSF and PCF via new, reusable service consumer libraries.
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/11)
 
-## 5GMSd: QoE metrics collection and reporting feature
+## 5GMS: QoE metrics collection and reporting feature
 Everything required for the provisioning of QoE metrics collection and reporting in the 5GMS AF as well as the collection of QoE by the 5GMS Client and the reporting of QoE metrics by the Media Session Handler to the 5GMS AF.
-
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/12)
+
+## 5GMS: Consumption collection and reporting feature
+Everything required for the provisioning of media consumption collection and reporting in the 5GMS AF as well as the collection of consumption reports by the 5GMS Client and the reporting by the Media Session Handler to the 5GMS AF.
+* [Kanban board](https://github.com/orgs/5G-MAG/projects/16)
+
 ## 5GMS: M3 Link  (AF to AS RESTful OpenAPI)
 Configuration of the 5GMS Application Server by the 5GMS Application Function via an RESTful OpenAPI interface.
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/6)
 
-## 5GMS: M1 Provisioning
-Implementation of 5GMSd Provisioning (M1) APIs
+## 5GMS: M1d Provisioning
+Implementation of 5GMSd Provisioning (M1d) APIs
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/8)
 
-## 5GMS: 5GMSd Media Session Handler
+## 5GMS: Media session handling (MVP#2)
 The 5GMSd Media Session Handler retrieves Service Access Information from a 5GMSd Application Function (5GMSd AF) via reference point M5d.
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/4)
+
+## 5GMS: Basic Media stream handling (MVP#1)
+The main objective for MVP#1 is to implement a starting point for 5G Media Streaming with DASH-based media streaming using 5GMS formats and protocols as the basis. This includes a basic Media Player talking to a simple 5GMS Application Server.
+* [Kanban board](https://github.com/orgs/5G-MAG/projects/3))
 
 # List of 5G Downlink Media Streaming Features
 
