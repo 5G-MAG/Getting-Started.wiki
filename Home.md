@@ -6,10 +6,10 @@ It serves as an umbrella for documentation, practical guidelines and examples of
 The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. Information about the repositories can be found at: https://www.5g-mag.com/repositories.
 
 Jump to:
-* [5G Downlink Media Streaming (5GMSd)](https://github.com/5G-MAG/Getting-Started/wiki#5g-downlink-media-streaming-5gmsd)
-* [MBMS & LTE-based 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki#mbms--lte-based-5g-broadcast)
-* [5G Multicast-Broadcast Services (MBS)](https://github.com/5G-MAG/Getting-Started/wiki#5g-multicast-broadcast-services-mbs)
-* [Multimedia content delivery](https://github.com/5G-MAG/Getting-Started/wiki#multimedia-content-delivery)
+* [5G Downlink Media Streaming (5GMSd)](#5g-downlink-media-streaming-5gmsd)
+* [MBMS & LTE-based 5G Broadcast](#mbms--lte-based-5g-broadcast)
+* [5G Multicast-Broadcast Services (MBS)](#5g-multicast-broadcast-services-mbs)
+* [Multimedia content delivery](#multimedia-content-delivery)
 
 ***
 
