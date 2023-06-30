@@ -18,6 +18,13 @@
 * [Use the tools](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Use)
 
 ***
+# 5G Multicast-Broadcast Services
+* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
+* [Repositories](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
+* [Projects](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Projects)
+* [Use the tools](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Use)
+
+***
 # Multimedia content delivery
 * [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/Multimedia-content-delivery:-Relevant-Specifications)
 * [Repositories](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery)
