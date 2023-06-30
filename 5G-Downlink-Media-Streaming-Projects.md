@@ -55,6 +55,7 @@ This is a list of features being worked on for upcoming releases (and who is pri
   - Network Assistance (BBC)
   - Dynamic Policies (BBC)
   - QoE Metrics Reporting (Fraunhofer Fokus)
+  - Consumption Reporting (Qualcomm)
 - 5GMBS seamless switching ()
 
 ## Unimplemented
@@ -72,12 +73,9 @@ resides:
 - Reference point M3 (AS <=> AF)
   - Life-cycle management (heartbeat/registration/deregistration)
 - Reference point M5 (UE <=> AF)
-  - Consumption Reporting
 - Reference point R4 (AS <=> AF)
   - Media Streaming Access Reporting
 - Reference point R6 (AP <=> AF)
-  - Metrics Report Events
-  - Consumption Report Events
   - Media Streaming Access Report Events
 
 # Supported Features in the Software Releases
