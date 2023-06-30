@@ -12,14 +12,14 @@ Addition of Network Assistance and Dynamic Policies features to the 5GMS compone
 Everything required for the provisioning of QoE metrics collection and reporting in the 5GMS AF as well as the collection of QoE by the 5GMS Client and the reporting of QoE metrics by the Media Session Handler to the 5GMS AF.
 
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/12)
-## 5GMS: M3 Link
+## 5GMS: M3 Link  (AF to AS RESTful OpenAPI)
 Configuration of the 5GMS Application Server by the 5GMS Application Function via an RESTful OpenAPI interface.
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/6)
 
 ## 5GMS: M1 Provisioning
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/8)
 
-## 5GMS: MVP#2
+## 5GMS: 5GMSd Media Session Handler
 * [Kanban board](https://github.com/orgs/5G-MAG/projects/4)
 
 # List of 5G Downlink Media Streaming Features
