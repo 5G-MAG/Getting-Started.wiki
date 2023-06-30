@@ -76,7 +76,11 @@ resides:
 - Reference point R4 (AS <=> AF)
   - Media Streaming Access Reporting
 - Reference point R6 (AP <=> AF)
-  - Media Streaming Access Report Events
+  - Exposure of Dynamic Policy invocation events
+  - Exposure of Network Assistance invocation events
+  - Exposure of QoE Metrics Reporting events
+  - Exposure of Consumption Reporting events
+  - Exposure of Media Streaming Access Report events
 
 # Supported Features in the Software Releases
 
