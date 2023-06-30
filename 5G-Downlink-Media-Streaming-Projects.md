@@ -31,27 +31,26 @@ yet.
 
 ## Implemented in latest release (v1.2.0)
 
-- Interface at M1 (AP <=> AF)
+- Reference point M1 (AP <=> AF)
   - Provisioning Sessions (TS 26.512 v17.3.0)
   - Content Protocols Discovery (TS 26.512 v17.3.0)
   - Server Certificates Provisioning (TS 26.512 v17.3.0)
   - Content Hosting Provisioning (TS 26.512 v17.3.0)
-- Interface at M3 (AS <=> AF)
+- Reference point M3 (AS <=> AF)
   - Server Certificates Provisioning
   - Content Hosting Provisioning
-- Interface at M5 (UE <=> AF)
+- Reference point M5 (UE <=> AF)
   - Service Access Information (TS 26.512 v17.3.0)
 
 ## Being worked on for pending releases
 
 This is a list of features being worked on for upcoming releases (and who is primarily working on that feature):
 
-- Data Collection AF ()
-- Interface at M1 (AP <=> AF)
+- Reference point M1 (AP <=> AF)
   - Uplift to v17.4.0 (BBC)
   - Policy Templates Provisioning (BBC)
   - Metrics Reporting Provisioning (Fraunhofer Fokus)
-- Interface at M5 (UE <=> AF)
+- Reference point M5 (UE <=> AF)
   - Network Assistance (BBC)
   - Dynamic Policies (BBC)
   - Metrics Reporting (Fraunhofer Fokus)
@@ -59,22 +58,23 @@ This is a list of features being worked on for upcoming releases (and who is pri
 
 ## Unimplemented
 
-The following is a list of possible areas of the project to work on noting which interfaces each is for or where a component
+The following is a list of possible areas of the project to work on, noting which reference point(s) each is for or where a component
 resides:
 
+- Data Collection AF
 - Direct Data Collection Client (UE)
-- Interface at M1 (AP <=> AF)
+- Reference point M1 (AP <=> AF)
   - Edge Computing integration
   - Content Preparation Template Provisioning
   - Consumption Reporting Provisioning
   - Event Data Processing Provisioning
-- Interface at M3 (AS <=> AF)
-  - Lifecycle management (heartbeat/registration/deregistration)
-- Interface at M5 (UE <=> AF)
+- Reference point M3 (AS <=> AF)
+  - Life-cycle management (heartbeat/registration/deregistration)
+- Reference point M5 (UE <=> AF)
   - Consumption Reporting
-- Interface at R4 (AS <=> AF)
+- Reference point R4 (AS <=> AF)
   - Media Streaming Access Reporting
-- Interface at R6 (AP <=> AF)
+- Reference point R6 (AP <=> AF)
   - Metrics Report Events
   - Consumption Report Events
   - Media Streaming Access Report Events
@@ -83,7 +83,7 @@ resides:
 
 ## 5GMSd Application Function
 
-The release versions of the 5GMSd Application Function support differing sets of interfaces, as described by the different
+The release versions of the 5GMSd Application Function support differing sets of reference points, as described by the different
 versions of the 3GPP specifications, and differing levels of feature support for those interfaces. The page attempts to capture
 the feature sets and specification versions for each release, starting with the most recent release or upcoming releases.
 
