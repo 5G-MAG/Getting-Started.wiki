@@ -47,13 +47,14 @@ yet.
 This is a list of features being worked on for upcoming releases (and who is primarily working on that feature):
 
 - Reference point M1 (AP <=> AF)
-  - Uplift to v17.4.0 (BBC)
+  - Uplift to TS 26.512 V17.4.0 (BBC)
   - Policy Templates Provisioning (BBC)
-  - Metrics Reporting Provisioning (Fraunhofer Fokus)
+  - Uplift to TS 26.512 V17.5.0 (BBC)
+  - QoE Metrics Reporting Provisioning (Fraunhofer Fokus)
 - Reference point M5 (UE <=> AF)
   - Network Assistance (BBC)
   - Dynamic Policies (BBC)
-  - Metrics Reporting (Fraunhofer Fokus)
+  - QoE Metrics Reporting (Fraunhofer Fokus)
 - 5GMBS seamless switching ()
 
 ## Unimplemented
