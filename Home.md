@@ -7,7 +7,7 @@ The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with
 
 Jump to:
 * [5G Downlink Media Streaming (5GMSd)](#5g-downlink-media-streaming-5gmsd)
-* [MBMS & LTE-based 5G Broadcast](#mbms--lte-based-5g-broadcast)
+* [MBMS & LTE-based 5G Broadcast](#MBMS & LTE-based 5G Broadcast)
 * [5G Multicast-Broadcast Services (MBS)](#5g-multicast-broadcast-services-mbs)
 * [Multimedia content delivery](#multimedia-content-delivery)
 
@@ -40,7 +40,7 @@ Jump to:
 ### ▶️ Using the tools
 * Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming-Use)
 
-## [MBMS & LTE-based 5G Broadcast](#mbms--lte-based-5g-broadcast)
+## [MBMS & LTE-based 5G Broadcast]
 * Information about LTE-based 5G Broadcast can be found at www.5g-mag.com/5gbroadcast
 
 ### 📑 Specifications and architecture
