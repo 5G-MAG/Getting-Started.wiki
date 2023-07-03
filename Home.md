@@ -40,7 +40,7 @@ Jump to:
 ### ▶️ Using the tools
 * Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming-Use)
 
-## [MBMS & LTE-based 5G Broadcast](mbms--lte-based-5g-broadcast)
+## [MBMS & LTE-based 5G Broadcast](#mbms--lte-based-5g-broadcast)
 * Information about LTE-based 5G Broadcast can be found at www.5g-mag.com/5gbroadcast
 
 ### 📑 Specifications and architecture
