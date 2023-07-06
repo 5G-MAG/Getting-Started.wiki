@@ -37,7 +37,7 @@ The 5GMSd Media Session Handler retrieves Service Access Information from a 5GMS
 
 ## 5GMS: Basic Media stream handling (MVP#1)
 The main objective for MVP#1 is to implement a starting point for 5G Media Streaming with DASH-based media streaming using 5GMS formats and protocols as the basis. This includes a basic Media Player talking to a simple 5GMS Application Server.
-* [Kanban board](https://github.com/orgs/5G-MAG/projects/3))
+* [Kanban board](https://github.com/orgs/5G-MAG/projects/3)
 
 # List of 5G Downlink Media Streaming Features
 
