@@ -27,7 +27,8 @@ Jump to:
 ***
 
 # Under development
-## 5G Downlink Media Streaming (5GMSd)
+
+## 5GMSd: 5G Downlink Media Streaming
 * Information about 5G Downlink Media Streaming can be found at www.5g-mag.com/streaming
 
 ### 📑 Specifications and architecture
@@ -40,7 +41,7 @@ Jump to:
 ### ▶️ Using the tools
 * Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming-Use)
 
-## MBMS & LTE-based 5G Broadcast
+## MBMS: LTE-based 5G Broadcast
 * Information about LTE-based 5G Broadcast can be found at www.5g-mag.com/5gbroadcast
 
 ### 📑 Specifications and architecture
@@ -53,7 +54,7 @@ Jump to:
 ### ▶️ Using the tools
 * Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Use)
 
-## 5G Multicast-Broadcast Services (MBS)
+## MBS: 5G Multicast-Broadcast Services
 * Information about 5G Multicast-Broadcast Services can be found at www.5g-mag.com/multicast-broadcast
 
 ### 📑 Specifications and architecture
