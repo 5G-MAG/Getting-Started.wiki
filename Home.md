@@ -32,7 +32,7 @@ Jump to:
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
 * High-level architectures can be found [here](https://www.5g-mag.com/repositories#media-streaming)
 ### ⭐ Related repositories
-* Check the [Repositories](5G-Downlink-Media-Streaming) relevant to 5GMSd
+* Check the [Repositories](5G-Downlink-Media-Streaming) relevant to 5GMSd: Code, releases, packages, dockers, guidelines,...
 ### 🚧 On-going projects
 * Check the [Projects](5G-Downlink-Media-Streaming-Projects) under development for 5GMSd
 ### ▶️ Using the tools
@@ -45,7 +45,7 @@ Jump to:
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
 * High-level architectures can be found [here](https://www.5g-mag.com/repositories#5gbroadcast)
 ### ⭐ Related repositories
-* Check the [Repositories](MBMS-&-LTE-based-5G-Broadcast) relevant to MBMS & LTE-based 5G Broadcast
+* Check the [Repositories](MBMS-&-LTE-based-5G-Broadcast) relevant to MBMS & LTE-based 5G Broadcast: Code, releases, packages, dockers, guidelines,...
 ### 🚧 On-going projects
 * Check the [Projects](MBMS-&-LTE-based-5G-Broadcast-Projects) under development for MBMS & LTE-based 5G Broadcast
 ### ▶️ Using the tools
@@ -69,7 +69,7 @@ Jump to:
 ### 📑 Specifications and architecture
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/Multimedia-content-delivery:-Relevant-Specifications)
 ### ⭐ Related repositories
-* Check the [Repositories](Multimedia-content-delivery) relevant to Multimedia content delivery
+* Check the [Repositories](Multimedia-content-delivery) relevant to Multimedia content delivery: Code, releases, packages, dockers, guidelines,...
 ### 🚧 On-going projects
 * Check the [Projects](Multimedia-content-delivery-Projects) under development for Multimedia content delivery
 ### ▶️ Using the tools
