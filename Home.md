@@ -25,10 +25,7 @@ Jump to:
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
 
 ***
-
-# Under development
-
-## 5GMSd: 5G Downlink Media Streaming
+# 5GMSd: 5G Downlink Media Streaming
 * Information about 5G Downlink Media Streaming can be found at www.5g-mag.com/streaming
 
 ### 📑 Specifications and architecture
@@ -41,7 +38,7 @@ Jump to:
 ### ▶️ Using the tools
 * Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming-Use)
 
-## MBMS: LTE-based 5G Broadcast
+# MBMS: LTE-based 5G Broadcast
 * Information about LTE-based 5G Broadcast can be found at www.5g-mag.com/5gbroadcast
 
 ### 📑 Specifications and architecture
@@ -54,7 +51,7 @@ Jump to:
 ### ▶️ Using the tools
 * Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Use)
 
-## MBS: 5G Multicast-Broadcast Services
+# MBS: 5G Multicast-Broadcast Services
 * Information about 5G Multicast-Broadcast Services can be found at www.5g-mag.com/multicast-broadcast
 
 ### 📑 Specifications and architecture
@@ -67,7 +64,7 @@ Jump to:
 ### ▶️ Using the tools
 * Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services-Use) (Coming soon)
 
-## Multimedia content delivery
+# Multimedia content delivery
 
 ### 📑 Specifications and architecture
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/Multimedia-content-delivery:-Relevant-Specifications)
