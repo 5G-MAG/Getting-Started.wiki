@@ -1,9 +1,10 @@
 # Getting started with 5G-MAG Reference Tools
-This wiki is as the entry point to all the repositories related to the 5G-MAG Reference Tools (check https://developer.5g-mag.com for more information).
+This wiki is the entry point to all the repositories related to the 5G-MAG Reference Tools (check https://developer.5g-mag.com for more information).
 
 It serves as an umbrella for documentation, practical guidelines and examples of potential applications.
 
-The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. Information about the repositories can be found at: https://www.5g-mag.com/repositories.
+The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. In the case of third party branches, you will find such repositories with its original name from source.
+Information about the repositories can be found at: https://www.5g-mag.com/repositories.
 
 Jump to:
 * [5G Downlink Media Streaming (5GMSd)](#5gmsd-5g-downlink-media-streaming)
