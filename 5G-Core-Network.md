@@ -1,5 +1,5 @@
 # Implementing 5G Core Network components
-Intro
+These are a series of implementations that may be used in combination with other systems.
 ***
 ## 📑 Specifications and architecture
 * High-level architectures can be found [here](https://www.5g-mag.com/repositories#5gcore)
