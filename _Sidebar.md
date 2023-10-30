@@ -4,11 +4,7 @@
 * [How to contribute](https://github.com/5G-MAG/Getting-Started/wiki#how-to-contribute)
 
 ***
-# 5G Downlink Media Streaming
-* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
-* [Repositories](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
-* [Projects](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming-Projects)
-* [Use the tools](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming-Use)
+# [5G Downlink Media Streaming](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
 
 ***
 # MBMS & LTE-based 5G Broadcast 
