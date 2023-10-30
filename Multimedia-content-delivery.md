@@ -1,5 +1,5 @@
 # Implementing multimedia content delivery protocols
-* These are a series of implementation that may be used in combination with other systems.
+These are a series of implementation that may be used in combination with other systems.
 ***
 ## 📑 Specifications and architecture
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/Multimedia-content-delivery:-Relevant-Specifications)
