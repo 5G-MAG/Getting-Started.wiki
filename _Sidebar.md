@@ -4,7 +4,7 @@
 * [How to contribute](https://github.com/5G-MAG/Getting-Started/wiki#how-to-contribute)
 
 ***
-# Go to the projects:
+# Under development:
 * [5G Downlink Media Streaming (5GMSd)](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
 * [5G Core Network components](https://github.com/5G-MAG/Getting-Started/wiki/5G-Core-Network)
 * [Multimedia content delivery](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery)
