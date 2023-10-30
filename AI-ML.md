@@ -16,3 +16,7 @@ Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and
 
 ## ⭐ Related repositories
 * Check the Repositories relevant to Artificial Intelligence and Machine Learning: Code, releases, packages, dockers, guidelines,...
+Note that these repositories are currently private and under testing. Early access can be requested at: https://www.5g-mag.com/early-access
+
+### AI/ML Evaluation Framework: [rt-ml-ai-evaluation-framework](https://github.com/5G-MAG/rt-ml-ai-evaluation-framework)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-ml-ai-evaluation-framework#readme)
