@@ -16,27 +16,22 @@ Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and
 
 ## ⭐ Related repositories
 * Check the Repositories relevant to XR and Immersive Media: Code, releases, packages, dockers, guidelines,...
-### XR Unity Player [rt-xr-unity-player](https://github.com/5G-MAG/rt-xr-unity-player)
+### XR Unity Player: [rt-xr-unity-player](https://github.com/5G-MAG/rt-xr-unity-player)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-xr-unity-player#readme)
 * [Releases](https://github.com/5G-MAG/rt-xr-unity-player/releases)
 
-### XR Blender Exporter [rt-xr-blender-exporter](https://github.com/5G-MAG/rt-xr-blender-exporter)
+### XR Blender Exporter: [rt-xr-blender-exporter](https://github.com/5G-MAG/rt-xr-blender-exporter)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-xr-blender-exporter#readme)
 * [Releases](https://github.com/5G-MAG/rt-xr-blender-exporter/releases)
 
-### Efficient glTF 3D import / export package for Unity [rt-xr-gITFast](https://github.com/5G-MAG/rt-xr-gITFast)
+### Efficient glTF 3D import / export package for Unity: [rt-xr-gITFast](https://github.com/5G-MAG/rt-xr-gITFast)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-xr-gITFast#readme)
 * [Releases](https://github.com/5G-MAG/rt-xr-gITFast/releases)
 
-### XR Content [rt-xr-content](https://github.com/5G-MAG/rt-xr-content)
+### XR MAF Plugin: [rt-xr-maf-plugin](https://github.com/5G-MAG/rt-xr-maf-plugin)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-xr-maf-plugin#readme)
+* [Releases](https://github.com/5G-MAG/rt-xr-maf-plugin/releases)
 
-### XR Content [rt-xr-content](https://github.com/5G-MAG/rt-xr-content)
-
-
-
-XR MAF Plugin ([rt](https://github.com/5G-MAG/rt-xr-maf-plugin)[-](https://github.com/5G-MAG/rt-xr-maf-plugin)[xr](https://github.com/5G-MAG/rt-xr-maf-plugin)[-](https://github.com/5G-MAG/rt-xr-maf-plugin)[maf](https://github.com/5G-MAG/rt-xr-maf-plugin)[-plugin](https://github.com/5G-MAG/rt-xr-maf-plugin))
-XR MAF Native ([rt](https://github.com/5G-MAG/rt-xr-maf-native)[-](https://github.com/5G-MAG/rt-xr-maf-native)[xr](https://github.com/5G-MAG/rt-xr-maf-native)[-](https://github.com/5G-MAG/rt-xr-maf-native)[maf](https://github.com/5G-MAG/rt-xr-maf-native)[-native](https://github.com/5G-MAG/rt-xr-maf-native))
-
-
-
-
+### XR MAF Native: [rt-xr-maf-native](https://github.com/5G-MAG/rt-xr-maf-native)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-xr-maf-native#readme)
+* [Releases](https://github.com/5G-MAG/rt-xr-maf-native/releases)
