@@ -59,7 +59,3 @@ Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and
 ### MBMS Examples: [rt-mbms-examples](https://github.com/5G-MAG/rt-mbms-examples)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-examples#readme)
 * [Releases](https://github.com/5G-MAG/rt-mbms-examples/releases)
-
-## Implementation architecture
-### End to end architecture
-![image](https://user-images.githubusercontent.com/87380947/223183410-ded77402-33e9-4ea6-9215-da3080644692.png)
