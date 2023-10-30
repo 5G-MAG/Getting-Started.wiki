@@ -11,7 +11,7 @@ Check the [Projects](https://github.com/5G-MAG/Getting-Started/wiki/5G-Core-Netw
 
 ## ▶️ Using the tools
 Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and check the wikis below for more information
-*Developers are working on it... stay tuned for news.
+* Developers are working on it... stay tuned for news.
 ***
 
 ## ⭐ Related repositories
