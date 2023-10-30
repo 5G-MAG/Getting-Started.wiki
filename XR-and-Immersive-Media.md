@@ -6,7 +6,7 @@ Information about XR and Immersive Media can be found at www.5g-mag.com/immersiv
 ***
 
 ## 🚧 On-going projects
-Check the [Projects](https://github.com/5G-MAG/Getting-Started/wiki/XR-Immersive-Projects) under development for XR and Immersive Media
+Check the [Projects](https://github.com/5G-MAG/Getting-Started/wiki/XR-and-Immersive-Media-Projects) under development for XR and Immersive Media
 ***
 
 ## ▶️ Using the tools
