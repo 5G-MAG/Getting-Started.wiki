@@ -5,17 +5,16 @@ It serves as an umbrella for documentation, practical guidelines and examples of
 
 The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. In the case of third party branches, you will find such repositories with its original name from source.
 Information about the repositories can be found at: https://www.5g-mag.com/repositories.
-
+***
 ## Under development:
-* [5G Downlink Media Streaming (5GMSd)](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
-* [5G Core Network components](https://github.com/5G-MAG/Getting-Started/wiki/5G-Core-Network)
-* [Multimedia content delivery](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery)
-* [MBMS & LTE-based 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
-* [Emergency Alerts over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Emergency-Alerts-5G-Broadcast)
-* [5G Multicast-Broadcast Services (5MBS)](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services)
-* [XR and Immersive Media](https://github.com/5G-MAG/Getting-Started/wiki/XR-and-Immersive-Media)
-* [Artificial Intelligence and Machine Learning](https://github.com/5G-MAG/Getting-Started/wiki/AI-ML)
-
+* ### [5G Downlink Media Streaming (5GMSd)](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
+* ### [5G Core Network components](https://github.com/5G-MAG/Getting-Started/wiki/5G-Core-Network)
+* ### [Multimedia content delivery](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery)
+* ### [MBMS & LTE-based 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
+* ### [Emergency Alerts over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Emergency-Alerts-5G-Broadcast)
+* ### [5G Multicast-Broadcast Services (5MBS)](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services)
+* ### [XR and Immersive Media](https://github.com/5G-MAG/Getting-Started/wiki/XR-and-Immersive-Media)
+* ### [Artificial Intelligence and Machine Learning](https://github.com/5G-MAG/Getting-Started/wiki/AI-ML)
 ***
 
 ## How to participate
