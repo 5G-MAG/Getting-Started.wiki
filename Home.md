@@ -9,8 +9,8 @@ Information about the repositories can be found at: https://www.5g-mag.com/repos
 ## The projects:
 * [5G Downlink Media Streaming (5GMSd)](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
 * [MBMS & LTE-based 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
-* [5G Multicast-Broadcast Services (MBS)](#mbs-5g-multicast-broadcast-services)
-* [Multimedia content delivery](#multimedia-content-delivery)
+* [5G Multicast-Broadcast Services (MBS)](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services)
+* [Multimedia content delivery](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery)
 
 ***
 
