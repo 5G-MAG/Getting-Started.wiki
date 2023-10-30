@@ -6,7 +6,7 @@ It serves as an umbrella for documentation, practical guidelines and examples of
 The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. In the case of third party branches, you will find such repositories with its original name from source.
 Information about the repositories can be found at: https://www.5g-mag.com/repositories.
 
-Jump to:
+## Jump to the projects:
 * [5G Downlink Media Streaming (5GMSd)](#5gmsd-5g-downlink-media-streaming)
 * [MBMS & LTE-based 5G Broadcast](#mbms-lte-based-5g-broadcast)
 * [5G Multicast-Broadcast Services (MBS)](#mbs-5g-multicast-broadcast-services)
