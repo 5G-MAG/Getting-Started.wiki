@@ -6,7 +6,7 @@ It serves as an umbrella for documentation, practical guidelines and examples of
 The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. In the case of third party branches, you will find such repositories with its original name from source.
 Information about the repositories can be found at: https://www.5g-mag.com/repositories.
 
-## The projects:
+## Under development:
 * [5G Downlink Media Streaming (5GMSd)](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
 * [5G Core Network components](https://github.com/5G-MAG/Getting-Started/wiki/5G-Core-Network)
 * [Multimedia content delivery](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery)
