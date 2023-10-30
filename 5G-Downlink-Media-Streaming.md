@@ -1,19 +1,19 @@
 # Implementing 5G Downlink Media Streaming (5GMSd)
 * Information about 5G Downlink Media Streaming can be found at www.5g-mag.com/streaming
-
+***
 ## 📑 Specifications and architecture
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
 * High-level architectures can be found [here](https://www.5g-mag.com/repositories#media-streaming)
-
+***
 
 ## 🚧 On-going projects
 Check the [Projects](5G-Downlink-Media-Streaming-Projects) under development for 5GMSd
-
+***
 
 ## ▶️ Using the tools
 Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and check the wikis below for more information
 * [End to End Setup for 5G Downlink Media Streaming (Android)](https://github.com/5G-MAG/Getting-Started/wiki/Use-Case:-5G-Downlink-Media-Streaming-End-to-End-Setup)
-
+***
 
 ## ⭐ Related repositories
 * Check the Repositories relevant to 5GMSd: Code, releases, packages, dockers, guidelines,...
@@ -56,3 +56,4 @@ Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and
 
 ### Tools common to various projects: [rt-common-shared](https://github.com/5G-MAG/rt-common-shared)
 * [Information](https://github.com/5G-MAG/rt-common-shared#readme)
+***
