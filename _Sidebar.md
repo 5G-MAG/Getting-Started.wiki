@@ -6,24 +6,6 @@
 ***
 # Go to the projects:
 ## [5G Downlink Media Streaming](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
-
-***
-# MBMS & LTE-based 5G Broadcast 
-* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
-* [Repositories](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
-* [Projects](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Projects)
-* [Use the tools](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast-Use)
-
-***
-# 5G Multicast-Broadcast Services
-* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-Relevant-Specifications)
-* [Repositories](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services)
-* [Projects](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services-Projects)
-* [Use the tools](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services-Use)
-
-***
-# Multimedia content delivery
-* [Relevant specifications](https://github.com/5G-MAG/Standards/wiki/Multimedia-content-delivery:-Relevant-Specifications)
-* [Repositories](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery)
-* [Projects](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery-Projects)
-* [Use the tools](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery-Use)
+## [MBMS & LTE-based 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast) 
+## [5G Multicast-Broadcast Services](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services)
+## [Multimedia content delivery](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery)
