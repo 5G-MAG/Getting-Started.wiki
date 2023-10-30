@@ -16,7 +16,7 @@ Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and
 
 ## ⭐ Related repositories
 * Check the Repositories relevant to XR and Immersive Media: Code, releases, packages, dockers, guidelines,...
-Note that this repositories are currently private and under testing. Early access can be requested at: https://www.5g-mag.com/early-access
+Note that these repositories are currently private and under testing. Early access can be requested at: https://www.5g-mag.com/early-access
 
 ### XR Unity Player: [rt-xr-unity-player](https://github.com/5G-MAG/rt-xr-unity-player)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-xr-unity-player#readme)
