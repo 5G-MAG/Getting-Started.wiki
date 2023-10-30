@@ -12,7 +12,7 @@ Information about the repositories can be found at: https://www.5g-mag.com/repos
 * [Multimedia content delivery](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery)
 * [MBMS & LTE-based 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
 * [5G Multicast-Broadcast Services (MBS)](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services)
-* [XR and Immersive Media](https://github.com/5G-MAG/Getting-Started/wiki/XR-Immersive)
+* [XR and Immersive Media](https://github.com/5G-MAG/Getting-Started/wiki/XR-and-Immersive-Media)
 * [Artificial Intelligence and Machine Learning](https://github.com/5G-MAG/Getting-Started/wiki/AI-ML)
 
 ***
