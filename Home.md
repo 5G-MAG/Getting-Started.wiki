@@ -27,28 +27,3 @@ Information about the repositories can be found at: https://www.5g-mag.com/repos
 ## How to contribute
 * [How to contribute code to our GitHub](How-To-Contribute)
 * [About the 5G-MAG Public License v1.0](https://www.5g-mag.com/license)
-
-***
-# MBS: 5G Multicast-Broadcast Services
-* Information about 5G Multicast-Broadcast Services can be found at www.5g-mag.com/multicast-broadcast
-
-### 📑 Specifications and architecture
-* Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-Relevant-Specifications)
-* High-level architectures can be found [here](https://www.5g-mag.com/repositories#multicast-broadcast)
-### ⭐ Related repositories
-* Check the [Repositories](5G-Multicast-Broadcast-Services) relevant to MBS (Coming soon)
-### 🚧 On-going projects
-* Check the [Projects](5G-Multicast-Broadcast-Services-Projects) under development for MBS (Coming soon)
-### ▶️ Using the tools
-* Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services-Use) (Coming soon)
-
-# Multimedia content delivery
-
-### 📑 Specifications and architecture
-* Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/Multimedia-content-delivery:-Relevant-Specifications)
-### ⭐ Related repositories
-* Check the [Repositories](Multimedia-content-delivery) relevant to Multimedia content delivery: Code, releases, packages, dockers, guidelines,...
-### 🚧 On-going projects
-* Check the [Projects](Multimedia-content-delivery-Projects) under development for Multimedia content delivery
-### ▶️ Using the tools
-* Learn how to use the tools [here](https://github.com/5G-MAG/Getting-Started/wiki/Multimedia-content-delivery-Use)
