@@ -1,5 +1,5 @@
 # Implementing 5G Downlink Media Streaming (5GMSd)
-* Information about 5G Downlink Media Streaming can be found at www.5g-mag.com/streaming
+Information about 5G Downlink Media Streaming can be found at www.5g-mag.com/streaming
 ***
 ## 📑 Specifications and architecture
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
