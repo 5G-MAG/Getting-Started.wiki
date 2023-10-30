@@ -4,7 +4,7 @@
 * [How to contribute](https://github.com/5G-MAG/Getting-Started/wiki#how-to-contribute)
 
 ***
-Go to the projects:
+# Go to the projects:
 ## [5G Downlink Media Streaming](https://github.com/5G-MAG/Getting-Started/wiki/5G-Downlink-Media-Streaming)
 
 ***
