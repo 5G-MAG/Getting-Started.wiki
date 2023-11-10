@@ -35,7 +35,7 @@ Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and
 * [Docker](https://github.com/5G-MAG/rt-mbms-modem/tree/development/modem)
 
 ### MBMS Middleware: [rt-mbms-mw](https://github.com/5G-MAG/rt-mbms-mw)
-* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-mwm#readme)
+* [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-mbms-mw#readme)
 * [Releases](https://github.com/5G-MAG/rt-mbms-mw/releases)
 * [Docker](https://github.com/5G-MAG/rt-mbms-mw/tree/development/middleware)
 
