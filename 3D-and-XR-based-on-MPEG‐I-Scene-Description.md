@@ -1,12 +1,12 @@
-# Implementing XR and Immersive Media
-Information about XR and Immersive Media can be found at www.5g-mag.com/immersive
+# Implementing 3D and XR based on MPEG-I Scene Description
+Information about 3D and XR based on MPEG-I Scene Description can be found at www.5g-mag.com/immersive
 ***
 ## 📑 Specifications and architecture
-* High-level architectures can be found [here](https://www.5g-mag.com/repositories#immersive)
+* High-level architectures can be found [here](https://www.5g-mag.com/repositories#3d-xr-mpegi)
 ***
 
 ## 🚧 On-going projects
-Check the [Projects](https://github.com/5G-MAG/Getting-Started/wiki/XR-and-Immersive-Media-Projects) under development for XR and Immersive Media
+Check the [Projects](https://github.com/5G-MAG/Getting-Started/wiki/3D-and-XR-based-on-MPEG%E2%80%90I-SD-Projects) under development for XR and Immersive Media
 ***
 
 ## ▶️ Using the tools
