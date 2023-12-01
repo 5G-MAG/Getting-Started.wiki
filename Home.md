@@ -3,7 +3,7 @@ This wiki is the entry point to all the repositories related to the 5G-MAG Refer
 
 It serves as an umbrella for documentation, practical guidelines and examples of potential applications.
 
-The repositories related to the 5G-MAG REFERENCE TOOLS are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. In the case of third party branches, you will find such repositories with its original name from source.
+The repositories related to the **5G-MAG REFERENCE TOOLS** are usually starting with **rt-**. Some repositories are also allocating dependencies and auxiliary tools. In the case of third party branches, you will find such repositories with its original name from source.
 Information about the repositories can be found at: https://www.5g-mag.com/repositories.
 ***
 ## Under development:
