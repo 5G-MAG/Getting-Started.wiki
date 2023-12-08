@@ -6,7 +6,7 @@ Information about 3D and XR based on MPEG-I Scene Description can be found at ww
 ***
 
 ## 🚧 On-going projects
-Check the [Projects](https://github.com/5G-MAG/Getting-Started/wiki/3D-and-XR-based-on-MPEG%E2%80%90I-SD-Projects) under development for XR and Immersive Media
+Check the [Projects](https://github.com/5G-MAG/Getting-Started/wiki/3D-and-XR-based-on-MPEG%E2%80%90I-Scene-Description-Projects) under development for XR and Immersive Media
 ***
 
 ## ▶️ Using the tools
