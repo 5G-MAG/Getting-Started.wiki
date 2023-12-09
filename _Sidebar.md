@@ -11,5 +11,5 @@
 * [MBMS & LTE-based 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/MBMS-&-LTE-based-5G-Broadcast)
 * [Emergency Alerts over 5G Broadcast](https://github.com/5G-MAG/Getting-Started/wiki/Emergency-Alerts-5G-Broadcast)
 * [5G Multicast-Broadcast Services (5MBS)](https://github.com/5G-MAG/Getting-Started/wiki/5G-Multicast-Broadcast-Services)
-* [3D and XR based on MPEG-I SD](https://github.com/5G-MAG/Getting-Started/wiki/3D-and-XR-based-on-MPEG%E2%80%90I-Scene-Description)
+* [XR Media Integration in 5G](https://github.com/5G-MAG/Getting-Started/wiki/XR-Media-integration-in-5G)
 * [AI/ML Evaluation Framework](https://github.com/5G-MAG/Getting-Started/wiki/AI-ML-Evaluation-Framework)
