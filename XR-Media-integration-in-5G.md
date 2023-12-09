@@ -1,12 +1,12 @@
-# Implementing 3D and XR based on MPEG-I Scene Description
-Information about 3D and XR based on MPEG-I Scene Description can be found at www.5g-mag.com/immersive
+# Implementing XR Media integration in 5G
+Information about 3XR Media integration in 5G can be found at www.5g-mag.com/immersive
 ***
 ## 📑 Specifications and architecture
-* High-level architectures can be found [here](https://www.5g-mag.com/repositories#3d-xr-mpegi)
+* High-level architectures can be found [here](https://www.5g-mag.com/repositories#xr-media-5g)
 ***
 
 ## 🚧 On-going projects
-Check the [Projects](https://github.com/5G-MAG/Getting-Started/wiki/3D-and-XR-based-on-MPEG%E2%80%90I-Scene-Description-Projects) under development for XR and Immersive Media
+Check the [Projects](https://github.com/5G-MAG/Getting-Started/wiki/XR-Media-integration-in-5G-Projects) under development for XR and Immersive Media
 ***
 
 ## ▶️ Using the tools
@@ -15,7 +15,7 @@ Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and
 ***
 
 ## ⭐ Related repositories
-* Check the Repositories relevant to 3D & XR based on MPEG-I Scene Description: Code, releases, packages, dockers, guidelines,...
+* Check the Repositories relevant to XR Media integration in 5G: Code, releases, packages, dockers, guidelines,...
 Note that these repositories are currently private and under testing. Early access can be requested at: https://www.5g-mag.com/early-access
 
 ### XR Unity Player: [rt-xr-unity-player](https://github.com/5G-MAG/rt-xr-unity-player)
