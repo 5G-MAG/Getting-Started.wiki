@@ -123,6 +123,8 @@ Now we define a JSON file with the streams:
 
 Again, replace `<YOUR_MACHINE_IP_HERE>` with the IP address of your machine.
 
+Place this file in `/etc/rt-5gms/streams.json`
+
 Now execute the `msaf-configuration` tool:
 
 ````
