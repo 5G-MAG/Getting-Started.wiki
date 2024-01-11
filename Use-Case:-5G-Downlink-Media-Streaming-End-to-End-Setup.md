@@ -93,30 +93,58 @@ Now we define a JSON file with the streams:
     "aspId": "5GMAG",
     "appId": "5G-MAG_Reference_Tools",
     "streams": {
-        "vod": {
-            "name": "AMP Demo Streams",
-            "ingestURL": "http://amssamples.streaming.mediaservices.windows.net/",
-            "distributionConfigurations": [
-                    {"domainNameAlias": "<YOUR_MACHINE_IP_HERE>"}
-            ]
-        }
+	"vod": {
+	    "name": "BBC R&D Demo Streams",
+	    "ingestURL": "https://rdmedia.bbc.co.uk/",
+	    "distributionConfigurations": [
+		    {"domainNameAlias": "<YOUR_MACHINE_IP_HERE>"},
+	    ],
+	    "consumptionReporting": {
+                "reportingInterval": 30,
+                "samplePercentage": 50.00,
+                "locationReporting": true,
+                "accessReporting": true
+            }
+	}
     },
     "vodMedia": [
-        {
-            "name": "VoD: Llama Drama",
-            "stream": "vod",
-            "entryPoints": [
-                {
-                    "relativePath": "634cd01c-6822-4630-8444-8dd6279f94c6/CaminandesLlamaDrama4K.ism/manifest(format=mpd-time-csf)",
+	{
+	    "name": "VoD: Elephant's Dream",
+	    "stream": "vod",
+	    "entryPoints": [
+		{
+                    "relativePath": "elephants_dream/1/client_manifest-all.mpd",
                     "contentType": "application/dash+xml",
                     "profiles": ["urn:mpeg:dash:profile:isoff-live:2011"]
-                },
+                }
+	    ]
+	},
+	{
+	    "name": "VoD: Big Buck Bunny",
+	    "stream": "vod",
+            "entryPoints": [
                 {
-                    "relativePath": "634cd01c-6822-4630-8444-8dd6279f94c6/CaminandesLlamaDrama4K.ism/manifest(format=m3u8-aapl-v3)",
-                    "contentType": "application/vnd.apple.mpegurl"
+                    "relativePath": "bbb/2/client_manifest-common_init.mpd",
+                    "contentType": "application/dash+xml",
+                    "profiles": ["urn:mpeg:dash:profile:isoff-live:2011"]
                 }
             ]
-        }
+	},
+	{
+	    "name": "VoD: Testcard",
+	    "stream": "vod",
+            "entryPoints": [
+                {
+                    "relativePath": "testcard/vod/manifests/avc-full.mpd",
+		    "contentType": "application/dash+xml",
+                    "profiles": ["urn:mpeg:dash:profile:isoff-live:2011"]
+                },
+		{
+                    "relativePath": "testcard/vod/manifests/avc-full.m3u8",
+                    "contentType": "application/x-mpegURL"
+                }
+	    ]
+	}
     ]
 }
 ````
