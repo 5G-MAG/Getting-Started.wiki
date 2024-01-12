@@ -4,6 +4,7 @@ Information about LTE-based 5G Broadcast can be found at www.5g-mag.com/5gbroadc
 ## 📑 Specifications and architecture
 * Information about relevant specifications can be found at the [Standards Wiki](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
 * High-level architectures can be found [here](https://www.5g-mag.com/repositories#5gbroadcast)
+* 5G Broadcast Overview Slides by Bitstem can be found [here](https://drive.google.com/file/d/1zkoNpFfhRE91OjFILs7K_t1CJzGoGQLA/view?usp=drive_link)
 ***
 
 ## 🚧 On-going projects
