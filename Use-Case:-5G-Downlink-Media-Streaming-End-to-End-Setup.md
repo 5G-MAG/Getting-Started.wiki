@@ -97,7 +97,7 @@ Now we define a JSON file with the streams:
 	    "name": "BBC R&D Demo Streams",
 	    "ingestURL": "https://rdmedia.bbc.co.uk/",
 	    "distributionConfigurations": [
-		    {"domainNameAlias": "<YOUR_MACHINE_IP_HERE>"},
+		    {"domainNameAlias": "<YOUR_MACHINE_IP_HERE>"}
 	    ],
 	    "consumptionReporting": {
                 "reportingInterval": 30,
