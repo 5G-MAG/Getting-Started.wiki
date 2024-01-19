@@ -18,6 +18,8 @@ Check the [TUTORIALS & DEVELOPER XCHANGES](https://www.5g-mag.com/tutorials) and
 ## ⭐ Related repositories
 * Check the Repositories relevant to 5GMSd: Code, releases, packages, dockers, guidelines,...
 
+Please note that 5G Media Streaming makes use of other generic 5G Core Network components: https://github.com/5G-MAG/Getting-Started/wiki/5G-Core-Network
+
 ### 5GMSd Application Function: [rt-5gms-application-function](https://github.com/5G-MAG/rt-5gms-application-function)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-5gms-application-function#readme)
 * [Guidelines, development and testing](https://github.com/5G-MAG/rt-5gms-application-function/wiki)
