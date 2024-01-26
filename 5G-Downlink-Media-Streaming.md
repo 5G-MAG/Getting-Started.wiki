@@ -29,8 +29,8 @@ Please note that 5G Media Streaming makes use of other generic 5G Core Network c
 ### 5GMSd Application Server: [rt-5gms-application-server](https://github.com/5G-MAG/rt-5gms-application-server)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-5gms-application-server#readme)
 * [Guidelines, development and testing](https://github.com/5G-MAG/rt-5gms-application-server/wiki)
-* [Releases](https://github.com/5G-MAG/rt-5gms-application-function/releases)
-* [Projects](https://github.com/5G-MAG/rt-5gms-application-function/projects?query=is%3Aopen)
+* [Releases](https://github.com/5G-MAG/rt-5gms-application-server/releases)
+* [Projects](https://github.com/5G-MAG/rt-5gms-application-server/projects?query=is%3Aopen)
 
 ### 5GMSd Media Session Handler: [rt-5gms-media-session-handler](https://github.com/5G-MAG/rt-5gms-media-session-handler)
 * [Information and how to download, build, install and run](https://github.com/5G-MAG/rt-5gms-media-session-handler#readme)
