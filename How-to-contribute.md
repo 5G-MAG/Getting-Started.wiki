@@ -1,3 +1,5 @@
+[MIGRATED]
+
 # How to contribute
 
 If you wish to contribute code to the projects then you will first need **sign the Contributor License Agreement (CLA)**. Only
