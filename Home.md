@@ -1,3 +1,5 @@
+[MIGRATED]
+
 # Getting started with 5G-MAG Reference Tools
 This wiki is the entry point to all the repositories related to the 5G-MAG Reference Tools (check https://developer.5g-mag.com for more information).
 
