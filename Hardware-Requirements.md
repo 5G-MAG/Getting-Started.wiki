@@ -1,3 +1,5 @@
+[MIGRATED]
+
 ## Table of content
 * <a href="#hardware-requirements"> Hardware requirements</a>
 * <a href="#supported-sdr"> Supported SDR</a>
