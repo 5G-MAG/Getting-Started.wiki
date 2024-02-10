@@ -1,3 +1,5 @@
+[MIGRATED]
+
 ## Introduction
 
 The goal of this documentation is to provide detailed information, the required steps and the resulting output by the 5G-MAG Reference Tools for seamless switching between content delivered via broadcast and via unicast. Note: By the time this documentation is written the 5G-MAG Reference Tools support a dynamic switch for content packaged in the HLS format. The support DASH content is work in progres. The final outcome is also illustrated in a short demo video that can be found [here](https://www.youtube.com/watch?v=Jbir8B-gC4c).
