@@ -1,3 +1,5 @@
+[MIGRATED]
+
 # Implementing XR Media integration in 5G
 Information about 3XR Media integration in 5G can be found at www.5g-mag.com/immersive
 ***
