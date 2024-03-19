@@ -1,1 +1,1 @@
-We have migrated our documentation to [5g-mag.github.io/Getting-Started](5g-mag.github.io/Getting-Started)
+We have migrated our documentation to [5g-mag.github.io/Getting-Started](https://5g-mag.github.io/Getting-Started)
